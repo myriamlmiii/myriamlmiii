@@ -1,6 +1,7 @@
-<a href="https://www.meriemlmoubariki.pro/#record"><img src="./assets/research.svg" width="100%" alt="Meriem Lmoubariki · Predictive maintenance and AI research"></a>
+<a href="https://myriamlmiii.github.io/myriamlmiii/#noor"><img src="./assets/research.svg" width="100%" alt="Meriem Lmoubariki · Predictive maintenance and AI research"></a>
 
 <p align="center">
+  <a href="https://myriamlmiii.github.io/myriamlmiii/"><strong>Run 31 experiments ↗</strong></a> &nbsp; · &nbsp;
   <a href="https://www.meriemlmoubariki.pro/#record"><strong>Research</strong></a> &nbsp; · &nbsp;
   <a href="https://meriemlmoubariki.pro"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
   <a href="./PROJECTS.md"><strong>Project index</strong></a> &nbsp; · &nbsp;
@@ -16,9 +17,13 @@ In my [ICEF 2026 study](https://doi.org/10.21741/9781644904091-28), I used spiki
 
 I analyzed **18 months** of operating logs from **7,400 heliostats**, the mirrors that track the sun. The model predicted failures **48 to 72 hours** in advance with **91.3% accuracy**.
 
-**[Read the paper](https://doi.org/10.21741/9781644904091-28)** · **[View slides (PDF)](https://www.meriemlmoubariki.pro/images/projects/ICEF26_Technical_Professional.pptx.pdf)** · **[Try the Python example with synthetic data](./research/noor/README.md)**
+**[Read the paper](https://doi.org/10.21741/9781644904091-28)** · **[View slides (PDF)](https://www.meriemlmoubariki.pro/images/projects/ICEF26_Technical_Professional.pptx.pdf)** · **[Run the solar experiment](https://myriamlmiii.github.io/myriamlmiii/#noor)** · [Python code](./research/noor/README.md)
 
-<a href="./research/noor/README.md"><img src="./assets/warning-window.svg" width="100%" alt="Synthetic warning example. Alerts 60 and 72 hours before failure meet the target. A 12-hour warning arrives too late. Open the Python walkthrough."></a>
+<a href="https://myriamlmiii.github.io/myriamlmiii/#noor"><img src="./assets/warning-window.svg" width="100%" alt="Synthetic warning example. Alerts 60 and 72 hours before failure meet the target. A 12-hour warning arrives too late. Try the interactive experiment."></a>
+
+### [Explore the interactive lab](https://myriamlmiii.github.io/myriamlmiii/)
+
+Change the weather to [reroute a campus delivery](https://myriamlmiii.github.io/myriamlmiii/#dorms?v0=East&v1=Snow&v2=6), [schedule an audio cue in Darija](https://myriamlmiii.github.io/myriamlmiii/#sova) or [split a courier payout](https://myriamlmiii.github.io/myriamlmiii/#connect). Each experiment shows its inputs, method and results. You can download a run as JSON.
 
 ### Selected engineering projects
 
@@ -33,6 +38,8 @@ I built smart glasses that read text and describe scenes in Darija and English f
 
 **[Calculus II assistant](https://meriemlmoubariki.pro/work/calculus-tutor) · Retrieval-augmented generation**  
 I deployed a tutor for **600 engineering students** at Al Akhawayn University. It retrieves course material before generating an answer and links to the supporting lecture slide so students can check the result.
+
+[Try SOVA’s audio queue](https://myriamlmiii.github.io/myriamlmiii/#sova) · [Query the tutor’s sample notes](https://myriamlmiii.github.io/myriamlmiii/#tutor) · [Inspect Connect’s payout model](https://myriamlmiii.github.io/myriamlmiii/#connect)
 
 ### Explore the code
 
