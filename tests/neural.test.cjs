@@ -1,0 +1,7 @@
+const assert = require('node:assert/strict')
+const run = require('../docs/neural.js')
+const result = run(...["F1", 4])
+assert.equal(result.winner,'LSTM')
+assert.equal(run('Accuracy',1).winner,'1D CNN')
+assert.equal(run('Recall',2).ranking.length,2)
+assert.throws(()=>run('missing',1))

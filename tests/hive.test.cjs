@@ -1,0 +1,7 @@
+const assert = require('node:assert/strict')
+const run = require('../docs/hive.js')
+const result = run(...["sun grid sun power grid sun", 2])
+assert.deepEqual(result.ranking[0],['sun',3])
+assert.deepEqual(run('A a b',1).ranking,run('a a b',3).ranking)
+assert.equal(run('🌅',2).tokens,0)
+assert.throws(()=>run('x',0))

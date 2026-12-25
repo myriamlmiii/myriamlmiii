@@ -1,0 +1,8 @@
+const assert = require('node:assert/strict')
+const run = require('../docs/hdfs.js')
+const result = run(...[380, 2, "Node 2"])
+assert.equal(result.readable,true)
+assert.equal(result.blocks.at(-1).size,124)
+assert.equal(run(256,1,'Node 2').readable,false)
+assert.equal(run(128,3,'None').blocks.length,1)
+assert.throws(()=>run(128,5,'None'))

@@ -1,0 +1,7 @@
+const assert = require('node:assert/strict')
+const run = require('../docs/motor.js')
+const result = run(...[60, 25, 0.5])
+assert.equal(run(0,10,1).torqueMilliNm,0)
+assert.ok(Math.abs(run(90,25,0.5).torqueMilliNm-2.5)<1e-9)
+assert.ok(run(270,25,0.5).torqueMilliNm<0)
+assert.throws(()=>run(30,0,1))

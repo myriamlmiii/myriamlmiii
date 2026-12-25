@@ -1,0 +1,7 @@
+const assert = require('node:assert/strict')
+const run = require('../docs/air.js')
+const result = run(...[4, "Evening spike"])
+assert.equal(result.predictions[0].mean,33.25)
+assert.equal(result.predictions.length,20)
+assert.equal(run(1,'Calm').meanError,run(1,'Calm').lastError)
+assert.throws(()=>run(0,'Calm'))

@@ -1,0 +1,7 @@
+const assert = require('node:assert/strict')
+const run = require('../docs/logs.js')
+const result = run(...["All", 200])
+assert.equal(result.rejected,1)
+assert.equal(result.rows.find(r=>r.path==='/api').errors,2)
+assert.equal(run('5xx',480).rows[0].slow,2)
+assert.equal(run('2xx',0,['bad']).rows.length,0)
