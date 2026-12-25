@@ -12,11 +12,13 @@ I’m Meriem, a **predictive maintenance researcher** and applied AI engineer ba
 
 ### [Predicting failures at the Noor Ouarzazate solar complex](https://mrforum.com/product/9781644904091-28/)
 
-My [ICEF 2026 paper](https://doi.org/10.21741/9781644904091-28) explores two parts of the problem. I used spiking neural networks to flag equipment failures and quantum-inspired optimization to schedule maintenance.
+In my [ICEF 2026 study](https://doi.org/10.21741/9781644904091-28), I used spiking neural networks to flag potential failures and quantum-inspired optimization to schedule maintenance.
 
-The study covered **18 months** of operating logs from **7,400 heliostats**, the mirrors that track the sun. It found **91.3% prediction accuracy** with **48 to 72 hours** of advance warning.
+I analyzed **18 months** of operating logs from **7,400 heliostats**, the mirrors that track the sun. The model predicted failures **48 to 72 hours** in advance with **91.3% accuracy**.
 
 **[Read the paper](https://doi.org/10.21741/9781644904091-28)** · **[View slides (PDF)](https://www.meriemlmoubariki.pro/images/projects/ICEF26_Technical_Professional.pptx.pdf)** · **[Try the Python example with synthetic data](./research/noor/README.md)**
+
+<a href="./research/noor/README.md"><img src="./assets/warning-window.svg" width="100%" alt="Synthetic warning example. Alerts 60 and 72 hours before failure meet the target. A 12-hour warning arrives too late. Open the Python walkthrough."></a>
 
 ### Selected engineering projects
 

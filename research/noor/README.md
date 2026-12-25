@@ -18,7 +18,11 @@ python3 -m unittest -v
 
 ## Follow a warning
 
-Times are hours since the start of the example. Each row represents a different heliostat, a mirror that tracks the sun.
+![Synthetic example. The filled circles at 60 and 72 hours fall in the target window. A diamond marks the late warning at 12 hours.](../../assets/warning-window.svg)
+
+The chart aligns all three failures at zero. Read it from left to right as time runs out. The hollow circle marks a repeated alert for mirror A.
+
+Table times are hours since the start of the example. Each row represents a different heliostat, a mirror that tracks the sun.
 
 | Mirror | Alerts | Failure | Outcome |
 | --- | --- | --- | --- |

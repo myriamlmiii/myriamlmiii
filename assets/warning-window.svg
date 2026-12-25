@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="248" viewBox="0 0 1080 248" role="img" aria-labelledby="title desc">
+  <title id="title">How much notice did each warning give?</title>
+  <desc id="desc">Synthetic example for three heliostats. The target is 48 to 72 hours before a failure. A gives 60 hours of notice and a repeat at 56. B gives only 12 hours. C gives 72 hours.</desc>
+  <style>
+    text {font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'DejaVu Sans', sans-serif; fill: #fff5de}
+    .meta {font-family: ui-monospace, Consolas, 'DejaVu Sans Mono', monospace; font-size: 16px; letter-spacing: 1.8px; fill: #aee3d5}
+    .tick {font-size: 18px; fill: #b8dbd5; font-variant-numeric: tabular-nums}
+    .row {font-size: 21px; font-weight: 600}
+    .ok {fill: #a1ead1}
+    .late {fill: #ffc079}
+    .cursor {opacity: 0}
+    @media (prefers-reduced-motion: no-preference) {
+      .cursor {animation: scan 8s linear infinite}
+      .point {animation: pulse 8s ease-out infinite; transform-box:fill-box; transform-origin:center}
+      .a {animation-delay: 1.4s}
+      .b {animation-delay: 4.76s}
+      .c {animation-delay: .56s}
+    }
+    @keyframes scan {
+      0% {opacity:0;transform:translateX(0)}
+      6% {opacity:.58}
+      64% {opacity:.58}
+      70%,100% {opacity:0;transform:translateX(640px)}
+    }
+    @keyframes pulse {
+      0%,22%,100% {transform:scale(1)}
+      4% {transform:scale(1.65)}
+      14% {transform:scale(1)}
+    }
+  </style>
+  <rect width="1080" height="248" fill="#093b3a" rx="18"/>
+  <text x="32" y="38" font-size="25" font-weight="600">Time before failure</text>
+  <text x="1048" y="36" class="meta" text-anchor="end">SYNTHETIC EXAMPLE  /  PYTHON ↗</text>
+  <!-- 8 horizontal units per hour. The right endpoint represents failure. -->
+  <rect x="232" y="54" width="192" height="149" rx="9" fill="#145d52"/>
+  <text x="328" y="78" text-anchor="middle" class="meta" style="fill:#d0f5de">TARGET</text>
+  <path d="M168 101H808 M168 143H808 M168 185H808" stroke="#548783" stroke-width="1.5"/>
+  <path d="M232 84V205 M424 84V205 M616 84V205" stroke="#97d0c5" stroke-opacity=".72" stroke-dasharray="4 5"/>
+  <path d="M808 84V205" stroke="#f2dcbb" stroke-width="2"/>
+  <g class="row">
+    <text x="32" y="108">Mirror A</text>
+    <text x="32" y="150">Mirror B</text>
+    <text x="32" y="192">Mirror C</text>
+    <text x="844" y="108" class="ok">60 h · In time</text>
+    <text x="844" y="150" class="late">12 h · Late</text>
+    <text x="844" y="192" class="ok">72 h · In time</text>
+  </g>
+  <g class="tick" text-anchor="middle">
+    <text class="tick" x="232" y="230">72 h</text>
+    <text class="tick" x="424" y="230">48 h</text>
+    <text class="tick" x="616" y="230">24 h</text>
+    <text class="tick" x="808" y="230">Failure</text>
+  </g>
+  <path d="M168 85V202" class="cursor" stroke="#fff5de" stroke-width="2"/>
+  <circle cx="328" cy="101" r="7.5" class="point a ok"/>
+  <circle cx="360" cy="101" r="6" stroke="#a1ead1" fill="#145d52" stroke-width="2"/>
+  <path d="M712 133l10 10-10 10-10-10Z" class="point b late"/>
+  <circle cx="232" cy="185" r="7.5" class="point c ok"/>
+</svg>
