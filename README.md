@@ -7,7 +7,7 @@
   <a href="mailto:m.lmoubariki@aui.ma">Email</a>
 </p>
 
-I’m Meriem, an applied AI engineer from Morocco. I build tools that read, listen and speak in Moroccan Darija and English.
+I’m Meriem, an applied AI engineer from Morocco. I work on computer vision, speech and retrieval systems, with a focus on Moroccan Darija.
 
 <p align="center">
   <a href="https://meriemlmoubariki.pro/work/sova"><img src="./assets/sova.svg" width="32%" alt="SOVA smart glasses prototype · Read the case study"></a>
@@ -15,9 +15,11 @@ I’m Meriem, an applied AI engineer from Morocco. I build tools that read, list
   <a href="https://github.com/myriamlmiii/connect-cih-hackathon"><img src="./assets/connect.svg" width="32%" alt="Connect · Open the courier payout prototype"></a>
 </p>
 
-With **[SOVA](https://meriemlmoubariki.pro/work/sova)**, I cut the median wait for the first spoken word from **4.40 to 0.94 seconds**. The glasses read text and describe scenes for blind and low-vision people.
+**[SOVA](https://meriemlmoubariki.pro/work/sova) · Computer vision and speech**  
+I built smart glasses that read text and describe scenes in Darija and English for blind and low-vision people. I measured the delay from a question to the first spoken word and cut the median from **4.40 s to 0.94 s**.
 
-For the **[Calculus II tutor](https://meriemlmoubariki.pro/work/calculus-tutor)**, the challenge was making answers easy to check. Each one links back to the lecture slide that supports it.
+**[Calculus II assistant](https://meriemlmoubariki.pro/work/calculus-tutor) · Retrieval-augmented generation**  
+I deployed a tutor for **600 engineering students** at Al Akhawayn University. It retrieves course material before generating an answer and links to the supporting lecture slide so students can check the result.
 
 ### Explore the code
 
@@ -26,9 +28,22 @@ For the **[Calculus II tutor](https://meriemlmoubariki.pro/work/calculus-tutor)*
   <a href="https://the-observer.pages.dev/observe"><img width="49%" src="./assets/observer.svg" alt="Orbital illustration of The Observer’s gravity experiment. Open the interactive simulation."></a>
 </p>
 
-- **[Darija Word2Vec](https://github.com/myriamlmiii/darija-word2vec-nlp/blob/main/nlp_final.ipynb)** · I asked the model for the closest word to **بزاف** (“a lot”). It came back with **بزااف**, the same word stretched for emphasis.
-- **[The Observer](https://github.com/myriamlmiii/the-observer)** · Can a model work out the rules of a world by watching particles move? [Try the simulation](https://the-observer.pages.dev/).
-- **[Connect](https://github.com/myriamlmiii/connect-cih-hackathon)** · A hackathon prototype that splits a courier’s daily pay into spending, savings and taxes. [Explore the screens](https://github.com/myriamlmiii/connect-cih-hackathon/tree/story-mode/docs/story-shots).
+- **[Darija Word2Vec](https://github.com/myriamlmiii/darija-word2vec-nlp/blob/main/nlp_final.ipynb)** · I trained 100-dimensional skip-gram embeddings. The closest match to **بزاف** (“a lot”) was **بزااف**, the same word stretched for emphasis, with a cosine similarity of **0.899**.
+- **[The Observer](https://github.com/myriamlmiii/the-observer)** · I track prediction error and compute Shannon entropy over particle speeds to explore when motion becomes hard to predict. [Run the simulation](https://the-observer.pages.dev/observe).
+- **[Connect](https://github.com/myriamlmiii/connect-cih-hackathon)** · This hackathon prototype splits courier payouts using integer centimes and simulated banking APIs. [Playwright tests](https://github.com/myriamlmiii/connect-cih-hackathon/blob/story-mode/e2e/journey.spec.ts) cover the payout flow and Arabic layout.
+
+<details>
+<summary><strong>Implementation notes, benchmarks and tests</strong></summary>
+
+| System | Engineering detail | Inspect |
+| --- | --- | --- |
+| Darija NLP | The notebook trains on 1 million sentences with a context window of 5 and 10 negative samples. The report also covers a 3 million sentence run. | [Training report](https://github.com/myriamlmiii/darija-word2vec-nlp/blob/main/darija_word2vec_final_report.pdf) |
+| Computer vision | The tuned CIFAR-10 CNN reached 72.4% validation accuracy and 67.3% test accuracy. Cats and dogs were a frequent source of errors. | [Keras notebook](https://github.com/myriamlmiii/computer-vision-cnn/blob/main/cnn_cifar10.ipynb) |
+| Simulation | Each step updates particle velocities and positions. The analysis groups speeds into 24 bins to estimate entropy. | [Physics](https://github.com/myriamlmiii/the-observer/blob/master/lib/physics.js) · [Analysis](https://github.com/myriamlmiii/the-observer/blob/master/lib/analysis.js) |
+| Algorithms | Our Python Fibonacci heap uses cascading cuts for decrease-key. Tests cover minimum updates, invalid key increases and deletion. | [Heap](https://github.com/myriamlmiii/fibonacci-heap-algorithm/blob/main/src/fibonacci_heap.py) · [Tests](https://github.com/myriamlmiii/fibonacci-heap-algorithm/blob/main/tests/test_decrease_delete.py) |
+| Data engineering | A PySpark job filters invalid quantities and prices, calculates revenue per line item and aggregates sales by hour. | [Spark job](https://github.com/myriamlmiii/E-Commerce-Customer-Behavior-Analysis-BigData/blob/master/app.py) |
+
+</details>
 
 **Tools I use** &nbsp; `Python` `PyTorch` `OpenCV` `FastAPI` `TypeScript` `Next.js` `SQL` `Docker`
 
