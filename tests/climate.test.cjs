@@ -1,0 +1,7 @@
+const assert = require('node:assert/strict')
+const run = require('../docs/climate.js')
+const result = run(...[7, "°C"])
+assert.equal(result.rejected,1)
+assert.equal(run(1,'°F').latest.temp,68)
+assert.equal(run(1,'°C',[[25,120]]).latest,null)
+assert.equal(run(6,'°C').latest.sample,5)

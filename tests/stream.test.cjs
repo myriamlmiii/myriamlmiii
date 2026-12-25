@@ -1,0 +1,8 @@
+const assert = require('node:assert/strict')
+const run = require('../docs/stream.js')
+const result = run(...[5, 9])
+assert.equal(result.lag,3)
+assert.equal(result.batches[1].start,5)
+assert.equal(result.totals.fail,2)
+assert.deepEqual(run(2,12).totals,run(6,12).totals)
+assert.throws(()=>run(0,0))

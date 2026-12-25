@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'; frame-src 'none'">
+<meta name="description" content="Try Meriem Lmoubariki’s research and engineering projects in your browser. Change the inputs, follow the computation and inspect the results.">
+<title>Fieldwork · Meriem Lmoubariki</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/svg+xml" href="seal.svg">
+<script src="catalog.js" defer></script>
+<script src="marks.js" defer></script>
+<script src="records.js" defer></script>
+<script src="heaps.js" defer></script>
+<script src="observer.js" defer></script>
+<script src="dorms.js" defer></script>
+<script src="air.js" defer></script>
+<script src="neural.js" defer></script>
+<script src="stream.js" defer></script>
+<script src="kafka.js" defer></script>
+<script src="logs.js" defer></script>
+<script src="hive.js" defer></script>
+<script src="hdfs.js" defer></script>
+<script src="climate.js" defer></script>
+<script src="motor.js" defer></script>
+<script src="experiments.js" defer></script>
+<script src="diagrams.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<header><a class="brand" href="#noor"><img src="seal.svg" width="36" height="36" alt=""><span>Meriem Lmoubariki</span></a>
+<nav><a href="https://github.com/myriamlmiii" class="github">GitHub ↗</a>
+<button id="browse"><span aria-hidden="true">▦</span> Experiments <b>31</b></button></nav></header>
+<main id="main">
+<noscript>This lab needs JavaScript. <a href="https://github.com/myriamlmiii/myriamlmiii/blob/main/PROJECTS.md">Read the project index.</a></noscript>
+<section class="intro"><div><div id="meta" class="micro"></div>
+<h1 id="title"></h1><p id="question"></p></div>
+<div class="navbuttons"><button id="back" aria-label="Previous experiment">←</button><button id="next" aria-label="Next experiment">→</button></div></section>
+<section class="lab">
+<div class="stage"><div class="top"><span id="kind"></span><button id="share">Copy link ↗</button></div>
+<div id="visual"></div>
+<div class="readout" role="status" aria-live="polite"><p id="caption"></p><div id="metrics"></div></div>
+</div>
+<div class="console"><div class="row"><h2>Inputs</h2><button id="reset">↺ Reset</button></div>
+<div id="fields"></div><p id="hint"></p>
+<div class="row actions"><button id="inspect">Inspect data</button><button id="save">JSON ↓</button></div>
+</div>
+</section>
+<section id="notes"><article><h2>How it works</h2><p id="method"></p><div id="refs"></div></article><aside><h2>Project stack</h2><div id="stack"></div><a id="code" href=""></a></aside></section>
+<section class="more"><div class="row"><h2>Try another experiment</h2><button id="browse2">Browse all 31 ↗</button></div><div id="recommend"></div></section>
+</main>
+<footer><a href="https://www.meriemlmoubariki.pro">Portfolio ↗</a><span>Runs locally in your browser</span><a href="https://simpleicons.org/">Tech marks ↗</a></footer>
+<dialog id="library"><div class="row"><h2>Experiment index</h2><button aria-label="Close index" class="close">✕</button></div><input id="search" type="search" placeholder="Search by name, technique or tool" aria-label="Search experiments"><div id="list"></div></dialog>
+<dialog id="data"><div class="row"><h2 id="dataheading">Run data</h2><button aria-label="Close data" class="close">✕</button></div><pre id="json"></pre></dialog>
+</body>
+</html>

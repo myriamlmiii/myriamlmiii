@@ -1,0 +1,7 @@
+const assert = require('node:assert/strict')
+const run = require('../docs/kafka.js')
+const result = run(...[6, 3, 2])
+assert.deepEqual(result.assignments[0].members,[[0,3],[1,4],[2,5]])
+assert.equal(result.deliveries,12)
+assert.equal(run(2,4,2).idle,4)
+assert.throws(()=>run(3,0,1))

@@ -1,0 +1,29 @@
+name: Test field experiments
+on:
+  push:
+    branches: [main]
+    paths: ['docs/**', 'tests/**', '.github/workflows/check-lab.yml']
+  pull_request:
+    paths: ['docs/**', 'tests/**', '.github/workflows/check-lab.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Run the unit and rendering tests
+        run: |
+          node --test tests/*.test.cjs
+          python3 -m unittest discover -s research/noor
+      - name: Exercise each experiment in Chrome
+        run: |
+          npm install --ignore-scripts --no-fund --no-audit --no-save playwright@1.56.1
+          python3 -m http.server 8317 --bind 127.0.0.1 --directory docs > /tmp/server.log 2>&1 &
+          server=$!
+          trap 'kill "$server"' EXIT
+          CHROME_PATH="$(command -v google-chrome)" node tests/browser.cjs
