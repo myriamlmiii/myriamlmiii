@@ -59,6 +59,7 @@ function openLab(){
   active=Math.max(0,catalog.findIndex(p=>p[1]===slug))
   const [repo,id,title,group,stack,kind,file,question,method,...links]=catalog[active]
   document.title=title+' · Meriem Lmoubariki'
+  el('quality').open=false
   el('meta').textContent='0'.concat(active+1).slice(-2)+' / 31  ·  '+group
   el('title').textContent=title
   el('question').textContent=question
@@ -71,6 +72,13 @@ function openLab(){
     const mark=marks[icons[name]||name.toLowerCase().replaceAll(' ','')]
     return `<span class="tag">${mark?svg('<path d="'+mark+'"/>','0 0 24 24'):''}${esc(name)}</span>`
   }).join('')
+  const examples=['dorms','neural','air','stream','kafka','logs','hive','hdfs','climate','motor']
+  if(examples.includes(id)){
+    el('refs').innerHTML+=anchor('Source',projectUrl(repo,'demo/'+id+'.js'))+
+      anchor('Example JSON',projectUrl(repo,'demo/example.json'))
+  }else if(id==='observer'||id==='puzzle'){
+    el('refs').innerHTML+=anchor('Tests',projectUrl(repo,id==='observer'?'test/simulation.test.mjs':'15puzzle/test_heuristics.py'))
+  }
   el('code').href=repo===null?projectUrl(27,'docs/experiments.js'):projectUrl(repo)
   el('code').textContent=repo===null?'View the example code ↗':'Open repository ↗'
   el('recommend').innerHTML=[1,2,3].map(k=>shortcut(catalog[(active+k)%catalog.length])).join('')
