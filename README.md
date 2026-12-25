@@ -21,14 +21,21 @@ For the **[Calculus II tutor](https://meriemlmoubariki.pro/work/calculus-tutor)*
 
 ### Explore the code
 
+<p align="center">
+  <a href="https://github.com/myriamlmiii/darija-word2vec-nlp/blob/main/nlp_final.ipynb"><img width="49%" src="./assets/darija.svg" alt="Darija Word2Vec terminal showing three spelling variants of بزاف. Open the notebook."></a>
+  <a href="https://the-observer.pages.dev/observe"><img width="49%" src="./assets/observer.svg" alt="Orbital illustration of The Observer’s gravity experiment. Open the interactive simulation."></a>
+</p>
+
 - **[Darija Word2Vec](https://github.com/myriamlmiii/darija-word2vec-nlp/blob/main/nlp_final.ipynb)** · I asked the model for the closest word to **بزاف** (“a lot”). It came back with **بزااف**, the same word stretched for emphasis.
 - **[The Observer](https://github.com/myriamlmiii/the-observer)** · Can a model work out the rules of a world by watching particles move? [Try the simulation](https://the-observer.pages.dev/).
 - **[Connect](https://github.com/myriamlmiii/connect-cih-hackathon)** · A hackathon prototype that splits a courier’s daily pay into spending, savings and taxes. [Explore the screens](https://github.com/myriamlmiii/connect-cih-hackathon/tree/story-mode/docs/story-shots).
 
+**Tools I use** &nbsp; `Python` `PyTorch` `OpenCV` `FastAPI` `TypeScript` `Next.js` `SQL` `Docker`
+
 ### GitHub activity
 
 <p align="center">
-  <a href="./PROJECTS.md"><img width="49%" src="./assets/projects.svg" alt="28 public projects in six categories · Browse the project index"></a>
+  <a href="./PROJECTS.md"><img width="49%" src="./assets/project-map.svg" alt="28 public projects in six categories · Browse the project index"></a>
   <a href="https://github.com/myriamlmiii?tab=overview"><img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=myriamlmiii&hide_border=true&background=073B39&stroke=28615D&ring=FFB76B&fire=FFB76B&currStreakLabel=A7E1D1&currStreakNum=FFF5DF&sideNums=FFF5DF&sideLabels=A7E1D1&dates=B2D1C8&border_radius=14" alt="Public contributions and streaks · See my GitHub activity"></a>
 </p>
 

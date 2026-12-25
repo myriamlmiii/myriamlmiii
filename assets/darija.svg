@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="552" height="248" viewBox="0 0 552 248" role="img" aria-labelledby="title desc">
+<title id="title">Darija Word2Vec</title>
+<desc id="desc">The three closest matches for بزاف in the one million sentence notebook run, ranked by cosine similarity.</desc>
+<style>
+  text{font-family:ui-monospace,Consolas,'DejaVu Sans Mono',monospace}
+  .ar {font-family:'Noto Sans Arabic',Arial,sans-serif;font-size:24px}
+  @media (prefers-reduced-motion:no-preference){
+    #typing {animation:typing 9s steps(33,end) infinite}
+    .row {animation:reveal 9s ease-in-out infinite}
+    .blink {animation:blink 1.4s ease-in-out infinite}
+    .meter {transform-origin:174px 0; animation:meter 9s ease-out infinite}
+    #two,#two .meter{animation-delay:.18s}
+    #three,#three .meter{animation-delay:.36s}
+  }
+  @keyframes typing{0%,4%{width:0}26%,91%{width:500px}100%{width:0}}
+  @keyframes reveal{0%,24%,96%,100%{opacity:.4}30%,89%{opacity:1}}
+  @keyframes blink{0%,100%{opacity:.1}45%,60%{opacity:1}}
+  @keyframes meter{0%,27%,96%,100%{transform:scaleX(.2)}39%,89%{transform:scaleX(1)}}
+</style>
+<defs>
+ <clipPath id="typed"><rect id="typing" x="57" y="51" width="490" height="48"/></clipPath>
+ <linearGradient id="teal"><stop stop-color="#188279"/><stop offset="1" stop-color="#89eac9"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="550" height="246" rx="17" fill="#0b2026" stroke="#245057" stroke-width="2"/>
+<path d="M1 46H551" stroke="#225157"/>
+<circle cx="26" cy="24" r="5.7" fill="#ff9379"/><circle cx="46" cy="24" r="5.7" fill="#ffc371"/><circle cx="66" cy="24" r="5.7" fill="#69dfb5"/>
+<text x="276" y="30" text-anchor="middle" font-size="17" fill="#c6e5e1">darija / word2vec</text>
+<g stroke="#8bd6bb" stroke-width="2.4" fill="none"><path d="M509 30l13-13m-13 0h13v13"/></g>
+<text x="20" y="83" fill="#80e9c6" font-size="20">&gt;&gt;&gt;</text>
+<g clip-path="url(#typed)" font-size="19" fill="#ecf3f6">
+ <text x="70" y="83" textLength="182" lengthAdjust="spacingAndGlyphs">wv.most_similar(</text>
+ <text x="256" y="82" fill="#ffc678" class="ar">'بزاف'</text>
+ <text x="324" y="83" textLength="101" lengthAdjust="spacingAndGlyphs">, topn=3)</text>
+ <rect class="blink" x="444" y="66" width="10" height="20" fill="#83efc3"/>
+</g>
+<g id="one" class="row" transform="translate(0,126)">
+  <text x="22" y="4" font-size="15" fill="#8bb1ad">01</text>
+  <text x="134" y="5" text-anchor="end" class="ar" fill="#fff4e1">بزااف</text>
+  <rect x="174" y="-7" width="252" height="10" rx="5" fill="#1b4145"/>
+  <rect class="meter" x="174" y="-7" width="226.55" height="10" rx="5" fill="url(#teal)"/>
+  <text x="526" y="5" text-anchor="end" font-size="20" fill="#b3dfd0">0.899</text>
+</g>
+<g id="two" class="row" transform="translate(0,168)">
+  <text x="22" y="4" font-size="15" fill="#8bb1ad">02</text>
+  <text x="134" y="5" text-anchor="end" class="ar" fill="#fff4e1">بزاااف</text>
+  <rect x="174" y="-7" width="252" height="10" rx="5" fill="#1b4145"/>
+  <rect class="meter" x="174" y="-7" width="221.00" height="10" rx="5" fill="url(#teal)"/>
+  <text x="526" y="5" text-anchor="end" font-size="20" fill="#b3dfd0">0.877</text>
+</g>
+<g id="three" class="row" transform="translate(0,210)">
+  <text x="22" y="4" font-size="15" fill="#8bb1ad">03</text>
+  <text x="134" y="5" text-anchor="end" class="ar" fill="#fff4e1">بزااااف</text>
+  <rect x="174" y="-7" width="252" height="10" rx="5" fill="#1b4145"/>
+  <rect class="meter" x="174" y="-7" width="205.63" height="10" rx="5" fill="url(#teal)"/>
+  <text x="526" y="5" text-anchor="end" font-size="20" fill="#b3dfd0">0.816</text>
+</g>
+</svg>
