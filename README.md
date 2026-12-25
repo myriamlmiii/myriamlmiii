@@ -1,13 +1,24 @@
-<a href="https://meriemlmoubariki.pro"><img src="./assets/profile.svg" width="100%" alt="Meriem Lmoubariki · Applied AI engineer and researcher in Morocco"></a>
+<a href="https://www.meriemlmoubariki.pro/#record"><img src="./assets/research.svg" width="100%" alt="Meriem Lmoubariki · Predictive maintenance and AI research"></a>
 
 <p align="center">
+  <a href="https://www.meriemlmoubariki.pro/#record"><strong>Research</strong></a> &nbsp; · &nbsp;
   <a href="https://meriemlmoubariki.pro"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
   <a href="./PROJECTS.md"><strong>Project index</strong></a> &nbsp; · &nbsp;
   <a href="https://linkedin.com/in/meriem-lmoubariki-591710351">LinkedIn</a> &nbsp; · &nbsp;
   <a href="mailto:m.lmoubariki@aui.ma">Email</a>
 </p>
 
-I’m Meriem, an applied AI engineer from Morocco. I work on computer vision, speech and retrieval systems, with a focus on Moroccan Darija.
+I’m Meriem, a **predictive maintenance researcher** and applied AI engineer based in Morocco. I study how early we can detect equipment failures and how maintenance teams can use that time to plan repairs.
+
+### [Predicting failures at the Noor Ouarzazate solar complex](https://mrforum.com/product/9781644904091-28/)
+
+My [ICEF 2026 paper](https://doi.org/10.21741/9781644904091-28) explores two parts of the problem. I used spiking neural networks to flag equipment failures and quantum-inspired optimization to schedule maintenance.
+
+The study covered **18 months** of operating logs from **7,400 heliostats**, the mirrors that track the sun. It found **91.3% prediction accuracy** with **48 to 72 hours** of advance warning.
+
+**[Read the paper](https://doi.org/10.21741/9781644904091-28)** · **[View slides (PDF)](https://www.meriemlmoubariki.pro/images/projects/ICEF26_Technical_Professional.pptx.pdf)** · **[Try the Python example with synthetic data](./research/noor/README.md)**
+
+### Selected engineering projects
 
 <p align="center">
   <a href="https://meriemlmoubariki.pro/work/sova"><img src="./assets/sova.svg" width="32%" alt="SOVA smart glasses prototype · Read the case study"></a>

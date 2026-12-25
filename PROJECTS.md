@@ -1,6 +1,6 @@
 # Public projects
 
-[Profile](https://github.com/myriamlmiii) · [Portfolio](https://meriemlmoubariki.pro)
+[Profile](https://github.com/myriamlmiii) · [Predictive maintenance paper](https://doi.org/10.21741/9781644904091-28) · [Warning evaluation in Python](./research/noor/README.md) · [Portfolio](https://meriemlmoubariki.pro)
 
 [Language and vision](#language-and-vision) · [Models and simulations](#models-and-simulations) · [Products and prototypes](#products-and-prototypes) · [Data engineering](#data-engineering) · [Algorithms and developer tools](#algorithms-and-developer-tools) · [Hardware](#hardware)
 
