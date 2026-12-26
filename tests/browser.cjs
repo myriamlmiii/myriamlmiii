@@ -37,6 +37,7 @@ const assert=require('node:assert/strict')
         await page.keyboard.press('Escape')
         await $('reset').click()
       }
+      await require('./gestures.cjs')(page)
       await page.goto('http://127.0.0.1:8317/#noor?v0=9999&v1=55&v2=50')
       await page.waitForFunction(()=>runData.experiment==='noor')
       assert.deepEqual(await page.evaluate(()=>values),[60,55,50])

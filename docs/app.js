@@ -4,9 +4,9 @@ const base='https://github.com/myriamlmiii/'
 const icons={'Next.js':'nextdotjs','Node.js':'nodedotjs','Java':'openjdk','scikit-learn':'scikitlearn'}
 const projectUrl=(i,path='')=>base+repos[i][0]+(path?'/blob/'+repos[i][1]+'/'+path.split('/').map(encodeURIComponent).join('/'):'')
 const anchor=(label,url)=>`<a href="${esc(url)}">${esc(label)} ↗</a>`
-const shortcut=([,slug,title,category])=>`<a href="#${slug}"><span class="micro">${esc(category)}</span><strong>${esc(title)} ↗</strong></a>`
+const shortcut=([,slug,title,category])=>`<a href="#${slug}" data-id="${slug}"><span class="micro">${esc(category)}</span><strong>${esc(title)} ↗</strong></a>`
 const idAt=n=>catalog[(n+catalog.length)%catalog.length][1]
-let active=0,values=[],runData={},shareTimer
+let stageStep=0,active=0,values=[],runData={},shareTimer
 function safeValue(raw,[,fallback,options,max,step=1]){
   if(raw===null||raw===undefined)return fallback
   if(Array.isArray(options))return options.includes(raw)?raw:fallback
@@ -20,7 +20,10 @@ function refresh(){
   const output=run(...values)
   runData={experiment:id,mode:catalog[active][5],inputs:Object.fromEntries(fields.map(([name],i)=>[name,values[i]])),metrics:Object.fromEntries(output.metrics),result:output.data}
   el('visual').className=output.view
-  el('visual').innerHTML=draw(output)
+  const upper=output.data.moves?.length??output.data.path?.length??0
+  stageStep=Math.min(stageStep,upper)
+  el('visual').innerHTML=scenes[id](output,values,stageStep)
+  if(['puzzle','blocks'].includes(id))runData.step=stageStep
   el('caption').textContent=output.caption
   el('metrics').innerHTML=output.metrics.map(([label,value])=>`<div><span>${esc(label)}</span><b>${esc(value)}</b></div>`).join('')
   el('share').textContent='Copy link ↗'
@@ -28,6 +31,7 @@ function refresh(){
 }
 function controls(params){
   const [,id]=catalog[active],{fields}=experiments[id]
+  stageStep=safeValue(params.get('step'),['Step',0,0,100,1])
   values=fields.map((f,i)=>safeValue(params.get('v'+i),f))
   el('fields').replaceChildren()
   fields.forEach(([label,def,options,max,step=1,unit=''],i)=>{
@@ -45,6 +49,7 @@ function controls(params){
     if(!choice&&!numeric)input.maxLength=220
     input.value=values[i]
     input.addEventListener('input',()=>{
+      stageStep=0
       values[i]=safeValue(input.value,fields[i])
       if(numeric)name.lastElementChild.textContent=values[i]+unit
       refresh()
@@ -58,6 +63,9 @@ function openLab(){
   const [slug,query]=location.hash.slice(1).split('?')
   active=Math.max(0,catalog.findIndex(p=>p[1]===slug))
   const [repo,id,title,group,stack,kind,file,question,method,...links]=catalog[active]
+  const [layout,face,controlName,hint]=designs[id]
+  Object.assign(document.body.dataset,{id,layout,face})
+  el('controlName').textContent=controlName
   document.title=title+' · Meriem Lmoubariki'
   el('quality').open=false
   el('meta').textContent='0'.concat(active+1).slice(-2)+' / 31  ·  '+group
@@ -65,7 +73,7 @@ function openLab(){
   el('question').textContent=question
   el('method').textContent=method
   el('kind').textContent=kind
-  el('hint').textContent=experiments[id].fields.some(f=>typeof f[1]==='string'&&!f[2])?'Text stays local. Shared links omit typed passages.':'Results update as you change the inputs. Copy a link to replay this setup.'
+  el('hint').textContent=hint+(experiments[id].fields.some(f=>typeof f[1]==='string'&&!f[2])?' Typed text stays out of shared links.':'')
   el('refs').innerHTML=(repo!==null?anchor('Project files',projectUrl(repo,file)):'')+
     links.map(([name,path])=>anchor(name,path.startsWith('https://')?path:projectUrl(repo,path))).join('')
   el('stack').innerHTML=stack.split(' · ').map(name=>{
@@ -86,6 +94,30 @@ function openLab(){
   window.scrollTo(0,0)
 }
 el('visual').onclick=e=>{
+  const set=(index,value)=>{
+    const input=el('param'+index)
+    input.value=value
+    input.dispatchEvent(new Event('input'))
+  }
+  const pick=e.target.closest('[data-field]')
+  if(pick){set(pick.dataset.field,pick.dataset.set);return}
+  const advance=e.target.closest('[data-step]')
+  if(advance){
+    const delta=Number(advance.dataset.step)
+    stageStep=Math.max(0,stageStep+delta)
+    refresh()
+    const nav=el('visual').querySelectorAll('.stepper button')
+    const choice=nav[delta===1?1:0]
+    if(choice)(choice.disabled?nav[delta===1?0:1]:choice).focus({preventScroll:true})
+    return
+  }
+  const cell=e.target.closest('[data-cell]')
+  if(cell){
+    const k=Number(cell.dataset.cell)
+    set(0,k%13+1);set(1,Math.floor(k/13)+1)
+    el('visual').querySelectorAll('[data-cell]')[k].focus({preventScroll:true})
+    return
+  }
   const mirror=e.target.closest('[data-mirror]')
   if(mirror){
     const i=Number(mirror.dataset.mirror)
@@ -101,6 +133,7 @@ el('reset').onclick=()=>{
 el('share').onclick=async()=>{
   const id=idAt(active),params=new URLSearchParams()
   experiments[id].fields.forEach((f,i)=>{if(f[2]!==undefined)params.set('v'+i,values[i])})
+  if(stageStep)params.set('step',stageStep)
   const url=new URL(location.href)
   url.hash=id+(params.size?'?'+params.toString():'')
   try{
@@ -126,7 +159,7 @@ el('next').onclick=()=>location.hash=idAt(active+1)
 const list=()=>{
   const term=el('search').value.trim().toLowerCase()
   el('list').innerHTML=catalog.filter(p=>p.slice(1,9).join(' ').toLowerCase().includes(term)).map(([,slug,title,cat,stack])=>
-    `<a href="#${slug}"><span><strong>${esc(title)}</strong><small>${esc(stack)}</small></span><span class="micro">${esc(cat)}</span></a>`).join('')||'<p>No matches. Try Python, Spark or research.</p>'
+    `<a href="#${slug}" data-id="${slug}"><span><strong>${esc(title)}</strong><small>${esc(stack)}</small></span><span class="micro">${esc(cat)}</span></a>`).join('')||'<p>No matches. Try Python, Spark or research.</p>'
 }
 el('search').oninput=list
 el('browse').onclick=el('browse2').onclick=()=>{

@@ -8,6 +8,8 @@
 <meta name="description" content="Try Meriem Lmoubariki’s research and engineering projects in your browser. Change the inputs, follow the computation and inspect the results.">
 <title>Fieldwork · Meriem Lmoubariki</title>
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="themes.css">
+<link rel="stylesheet" href="scenes.css">
 <link rel="icon" type="image/svg+xml" href="seal.svg">
 <script src="catalog.js" defer></script>
 <script src="marks.js" defer></script>
@@ -26,6 +28,9 @@
 <script src="motor.js" defer></script>
 <script src="experiments.js" defer></script>
 <script src="diagrams.js" defer></script>
+<script src="designs.js" defer></script>
+<script src="scenes.js" defer></script>
+<script src="instruments.js" defer></script>
 <script src="app.js" defer></script>
 </head>
 <body>
@@ -42,7 +47,7 @@
 <div id="visual"></div>
 <div class="readout" role="status" aria-live="polite"><p id="caption"></p><div id="metrics"></div></div>
 </div>
-<div class="console"><div class="row"><h2>Inputs</h2><button id="reset">↺ Reset</button></div>
+<div class="console"><div class="row"><h2 id="controlName">Inputs</h2><button id="reset">↺ Reset</button></div>
 <div id="fields"></div><p id="hint"></p>
 <div class="row actions"><button id="inspect">Inspect data</button><button id="save">JSON ↓</button></div>
 </div>
@@ -51,12 +56,12 @@
 <details id="quality">
 <summary>Test results &amp; privacy <span>31 experiments · 2 screen sizes</span></summary>
 <div class="checks">
-<div><b>62 browser checks</b><p>Chrome opened every experiment at 390 and 1,366 pixels, changed an input and read the result. The run recorded zero page errors and zero requests to external sites.</p></div>
+<div><b>62 browser checks</b><p>Chrome opened every experiment at 390 and 1,366 pixels, changed an input and read the result. That release recorded zero page errors and zero requests to external sites.</p></div>
 <div><b>45 automated tests</b><p>The suite covers 241 control scenarios, every available puzzle scramble with both heuristics and 9,021 payout combinations.</p></div>
 <div><b>Local calculations</b><p>I use no tracking scripts, accounts or browser storage. Shared links omit free text. JSON downloads include your inputs. GitHub Pages serves the files.</p></div>
 </div>
 <div id="evidence">
-<a href="https://github.com/myriamlmiii/myriamlmiii/actions/runs/51865292645">Tested release ↗</a>
+<a href="https://github.com/myriamlmiii/myriamlmiii/blob/main/.github/workflows/check-lab.yml">Test workflow ↗</a>
 <a href="https://github.com/myriamlmiii/myriamlmiii/actions/workflows/check-lab.yml">Latest runs ↗</a>
 <a href="https://github.com/myriamlmiii/myriamlmiii/tree/main/tests">Read the tests ↗</a>
 </div>

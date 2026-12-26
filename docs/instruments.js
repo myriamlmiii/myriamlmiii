@@ -1,0 +1,195 @@
+
+scenes.air=({rows,data})=>{
+  let s=group(circle(567,75,49,'#ffd294')+many(45,i=>{
+    const y=176+Math.abs(Math.sin(i*137))*74
+    return rect(i*16,y,14,300-y,'#527393')+many(3,j=>rect(i*16+5,y+6+j*11,4,4,'#aacbd1'))
+  })+shape('M152 271V142L140 136V120H151L154 61L157 120H169V136L157 142V271Z','#a6c5d1'),'opacity=".37"')
+  s+=linePlot(rows,68,35,630,225,[cream,'#8dffd4','#ffad83'])
+  s+=many(4,i=>{
+    const j=Math.round(i*(data.predictions.length-1)/3)
+    return txt(68+630*j/(data.predictions.length-1),282,String(data.predictions[j].hour).padStart(2,'0')+'h',ink,15)
+  })
+  return frame(s+['Observed','Rolling mean','Previous hour'].map((v,i)=>txt(139+i*224,324,v,[cream,'#8dffd4','#ffad83'][i],18)).join(''))
+}
+scenes.optimizer=({data:d,rows})=>{
+  // Contours trace the radial component of the same sine loss.
+  const p=(x,y)=>[158+10*x,168-10*y]
+  let s=many(17,i=>arc(158,168,9*i+1,0,360,i%3?'#473750':'#795479',1))
+  s+=path([[158,8],[158,326]],'#58415e',1)+path([[0,168],[320,168]],'#58415e',1)
+  s+=symbol(...p(10,8),6,cream,'')
+  const marks=[d.adam,d.gd]
+  marks.forEach((m,i)=>{
+    const [x,y]=p(...m.xy)
+    s+=arc(x,y,8+i*5,0,360,[mint,sun][i],4)
+  })
+  s+=linePlot(rows,429,68,268,191,[mint,sun])
+  s+=txt(158,333,'FINAL POSITION',ink,16)+txt(555,34,'LOSS / STEP',ink,16)
+  return frame(s+txt(450,301,'Adam',mint,18)+txt(598,301,'Gradient',sun,18))
+}
+scenes.ghost=({data:d})=>`<div class="ghost-grid">${d.cells.map((c,i)=>`<button data-cell="${i}" class="cell-${c}" aria-label="Column ${i%13+1} row ${1+Math.floor(i/13)} · ${['excluded','possible','probe'][c]}">${c===2?svg(shape('M5 28V14C5 0 27 0 27 14V28L21 24L16 28L11 24Z','#caff83')+circle(13,14,2,'#291734')+circle(20,14,2,'#291734'),'0 0 32 32'):''}</button>`).join('')}</div>`
+scenes.heap=({data:d})=>{
+  const weight=node=>1+sum(node[1].map(weight)),w=662/sum(d.roots.map(weight))
+  let i=0,s=''
+  function branch(node,y,parent){
+    const p=[29+(i++ + .5)*w,y]
+    if(parent)s+=path([parent,[p[0],parent[1]],p],'#8b7295',2)
+    for(const child of node[1])branch(child,y+72,p)
+    const small=node[0]===d.minimum
+    s+=circle(...p,25,small?'#673683':'#e9dcf0')+txt(p[0],y+7,node[0],small?'#fff':ink,21)
+  }
+  d.roots.forEach(root=>branch(root,52))
+  return frame(s+txt(350,327,'ROOT LIST  ·  '+d.roots.map(n=>n[0]).join('  /  '),ink,17))
+}
+scenes.blocks=({data:{path:actions}},v,step)=>{
+  const at=Math.min(actions.length,step)
+  const names=v[0].split('').sort(),stacks=names.map(c=>[c])
+  let held=null
+  for(const action of actions.slice(0,at)){
+    const [first,second]=action.match(/[A-C]\b/g)
+    if(action.startsWith('Pick')||action.startsWith('Unstack'))held=stacks.find(row=>row.includes(first)).pop()
+    else{
+      const target=action.startsWith('Stack')?stacks.find(row=>row.includes(second)):stacks.find(row=>!row.length)
+      target.push(held);held=null
+    }
+  }
+  function block(x,y,c){
+    const color={A:'#ff9c62',B:'#86c8ff',C:'#ffda5e'}[c]
+    return group(rect(0,0,96,65,'#1c344f',7)+rect(0,-5,96,65,color,7)+txt(48,38,c,'#132c4a',35),`transform="translate(${x-48} ${y-32})"`)
+  }
+  let s=rect(55,15,610,10,'#a6b7c7')+rect(40,292,640,12,'#193658',5)
+  stacks.forEach((row,i)=>row.forEach((c,j)=>s+=block(145+i*209,257-69*j,c)))
+  const x=held?365:565
+  s+=rect(x-36,10,72,27,'#244567',5)+path([[x,26],[x,58]],'#244567',5)
+  s+=path([[x-62,95],[x-62,55],[x+62,55],[x+62,95]],'#244567',9)
+  if(held)s+=block(x,99,held)
+  return steps(frame(s),at,actions.length,at?actions[at-1]:'Start')
+}
+scenes.debug=({data:d},v)=>`<div class="profiler"><small>● &nbsp; ● &nbsp; ● &nbsp;&nbsp; traversal.py</small>
+  <h3>depth = ${d.depth} <i>/ ${esc(v[1])}</i></h3>
+  ${['dfs','bfs'].map(k=>`<div><b>${k.toUpperCase()}</b><code>${d[k]}${d.unit}</code></div><div class="segs">${many(32,j=>`<span class="${j<Math.round(32*d[k]/Math.max(d.dfs,d.bfs))?'on':''}"></span>`)}</div>`).join('')}</div>`
+scenes.incubator=({data:d})=>`<div class="mentor-list">${d.rows.map(([name,n],i)=>`<div class="mentor"><b>${esc(name.slice(0,1))}</b><div><strong>${esc(name)}</strong><small>${esc(d.profiles[name].join('  /  '))}</small></div><em>${n} of 2</em></div>`).join('')}</div>`
+scenes.shop=({data:d},v)=>{
+  const tee=v[0]==='Tee',fabric=tee?'#776551':'#374937'
+  const garment=tee?'M-52 -112L-108 -92L-165 -18L-108 19L-94 0L-98 146L98 146L94 0L108 19L165 -18L108 -92L52 -112Q0 -69 -52 -112Z':'M-52 -112L-113 -83L-171 124L-129 138L-91 17L-89 144H89L91 17L129 138L171 124L113 -83L52 -112Q0 -69 -52 -112Z'
+  let s='<defs><linearGradient id="knit"><stop stop-color="#17130b" stop-opacity=".22"/><stop offset=".3" stop-color="#fff" stop-opacity=".08"/><stop offset=".83" stop-color="#161511" stop-opacity=".11"/><stop offset="1" stop-color="#fff" stop-opacity=".16"/></linearGradient></defs>'
+  s+=group(shape(garment,'#252217','opacity=".16" transform="translate(5 7)"')+shape(garment,fabric)+shape(garment,'url(#knit)')+
+    shape('M-54 -110Q0 -42 54 -110M-88 130H88M-92 -76L-78 104M87 -76L81 81','none','stroke="#e9e4d4" stroke-width="2" opacity=".32"')+
+    txt(0,12,'BASIX','#fff4d4',23),'transform="translate(203 151)"')
+  s+=txt(436,80,'01  /  ESSENTIALS',ink,16,'start')+txt(436,135,v[0],ink,35,'start')+txt(436,177,tee?'160 MAD':'320 MAD',ink,25,'start')
+  s+=many(4,i=>{
+    const size=['S','M','L','XL'][i],selected=v[1]===size
+    return touch(1,size,rect(436+i*65,212,54,51,selected?'#292820':'#fdfbf1')+txt(463+i*65,245,size,selected?cream:ink,20))
+  })
+  return frame(s+txt(436,308,d.stock[['S','M','L','XL'].indexOf(v[1])]+' in stock',ink,18,'start'))
+}
+scenes.plans=({data:d},v)=>{
+  let s=shape('M42 47Q360 -8 678 47L667 151Q360 119 53 151Z','#faeee0')+txt(360,91,v[0].toUpperCase(),'#7a1631',27)
+  s+=shape('M60 148L0 337H720L660 148Q365 118 60 148','#ad2239','opacity=".12"')
+  for(let i=0;i<6;i++){
+    const col=i>=v[1]?'#35242a':i<d.capacity[v[0]]?'#ffaca1':'#903840'
+    let chair=rect(-33,-50,66,76,col,15)+rect(-43,-13,86,35,col,12)+rect(-35,1,70,6,'#291522',3)
+    chair+=txt(0,-16,i>=v[1]?'·':i<d.capacity[v[0]]?i+1:'×',i>=v[1]||i>=d.capacity[v[0]]?cream:'#641d30',22)
+    s+=touch(1,i+1,group(chair,`transform="translate(${98+i*104} ${239+Math.abs(i-2.5)*10})"`))
+  }
+  return frame(s+txt(360,325,'Available seats · '+d.capacity[v[0]],cream,16))
+}
+scenes.retail=({data:d,rows:r})=>{
+  const peak=d.peak[1]/1000
+  return frame(txt(20,28,'SALES / £000',ink,17,'start')+txt(700,28,'HOURLY TOTALS',ink,17,'end')+
+    path([[18,55],[702,55]],ink,1,'stroke-dasharray="4 5"')+
+    r.map(([k,v],i)=>{
+      const w=652/r.length,x=34+w*i,h=v/peak*184,hot=k===d.peak[0]
+      return rect(x+w*.16,275-h,w*.68,h,hot?'#d75f32':'#196650',2)+
+        txt(x+w/2,303,k,ink,16)+((hot||r.length<=8)?txt(x+w/2,263-h,fmt(v,0),ink,16):'')
+    }).join('')+path([[18,325],[702,325]],ink,1,'stroke-dasharray="4 5"'))
+}
+scenes.stream=({data:d},v)=>{
+  let s=txt(18,45,'EVENT OFFSET',ink,18,'start')+txt(699,45,'LAG '+d.lag,gold,18,'end')
+  s+=many(12,i=>touch(1,i+1,rect(19+57*i,73,50,50,i<d.nextOffset?mint:'#294759',7)+txt(44+57*i,105,i,i<d.nextOffset?'#132731':ink,18)))
+  d.batches.forEach(({start,end,counts},i)=>{
+    const w=(end-start+1)*57-7,x=19+start*57
+    s+=path([[x,141],[x,158],[x+w,158],[x+w,141]],ink,2)+txt(x+w/2,189,'B'+(i+1),ink,16)
+    let j=0
+    for(const k of ['ok','retry','fail']){
+      const n=counts[k]||0
+      if(n)s+=rect(x+(j*57),211,n*57-7,44,{ok:mint,retry:gold,fail:'#ff8877'}[k],4)
+      j+=n
+    }
+  })
+  return frame(s+['Success','Retry','Failure'].map((k,i)=>txt(135+221*i,313,k,[mint,gold,'#ff8877'][i],19)).join(''))
+}
+scenes.kafka=({data:d},v)=>{
+  let s=txt(20,24,'TOPIC',ink,16,'start')
+  const count=v[1]*v[2],height=275/count
+  const colors=['#9dbeff','#99eece','#f8be98']
+  const ypos=p=>43+270*(p+.5)/v[0]
+  d.assignments.forEach(({group:g,members})=>{
+    const c=colors[g-1]
+    s+=txt(675,47+(g-.5)*275/v[2],'G'+g,c,23)
+    members.forEach((list,i)=>{
+      const y=43+height*((g-1)*v[1]+i+.5),h=Math.min(28,height-1)
+      list.forEach(p=>s+=shape(`M83 ${ypos(p)}C260 ${ypos(p)} 291 ${y} 479 ${y}`,'none',`stroke="${c}" opacity=".83" stroke-width="2" class="trace"`))
+      s+=rect(476,y-h/2,140,h,list.length?c:'#394351',4)+txt(546,y+5,'C'+(i+1)+' · '+(list.length||'idle'),list.length?'#152435':cream,Math.min(16,h))
+    })
+  })
+  return frame(s+many(v[0],i=>rect(15,ypos(i)-13,70,26,'#233450',5)+txt(50,ypos(i)+6,'P'+i,cream,18))+txt(476,24,'CONSUMER / LOAD',ink,16,'start'))
+}
+scenes.logs=({data:d},v)=>{
+  const s=d.rows.map(r=>`<tr><td>${esc(r.path)}</td><td>${r.requests}</td><td>${fmt(r.average)} ms</td><td>${r.slow}</td><td>${r.errors}</td></tr>`).join('')
+  return `<div class="logbook"><small>GET &nbsp; / &nbsp; ${esc(v[0])} &nbsp; / &nbsp; ≥ ${v[1]} ms</small><table><thead><tr><th>Path</th><th>Hits</th><th>Mean</th><th>Slow</th><th>Errors</th></tr></thead><tbody>${s}</tbody></table><code>${d.rejected} invalid line skipped</code></div>`
+}
+scenes.hive=({rows:r,data:d})=>{
+  let s=txt(24,39,'MAPPERS',ink,17,'start')
+  d.mappers.forEach((m,i)=>{
+    const y=77+i*43
+    const count=sum(Object.values(m))
+    s+=rect(20,y-15,169,32,'#ffe291',16)+txt(103,y+7,'M'+(i+1)+' · '+count,ink,18)
+    s+=path([[190,y],[232,168],[303,168]],'#c48428',1.4)
+  })
+  if(!r.length)s+=txt(490,181,'Enter some words',ink,22)
+  r.forEach(([word,n],i)=>{
+    const x=339+(i%3)*146,y=96+Math.floor(i/3)*143
+    const pts=polar(x,y,69,6,0)
+    s+=shape('M'+pts.join('L')+'Z',['#ffb627','#ffd167','#ffdc93','#ffdf84','#ffdf84','#ffdf84'][i],'stroke="#fff3c5" stroke-width="6"')
+    s+=txt(x,y-7,word.length>9?[...word].slice(0,8).join('')+'…':word,ink,17)+txt(x,y+26,n,ink,25)
+  })
+  return frame(s)
+}
+scenes.hdfs=({data:d},v)=>{
+  let s=many(4,i=>{
+    const x=20+i*175,down=v[2]==='Node '+(i+1)
+    let host=rect(x,22,154,292,down?'#542c35':'#244561',12)+txt(x+77,59,'Node '+(i+1),ink,22)
+    host+=d.blocks.map((b,j)=>{
+      const used=b.nodes.includes(i+1)
+      return rect(x+16,77+j*33,122,27,used?(down?'#ff9289':mint):'#102a40',4)+txt(x+77,96,used?'B'+(j+1)+' '+b.size+'MB':'—',used?'#13283e':gray,15)
+    }).join('')
+    host+=txt(x+77,299,down?'OFFLINE':'ONLINE',down?'#ffb1ac':mint,16)
+    return touch(2,down?'None':'Node '+(i+1),host)
+  })
+  return frame(s)
+}
+scenes.climate=({data:d},v)=>{
+  const latest=d.latest,temp=latest.temp,humidity=latest.humidity
+  let s=''
+  for(const [i,x] of [186,534].entries()){
+    const val=i?humidity:v[1]==='°C'?temp*2:(temp-32)*10/9,c=i?'#2872aa':'#bb542b'
+    s+=arc(x,152,117,218,284,'#d9e1d8',17)+arc(x,152,117,218,284*val/100,c,17)
+    s+=many(26,j=>path([rotate(x,152,93,218+j*284/25),rotate(x,152,j%5?88:79,218+j*284/25)],'#506f64',2))
+    s+=txt(x,163,i?humidity+'%':temp+v[1],c,36)+txt(x,209,i?'HUMIDITY':'TEMPERATURE',ink,15)
+  }
+  return frame(s+many(12,i=>touch(0,i+1,rect(78+i*48,287,40,15,i>=v[0]?'#cad4c8':i===5?'#d6683d':'#267761',7)))+txt(360,332,'SAMPLE '+v[0]+' / 12',ink,16))
+}
+scenes.motor=({data:d,rows},v)=>{
+  let s=many(23,i=>path([[i*32,0],[i*32,336]],'#193860',1))+many(11,i=>path([[0,32*i],[720,32*i]],'#193860',1))
+  s+=rect(5,99,61,142,'#ec705e',6)+rect(297,99,61,142,'#418cce',6)+txt(35,177,'N',cream,26)+txt(328,177,'S',cream,26)
+  s+=many(6,i=>path([[66,112+22*i],[296,112+22*i]],'#89b9ea',1,'stroke-dasharray="4 6"'))
+  const theta=v[0]*Math.PI/180,dx=92*Math.sin(theta),dy=92*Math.cos(theta)
+  const poly=[[181-dx,170+dy],[181+dx,170-dy]]
+  s+=path(poly,'#ffc582',16)+path(poly,'#753922',2)
+  s+=circle(181,170,14,'#ffdfbc')+circle(181,170,6,'#244675')
+  s+=path([[181,170],rotate(181,170,99,90+v[0])],mint,3)+circle(...rotate(181,170,99,90+v[0]),6,mint)
+  const peak=Math.max(...rows[0].map(Math.abs))||1
+  const curve=d.curve.map(([a,t])=>[418+a*.79,165-103*t/peak])
+  s+=path([[400,165],[711,165]],gray,2)+path(curve,gold,3)+circle(...curve[v[0]/5],9,mint)
+  return frame(s+txt(184,321,'COIL  /  '+v[0]+'°',ink,18)+txt(550,321,'TORQUE  /  mN·m',ink,18))
+}

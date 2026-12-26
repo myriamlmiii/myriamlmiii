@@ -2,17 +2,17 @@ const {readFileSync}=require('node:fs')
 const {join}=require('node:path')
 const test=require('node:test'),assert=require('node:assert/strict'),vm=require('node:vm')
 const context=vm.createContext({})
-for(const file of 'catalog records heaps observer dorms air neural stream kafka logs hive hdfs climate motor experiments diagrams'.split(' ')) {
+for(const file of 'catalog records heaps observer dorms air neural stream kafka logs hive hdfs climate motor experiments diagrams designs scenes instruments'.split(' ')) {
   vm.runInContext(readFileSync(join(__dirname,'../docs',file+'.js'),'utf8'),context,{filename:file})
 }
-const {experiments,catalog,draw}=vm.runInContext('({experiments,catalog,draw})',context)
+const {experiments,catalog,scenes}=vm.runInContext('({experiments,catalog,scenes})',context)
 let count=0
 for(const [,slug] of catalog) test(slug,()=>{
   const {fields,run}=experiments[slug]
   const args=fields.map(f=>f[1])
   function exercise(params){
     const out=run(...params)
-    const markup=draw(out)
+    const markup=scenes[slug](out,params,0)
     assert.ok(markup.length>5||slug==='hive')
     assert.doesNotMatch(markup,/<script>|NaN|undefined/)
     count++

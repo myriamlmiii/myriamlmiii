@@ -65,7 +65,18 @@ I deployed a tutor for **600 engineering students** at Al Akhawayn University. I
 
 </details>
 
-**Tools I use** &nbsp; `Python` `PyTorch` `OpenCV` `FastAPI` `TypeScript` `Next.js` `SQL` `Docker`
+### Tools I use
+
+<p align="center">
+  <a href="https://www.python.org/"><img src="./assets/tools/python.svg" height="76" alt="Python"></a>
+  <a href="https://pytorch.org/"><img src="./assets/tools/pytorch.svg" height="76" alt="PyTorch"></a>
+  <a href="https://opencv.org/"><img src="./assets/tools/opencv.svg" height="76" alt="OpenCV"></a>
+  <a href="https://fastapi.tiangolo.com/"><img src="./assets/tools/fastapi.svg" height="76" alt="FastAPI"></a>
+  <a href="https://www.typescriptlang.org/"><img src="./assets/tools/typescript.svg" height="76" alt="TypeScript"></a>
+  <a href="https://nextjs.org/"><img src="./assets/tools/nextjs.svg" height="76" alt="Next.js"></a>
+  <a href="https://www.postgresql.org/docs/current/sql.html"><img src="./assets/tools/sql.svg" height="76" alt="SQL"></a>
+  <a href="https://www.docker.com/"><img src="./assets/tools/docker.svg" height="76" alt="Docker"></a>
+</p>
 
 ### GitHub activity
 

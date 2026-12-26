@@ -35,7 +35,7 @@ define('connect',[['Shift earnings',300,50,1500,5,' MAD'],['Set aside',10,0,30,1
 define('darija',[['Query','بزاف',Object.keys(records.neighbors)],['Similarity cutoff',0.7,0.5,0.95,0.01]],(word,t)=>{
   const rows=records.neighbors[word],count=rows.filter(([,v])=>v>=t).length
   return output([['Closest term',rows[0][0]],['Cosine',rows[0][1].toFixed(3)],['Above cutoff',count+' / 5']],
-    count?'Highlighted terms meet the cutoff. Similarity reflects shared context.':'No saved term clears this cutoff.',{rows,threshold:t},'bars',rows.map(([k,v])=>[k,v,v>=t]))
+    count?'Filled diamonds mark terms that meet the cutoff. Similarity reflects shared context.':'No saved term clears this cutoff.',{rows,threshold:t},'bars',rows.map(([k,v])=>[k,v,v>=t]))
 })
 define('observer',[['World','swarm',['swarm','chaos','gravity']],['Gravity',28,0,80],['Steps',130,10,300,10]],(mode,gravity,steps)=>{
   let bodies=range(32).map(i=>({id:i,x:600+Math.cos(i*2.4)*(100+8*i),y:360+Math.sin(i*2.4)*(80+5*i),vx:Math.sin(i),vy:Math.cos(i),mass:18+i%5}))
@@ -76,7 +76,7 @@ define('puzzle',[['Scramble',16,4,22,2],['Heuristic','Manhattan',['Manhattan','M
   }
   throw Error('Search exceeded budget')
 })
-define('papers',[['Citation graph','Original',['Original','Introduce cycle']],['Reading round',4,1,8]],(mode,step)=>{
+define('papers',[['Citation graph','Original',['Original','Introduce cycle']],['Reading round',4,1,7]],(mode,step)=>{
   const graph=[mode==='Original'?[]:[9],[0],[1],[2],[0,2],[3,4],[1],[5,6],[4],[7,8]]
   const done=new Set(),layers=[]
   while(done.size<10){
@@ -120,7 +120,7 @@ define('baseline',[['Message','the quiet campus train']],input=>{
   const tokens=words(input),vocab=[...new Set(corpus.flat())]
   const raw=vocab.map(w=>tokens.filter(t=>t===w).length*(1+Math.log(4/(1+corpus.filter(d=>d.includes(w)).length))))
   const norm=Math.hypot(...raw),rows=vocab.map((w,i)=>[w,raw[i]/(norm||1)]).sort((a,b)=>b[1]-a[1])
-  return output([['Top term',norm?rows[0][0]:'—'],['Tokens',tokens.length],['Vocabulary',vocab.length]],norm?'Longer bars identify stronger features.':'No known terms. Try “quiet campus”.',{corpus,rows},'bars',rows)
+  return output([['Top term',norm?rows[0][0]:'—'],['Tokens',tokens.length],['Vocabulary',vocab.length]],norm?'Larger words have higher weights.':'No known terms. Try “quiet campus”.',{corpus,rows},'bars',rows)
 })
 define('neighbors',[['Vector','A',['A','B','C','D','E','F']],['Preprocessing','Standardize',['Standardize','Raw']]],(id,method)=>{
   const vectors=[[2,8,160],[5,3,120],[1,9,125],[4,6,200],[9,1,142],[3,8,190]]
@@ -198,7 +198,7 @@ define('incubator',[['Founder needs','Product + funding',['Product + funding','D
 define('shop',[['Style','Tee',['Tee','Sweatshirt']],['Size','M',['S','M','L','XL']],['Units',3,1,8]],(style,size,n)=>{
   const prices={Tee:160,Sweatshirt:320},stock={Tee:[2,5,7,3],Sweatshirt:[3,2,0,4]}[style],sizes=['S','M','L','XL']
   const units=Math.min(stock[sizes.indexOf(size)],n),total=units*prices[style]
-  return output([['Available',units+' / '+n],['Basket',total+' MAD'],['Missing',n-units]],'Available units by size. The highlighted bar is your selection.',{stock,units,total},'bars',stock.map((s,i)=>[sizes[i],s,size===sizes[i]]))
+  return output([['Available',units+' / '+n],['Basket',total+' MAD'],['Missing',n-units]],'Choose a size to see available stock.',{stock,units,total},'bars',stock.map((s,i)=>[sizes[i],s,size===sizes[i]]))
 })
 define('plans',[['Current plan','Standard',['Basic','Standard','Premium']],['Screens',3,1,6]],(plan,n)=>{
   const capacity={Basic:1,Standard:2,Premium:4},recommended=Object.keys(capacity).find(k=>capacity[k]>=n)||'None'
