@@ -1,15 +1,27 @@
+# Meriem Lmoubariki
+
+**Applied AI Engineer and Researcher** · Morocco · Open to international relocation
+
+I work on computer vision, language technology and data systems. I’m looking for a full-time engineering role where I can take a model from evaluation to deployment.
+
+[Portfolio](https://www.meriemlmoubariki.pro/) · [Research](https://www.meriemlmoubariki.pro/#record) · [Interactive lab](https://myriamlmiii.github.io/myriamlmiii/) · [Project index](./PROJECTS.md) · [LinkedIn](https://www.linkedin.com/in/meriem-lmoubariki-591710351/) · [Email](mailto:m.lmoubariki@aui.ma)
+
+## Systems I built
+
+- **[SOVA](https://www.meriemlmoubariki.pro/work/sova)** reads text and describes scenes in Moroccan Darija and English. I reduced the median delay from a question to the first spoken word from **4.40 to 0.94 seconds**. [Try the audio queue](https://myriamlmiii.github.io/myriamlmiii/#sova)
+- **[Calculus II tutor](https://www.meriemlmoubariki.pro/work/calculus-tutor)** serves **600 engineering students** at Al Akhawayn University. Each answer cites a lecture slide. The tutor answered **47 of 50** questions correctly on a course evaluation set. [Query sample notes](https://myriamlmiii.github.io/myriamlmiii/#tutor)
+
+## Code you can run
+
+| Engineering question | Implementation | How to check it |
+| --- | --- | --- |
+| Does a forecast accidentally use future observations? | [Rolling forecast comparison](https://github.com/myriamlmiii/montreal-aqi-forecasting-ml-comparative-study/tree/main/demo) | [Change a target hour and check that the prediction stays the same](https://github.com/myriamlmiii/montreal-aqi-forecasting-ml-comparative-study/blob/main/demo/compare-windows.test.cjs) |
+| How much search does a better heuristic save? | [A* solver in Python](https://github.com/myriamlmiii/15-puzzle-ai-heuristics/blob/main/15puzzle/search.py) | [Check optimality on 414 boards](https://github.com/myriamlmiii/15-puzzle-ai-heuristics#a-reproducible-benchmark) |
+| Do spelling variants stay close in Moroccan Darija? | [Word2Vec notebook](https://github.com/myriamlmiii/darija-word2vec-nlp/blob/main/nlp_final.ipynb) | [Compare nearest neighbors](https://myriamlmiii.github.io/myriamlmiii/#darija) |
+
+## Research in energy systems
+
 <a href="https://myriamlmiii.github.io/myriamlmiii/#noor"><img src="./assets/research.svg" width="100%" alt="Meriem Lmoubariki · Predictive maintenance and AI research"></a>
-
-<p align="center">
-  <a href="https://myriamlmiii.github.io/myriamlmiii/"><strong>Run 31 experiments ↗</strong></a> &nbsp; · &nbsp;
-  <a href="https://www.meriemlmoubariki.pro/#record"><strong>Research</strong></a> &nbsp; · &nbsp;
-  <a href="https://meriemlmoubariki.pro"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
-  <a href="./PROJECTS.md"><strong>Project index</strong></a> &nbsp; · &nbsp;
-  <a href="https://linkedin.com/in/meriem-lmoubariki-591710351">LinkedIn</a> &nbsp; · &nbsp;
-  <a href="mailto:m.lmoubariki@aui.ma">Email</a>
-</p>
-
-I’m Meriem, a **predictive maintenance researcher** and applied AI engineer based in Morocco. I study how early we can detect equipment failures and how maintenance teams can use that time to plan repairs.
 
 ### [Predicting failures at the Noor Ouarzazate solar complex](https://mrforum.com/product/9781644904091-28/)
 
@@ -32,14 +44,6 @@ Change the weather to [reroute a campus delivery](https://myriamlmiii.github.io/
   <a href="https://meriemlmoubariki.pro/work/calculus-tutor"><img src="./assets/tutor.svg" width="32%" alt="Calculus II tutor · See how it cites lecture slides"></a>
   <a href="https://github.com/myriamlmiii/connect-cih-hackathon"><img src="./assets/connect.svg" width="32%" alt="Connect · Open the courier payout prototype"></a>
 </p>
-
-**[SOVA](https://meriemlmoubariki.pro/work/sova) · Computer vision and speech**  
-I built smart glasses that read text and describe scenes in Darija and English for blind and low-vision people. I measured the delay from a question to the first spoken word and cut the median from **4.40 s to 0.94 s**.
-
-**[Calculus II assistant](https://meriemlmoubariki.pro/work/calculus-tutor) · Retrieval-augmented generation**  
-I deployed a tutor for **600 engineering students** at Al Akhawayn University. It retrieves course material before generating an answer and links to the supporting lecture slide so students can check the result.
-
-[Try SOVA’s audio queue](https://myriamlmiii.github.io/myriamlmiii/#sova) · [Query the tutor’s sample notes](https://myriamlmiii.github.io/myriamlmiii/#tutor) · [Inspect Connect’s payout model](https://myriamlmiii.github.io/myriamlmiii/#connect)
 
 ### Explore the code
 
@@ -78,13 +82,4 @@ I deployed a tutor for **600 engineering students** at Al Akhawayn University. I
   <a href="https://www.docker.com/"><img src="./assets/tools/docker.svg" height="76" alt="Docker"></a>
 </p>
 
-### GitHub activity
-
-<p align="center">
-  <a href="./PROJECTS.md"><img width="49%" src="./assets/project-map.svg" alt="28 public projects in six categories · Browse the project index"></a>
-  <a href="https://github.com/myriamlmiii?tab=overview"><img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=myriamlmiii&hide_border=true&background=073B39&stroke=28615D&ring=FFB76B&fire=FFB76B&currStreakLabel=A7E1D1&currStreakNum=FFF5DF&sideNums=FFF5DF&sideLabels=A7E1D1&dates=B2D1C8&border_radius=14" alt="Public contributions and streaks · See my GitHub activity"></a>
-</p>
-
-<p align="center">
-  <a href="./PROJECTS.md">Browse all 28 projects →</a> &nbsp; &nbsp; <img align="center" alt="Profile views" src="https://komarev.com/ghpvc/?username=myriamlmiii&color=11695e&style=flat-square&label=PROFILE+VIEWS">
-</p>
+[Browse the project index](./PROJECTS.md) · [Run the experiments](https://myriamlmiii.github.io/myriamlmiii/)
