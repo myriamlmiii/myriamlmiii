@@ -2,14 +2,29 @@
 
 **Applied AI Engineer and Researcher** · Morocco · Open to international relocation
 
-I work on computer vision, language technology and data systems. I’m looking for a full-time engineering role where I can take a model from evaluation to deployment.
+I build assistive technology in Moroccan Darija and English. My work spans computer vision, speech and machine learning for energy systems. I’m looking for a full-time engineering role.
 
 [Portfolio](https://www.meriemlmoubariki.pro/) · [Research](https://www.meriemlmoubariki.pro/#record) · [Interactive lab](https://myriamlmiii.github.io/myriamlmiii/) · [Project index](./PROJECTS.md) · [LinkedIn](https://www.linkedin.com/in/meriem-lmoubariki-591710351/) · [Email](mailto:m.lmoubariki@aui.ma)
 
-## Systems I built
+## Open source
 
-- **[SOVA](https://www.meriemlmoubariki.pro/work/sova)** reads text and describes scenes in Moroccan Darija and English. I reduced the median delay from a question to the first spoken word from **4.40 to 0.94 seconds**. [Try the audio queue](https://myriamlmiii.github.io/myriamlmiii/#sova)
-- **[Calculus II tutor](https://www.meriemlmoubariki.pro/work/calculus-tutor)** serves **600 engineering students** at Al Akhawayn University. Each answer cites a lecture slide. The tutor answered **47 of 50** questions correctly on a course evaluation set. [Query sample notes](https://myriamlmiii.github.io/myriamlmiii/#tutor)
+- **[Microsoft VS Code · pull request #355028](https://github.com/microsoft/vscode/pull/355028)**. I proposed a fix for opacity loss in the color picker. In isolated tests, **all 256 alpha values** survived a round trip through either RGB or HSL. Before the fix, 155 changed in each format. [Bug report](https://github.com/microsoft/vscode/issues/355027)
+- **[NVDA screen reader · code review](https://github.com/nvaccess/nvda/pull/21359#pullrequestreview-6534689883)**. I reproduced an Arabic reading-order bug. Splitting a sentence into two OCR fragments changed the order of the words. [Run my 60-layout Python experiment](./research/ocr/README.md)
+- **[Darija Open Dataset · pull request #220](https://github.com/darija-open-dataset/dataset/pull/220)**. I submitted 50 English translations of Moroccan Darija sentences and preserved both source spellings. [Translation task](https://github.com/darija-open-dataset/dataset/issues/94)
+
+## Selected work
+
+<p align="center">
+  <a href="https://meriemlmoubariki.pro/work/sova"><img src="./assets/sova.svg" width="32%" alt="SOVA smart glasses prototype · Read the case study"></a>
+  <a href="https://meriemlmoubariki.pro/work/calculus-tutor"><img src="./assets/tutor.svg" width="32%" alt="Calculus II tutor · See how it cites lecture slides"></a>
+  <a href="https://github.com/myriamlmiii/connect-cih-hackathon"><img src="./assets/connect.svg" width="32%" alt="Connect · Open the courier payout prototype"></a>
+</p>
+
+**[SOVA smart glasses](https://www.meriemlmoubariki.pro/work/sova)** read text and describe scenes in Moroccan Darija and English. I cut the median time from a question to the first spoken word from **4.40 to 0.94 seconds**. Twenty people tested the glasses, including four visually impaired users. The project used over 250 GB of raw Darija speech and text. [Try the audio queue](https://myriamlmiii.github.io/myriamlmiii/#sova)
+
+**[Calculus II tutor](https://www.meriemlmoubariki.pro/work/calculus-tutor)** serves **600 engineering students** at Al Akhawayn University. Each answer cites a lecture slide. The tutor answered **47 of 50** questions correctly on a course evaluation set. [Query sample notes](https://myriamlmiii.github.io/myriamlmiii/#tutor)
+
+**[Connect](https://github.com/myriamlmiii/connect-cih-hackathon)** splits courier payouts using integer centimes and simulated banking APIs. [Playwright tests](https://github.com/myriamlmiii/connect-cih-hackathon/blob/story-mode/e2e/journey.spec.ts) cover the payout flow and Arabic layout. [Try a payout](https://myriamlmiii.github.io/myriamlmiii/#connect)
 
 ## Code you can run
 
@@ -33,19 +48,11 @@ I analyzed **18 months** of operating logs from **7,400 heliostats**, the mirror
 
 <a href="https://myriamlmiii.github.io/myriamlmiii/#noor"><img src="./assets/warning-window.svg" width="100%" alt="Synthetic warning example. Alerts 60 and 72 hours before failure meet the target. A 12-hour warning arrives too late. Try the interactive experiment."></a>
 
-### [Explore the interactive lab](https://myriamlmiii.github.io/myriamlmiii/)
+## [Explore the interactive lab](https://myriamlmiii.github.io/myriamlmiii/)
 
 Change the weather to [reroute a campus delivery](https://myriamlmiii.github.io/myriamlmiii/#dorms?v0=East&v1=Snow&v2=6), [schedule an audio cue in Darija](https://myriamlmiii.github.io/myriamlmiii/#sova) or [split a courier payout](https://myriamlmiii.github.io/myriamlmiii/#connect). Each experiment shows its inputs, method and results. You can download a run as JSON.
 
-### Selected engineering projects
-
-<p align="center">
-  <a href="https://meriemlmoubariki.pro/work/sova"><img src="./assets/sova.svg" width="32%" alt="SOVA smart glasses prototype · Read the case study"></a>
-  <a href="https://meriemlmoubariki.pro/work/calculus-tutor"><img src="./assets/tutor.svg" width="32%" alt="Calculus II tutor · See how it cites lecture slides"></a>
-  <a href="https://github.com/myriamlmiii/connect-cih-hackathon"><img src="./assets/connect.svg" width="32%" alt="Connect · Open the courier payout prototype"></a>
-</p>
-
-### Explore the code
+## More projects
 
 <p align="center">
   <a href="https://github.com/myriamlmiii/darija-word2vec-nlp/blob/main/nlp_final.ipynb"><img width="49%" src="./assets/darija.svg" alt="Darija Word2Vec terminal showing three spelling variants of بزاف. Open the notebook."></a>
@@ -54,7 +61,6 @@ Change the weather to [reroute a campus delivery](https://myriamlmiii.github.io/
 
 - **[Darija Word2Vec](https://github.com/myriamlmiii/darija-word2vec-nlp/blob/main/nlp_final.ipynb)** · I trained 100-dimensional skip-gram embeddings. The closest match to **بزاف** (“a lot”) was **بزااف**, the same word stretched for emphasis, with a cosine similarity of **0.899**.
 - **[The Observer](https://github.com/myriamlmiii/the-observer)** · I track prediction error and compute Shannon entropy over particle speeds to explore when motion becomes hard to predict. [Run the simulation](https://the-observer.pages.dev/observe).
-- **[Connect](https://github.com/myriamlmiii/connect-cih-hackathon)** · This hackathon prototype splits courier payouts using integer centimes and simulated banking APIs. [Playwright tests](https://github.com/myriamlmiii/connect-cih-hackathon/blob/story-mode/e2e/journey.spec.ts) cover the payout flow and Arabic layout.
 
 <details>
 <summary><strong>Implementation notes, benchmarks and tests</strong></summary>
@@ -69,7 +75,7 @@ Change the weather to [reroute a campus delivery](https://myriamlmiii.github.io/
 
 </details>
 
-### Tools I use
+## Tools I use
 
 <p align="center">
   <a href="https://www.python.org/"><img src="./assets/tools/python.svg" height="76" alt="Python"></a>
