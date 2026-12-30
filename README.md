@@ -103,18 +103,19 @@ In my ICEF 2026 study, a spiking neural network predicted failures **48 to 72 ho
 ### 🏅 Achievements
 
 <p align="center">
-  <img width="96%" src="https://github-profile-trophy.vercel.app/?username=myriamlmiii&theme=tokyonight&no-frame=true&column=6&margin-w=8" alt="GitHub trophies">
+  <img width="100%" src="./assets/awards.svg" alt="Joint first for SOVA at AUI Innovation Fair 2026, first for AgriVerse at UFV Ideation Jam 2025, second at ALX × AUI Data Analytics Hackathon 2025">
 </p>
-
-| Recognition | Project |
-| --- | --- |
-| 🏆 AUI Innovation Fair · Joint first place, 2026 | SOVA smart glasses |
-| 🥇 UFV Community Ideation Jam · First place, 2025 | AgriVerse |
-| 🥈 ALX × AUI Data Analytics Hackathon · Second place, 2025 | Data analytics |
 
 ### 🐍 My contribution snake
 
 <img src="./assets/snake.svg" width="100%" alt="Animated calendar of my GitHub contributions through December 30, 2026">
+
+## 🎯 Current Focus
+
+| Building | Evaluating |
+| --- | --- |
+| Darija speech and assistive vision | Which words still fail on unseen questions? |
+| Retrieval and customer service agents | When should an agent ask someone to step in? |
 
 ## 💬 Connect With Me
 
