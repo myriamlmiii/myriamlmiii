@@ -8,6 +8,27 @@ Each demo identifies the data it uses. Some run an algorithm, some replay saved 
 
 [Language and vision](#language-and-vision) · [Models and simulations](#models-and-simulations) · [Products and prototypes](#products-and-prototypes) · [Data engineering](#data-engineering) · [Algorithms and developer tools](#algorithms-and-developer-tools) · [Hardware](#hardware)
 
+## Featured engineering projects
+
+[Browse the workflow diagrams](./WORKFLOWS.md) · [Meeting Intelligence](https://myriamlmiii.github.io/myriamlmiii/meetings/) · [Differential-drive simulator](https://myriamlmiii.github.io/myriamlmiii/robotics/)
+
+- **[SOVA smart glasses](https://github.com/myriamlmiii/sova-smart-glasses)** · [Workflow](./docs/workflows/sova.svg)  
+  Vision rules bypass the language model for warnings. The queue can interrupt a long description.
+- **[Calculus II · Retrieval with citations](https://github.com/myriamlmiii/aui-calculus-rag-assistant)** · [Workflow](./docs/workflows/calculus.svg)  
+  The retrieval layer fuses keyword and vector results. The assistant should decline a question it cannot support with course material.
+- **[Customer center agents](https://github.com/myriamlmiii/aui-customer-center-agents)** · [Workflow](./docs/workflows/center.svg)  
+  Sensitive requests go directly to staff. The public examples use synthetic messages and stop at draft review.
+- **[KMUTT · Research reporting](https://github.com/myriamlmiii/kmutt-aromatase-virtual-screening)** · [Workflow](./docs/workflows/kmutt.svg)  
+  The public view uses three aggregate values. The separate synthetic validation example does not reconstruct the study.
+- **[UFV · Crop vision evaluation](https://github.com/myriamlmiii/ufv-crop-disease-vision)** · [Workflow](./docs/workflows/crop.svg)  
+  The public evaluator generates a confusion matrix from test rows only. It includes an illustrative dataset.
+- **[Freelance automation](https://github.com/myriamlmiii/ai-automation-portfolio)** · [Workflow](./docs/workflows/automation.svg)  
+  The standalone adapter retries transient failures twice. It never automatically emails the resulting draft.
+- **[U-Investors · Deal review](https://github.com/myriamlmiii/u-investors-deal-flow-architecture)** · [Workflow](./docs/workflows/investors.svg)  
+  Review time fell from 30 to 5 minutes per file. The architecture is public, while the examples use fictional deal details.
+- **[LLM and RAG evaluation](https://github.com/myriamlmiii/llm-and-rag-evaluation-toolkit)** · [Workflow](./docs/workflows/evaluation.svg)  
+  A duplicate document takes a slot but earns credit once. Cases with no relevant documents are scored separately.
+
 ## Language and vision
 
 - **[Moroccan Darija embeddings](https://github.com/myriamlmiii/darija-word2vec-nlp)** · [Run demo](https://myriamlmiii.github.io/myriamlmiii/#darija) · [Notebook](https://github.com/myriamlmiii/darija-word2vec-nlp/blob/main/nlp_final.ipynb)  

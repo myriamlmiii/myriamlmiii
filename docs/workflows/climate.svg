@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 336" width="1040" height="336" role="img" aria-labelledby="title desc">
+<title id="title">Raspberry Pi · Climate monitor</title><desc id="desc">The browser demonstration replays simulated readings and tracks rejected samples.</desc>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" orient="auto" refX="6" refY="3.5"><path d="M0 0 7 3.5 0 7Z" fill="#c0aaff"/></marker></defs>
+<rect width="1040" height="336" rx="22" fill="#11172c"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="32" y="47" fill="#f4f6ff" font-weight="700" font-size="28">Raspberry Pi · Climate monitor</text>
+<text x="1004" y="45" fill="#c0aaff" text-anchor="end" font-size="17" font-weight="bold" letter-spacing="2">WORKFLOW  /  12</text>
+<path d="M32 68H1008" stroke="#36415d"/>
+<g stroke="#c0aaff" fill="none" stroke-width="2.6" marker-end="url(#arrow)">
+<path d="M301 138 C350 138 333 183 379 183"/><path d="M301 262 C350 262 333 217 379 217"/>
+<path d="M657 183 C703 183 686 138 735 138"/><path d="M657 217 C703 217 686 262 735 262"/></g><g transform="translate(32 93)">
+<rect width="269" height="90" rx="13" fill="#1b243e" stroke="#394969" stroke-width="1.6"/>
+<text x="134.5" y="37" text-anchor="middle" font-size="22" font-weight="bold" fill="#f3f7ff">DHT11 sensor</text>
+<text x="134.5" y="67" text-anchor="middle" font-size="18" fill="#bfcee9">Temperature</text></g><g transform="translate(32 217)">
+<rect width="269" height="90" rx="13" fill="#1b243e" stroke="#394969" stroke-width="1.6"/>
+<text x="134.5" y="37" text-anchor="middle" font-size="22" font-weight="bold" fill="#f3f7ff">DHT11 sensor</text>
+<text x="134.5" y="67" text-anchor="middle" font-size="18" fill="#bfcee9">Relative humidity</text></g><g transform="translate(385 155)">
+<rect width="269" height="90" rx="13" fill="#273151" stroke="#c0aaff" stroke-width="1.6"/>
+<text x="134.5" y="37" text-anchor="middle" font-size="22" font-weight="bold" fill="#c0aaff">Reading check</text>
+<text x="134.5" y="67" text-anchor="middle" font-size="18" fill="#bfcee9">Validate each pair</text></g><g transform="translate(739 93)">
+<rect width="269" height="90" rx="13" fill="#1b243e" stroke="#394969" stroke-width="1.6"/>
+<text x="134.5" y="37" text-anchor="middle" font-size="22" font-weight="bold" fill="#f3f7ff">Dashboard</text>
+<text x="134.5" y="67" text-anchor="middle" font-size="18" fill="#bfcee9">Display latest sample</text></g><g transform="translate(739 217)">
+<rect width="269" height="90" rx="13" fill="#1b243e" stroke="#394969" stroke-width="1.6"/>
+<text x="134.5" y="37" text-anchor="middle" font-size="22" font-weight="bold" fill="#f3f7ff">Missing reading</text>
+<text x="134.5" y="67" text-anchor="middle" font-size="18" fill="#bfcee9">Keep last valid value</text></g></g></svg>

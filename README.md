@@ -1,15 +1,16 @@
 <div align="center">
-  <img width="100%" src="./assets/welcome.svg" alt="Meriem Lmoubariki · AI Engineer &amp; Researcher · Embedded Systems &amp; Robotics">
+  <img width="100%" src="./assets/engineering.svg" alt="Meriem Lmoubariki · AI Engineer &amp; Researcher · Embedded Systems &amp; Robotics">
   <br>
   <img src="https://komarev.com/ghpvc/?username=myriamlmiii&label=PROFILE+VIEWS&color=6954db&style=for-the-badge" alt="Profile views">
   <br>
-  <img width="88%" src="./assets/intro.svg" alt="Hi, I’m Meriem from Morocco. I build AI that speaks Darija.">
+  <img width="88%" src="./assets/interests.svg" alt="Hi, I’m Meriem from Morocco. I build AI that speaks Darija.">
   <br>
   <img src="https://img.shields.io/badge/Computer_Vision-2563EB?style=for-the-badge&logo=opencv&logoColor=white" alt="Computer vision">
   <img src="https://img.shields.io/badge/AI_Agents-8338EC?style=for-the-badge&logo=langchain&logoColor=white" alt="AI agents">
   <img src="https://img.shields.io/badge/Embedded_Systems-B51659?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="Embedded systems">
   <img src="https://img.shields.io/badge/Robotics-046D76?style=for-the-badge&logo=probot&logoColor=white" alt="Robotics">
   <h3>Al Akhawayn University · Morocco</h3>
+  <p><a href="./WORKFLOWS.md"><strong>15 project workflows</strong></a> · <a href="https://myriamlmiii.github.io/myriamlmiii/meetings/">Meeting agents</a> · <a href="https://myriamlmiii.github.io/myriamlmiii/robotics/">Robot simulator</a></p>
   <p>Arabic · French · English<br>Open to full-time AI engineering roles and international relocation</p>
   <a href="https://www.meriemlmoubariki.pro/"><img src="https://img.shields.io/badge/Portfolio-6D4AE6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/meriem-lmoubariki-591710351/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
@@ -32,6 +33,24 @@ I designed and 3D printed the frame, connected a Raspberry Pi and built a voice 
 On a replay of **420 requests**, SOVA went from handling **73% to 93%**. It handled 84 more requests without losing a previously successful case.
 
 [Portfolio case study](https://www.meriemlmoubariki.pro/work/sova) · [Watch the demo](https://github.com/myriamlmiii/sova-smart-glasses/blob/main/demo.mp4) · [Architecture and results](https://github.com/myriamlmiii/sova-smart-glasses) · [3D model](https://github.com/myriamlmiii/sova-smart-glasses/blob/main/hardware/sova_glasses.stl) · [Audio experiment](https://myriamlmiii.github.io/myriamlmiii/#sova)
+
+<a href="./WORKFLOWS.md"><img src="./docs/workflows/sova.svg" width="100%" alt="Camera and speech inputs feed a priority queue. Urgent warnings interrupt narration."></a>
+
+## 🇨🇦 Meeting Intelligence · UFV, Canada
+
+**“I can help if my calendar clears.”** Should an agent assign that person a task?
+
+At the University of the Fraser Valley, I studied who spoke when using **pyannote.audio** and the **AMI Meeting Corpus**. I built a follow-up prototype with four rule-based agents for decisions, action items, questions and uncertain commitments. Each draft note links back to a speaker and timestamp. A conditional offer stays unassigned.
+
+[**Explore the sample meeting**](https://myriamlmiii.github.io/myriamlmiii/meetings/) · [Workflow diagrams](./WORKFLOWS.md)
+
+## ⚙️ Embedded systems and robotics
+
+| Experiment | What to try |
+| --- | --- |
+| [Two-wheel robot](https://myriamlmiii.github.io/myriamlmiii/robotics/) | Reverse one wheel to spin in place. Vary the axle width to change the turn radius. [Motion model](./docs/robotics/drive.mjs) |
+| [Raspberry Pi climate monitor](https://github.com/myriamlmiii/iot-smart-temperature-humidity-monitor) | [Replay a missing DHT11 sample](https://myriamlmiii.github.io/myriamlmiii/#climate) and see how the display handles it. |
+| [DC motor build](https://github.com/myriamlmiii/electromagnetism-motor-applied-physics) | [Turn the coil](https://myriamlmiii.github.io/myriamlmiii/#motor) to explore the relationship between angle and torque. |
 
 ## 🚀 Selected projects
 
@@ -89,6 +108,8 @@ In my ICEF 2026 study, a **spiking neural network** predicted failures **48 to 7
 
 <br clear="left">
 <sub>[Noor III solar tower](https://commons.wikimedia.org/wiki/File:Ouarzazate_Power_Station_Noor_III_Solar_Tower.jpg) · Marc Lacoste · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · Resized</sub>
+
+[![Operating logs feed a spiking network. The failure forecast informs quantum-inspired repair planning.](./docs/workflows/noor.svg)](./WORKFLOWS.md)
 
 ## 🌍 Open Source
 

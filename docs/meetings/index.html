@@ -1,0 +1,38 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Meeting Intelligence · Meriem Lmoubariki</title><link rel="stylesheet" href="../lab-ui.css">
+<main><nav><a href="../">← Interactive lab</a><a href="https://github.com/myriamlmiii">Meriem Lmoubariki ↗</a></nav>
+<p class="tag">University of the Fraser Valley · Canada</p>
+<h1>Who actually agreed to help?</h1>
+<p>My UFV research used pyannote.audio and the AMI Meeting Corpus to identify who spoke when. In this follow-up, four rule-based agents distinguish decisions, tasks, questions and uncertain commitments.</p>
+<p><strong>Explore a fictional team meeting.</strong> Choose a line to see the evidence behind each draft note. This walkthrough replays saved results. No recording or account is needed.</p>
+<div class="grid"><section class="panel"><h2>Transcript</h2><div id="list"></div></section>
+<section id="result" class="panel" aria-live="polite"><small id="kind"></small><h2 id="title"></h2><p id="why"></p><blockquote id="quote"></blockquote><p id="source"></p><button id="next">Next turn →</button></section></div>
+<details><summary>How the workflow handles uncertainty</summary>
+<img src="../workflows/meeting.svg" alt="Timed transcript and speaker labels feed four agents. Each draft note links to its original cue.">
+<p>The prototype uses an explicit speaker tag first. If it is missing, a single speaker must cover more than half the cue with no competing label. It leaves ambiguous owners unassigned, keeps deadlines as spoken and sends nothing automatically.</p></details>
+<footer><a href="example.json" download>Download the sample and notes</a><a href="../robotics/">Try the robot simulator →</a></footer></main>
+<script type="module">
+const el=id=>document.getElementById(id);
+const data=await (await fetch("example.json")).json();
+const kinds={action:"Action agent",review:"Review agent",question:"Question agent",decision:"Decision agent"};
+const why={review:"A conditional offer needs confirmation. Nobody is assigned this task.",question:"A question can suggest work without assigning it. Check the discussion before treating it as resolved.",decision:"The speaker explicitly recorded a group decision. Verify the wording before sharing."};
+let current=0;
+function show(i){
+ current=i;
+ const t=data.turns[i], a=data.items.find(x=>x.cue===t.id);
+ el("kind").textContent=kinds[a.kind]+" · Draft";
+ el("title").textContent=a.kind==="review"?"Hold for human review":a.text;
+ el("why").textContent=a.kind==="action"?"Owner: "+a.owner+" · Due: "+(a.due||"unspecified")+". The speaker made a first-person commitment.":why[a.kind];
+ el("quote").textContent=t.quote;
+ el("source").textContent=t.speaker+" · "+t.start.slice(3,8);
+ [...el("list").children].forEach((b,j)=>b.setAttribute("aria-pressed",String(i===j)));
+}
+data.turns.forEach((t,i)=>{
+ const b=document.createElement("button"), name=document.createElement("b");
+ b.className="turn"; name.textContent=t.start.slice(3,8)+"  "+t.speaker;
+ b.append(name,document.createTextNode(t.quote));
+ b.onclick=()=>{show(i);if(innerWidth<=780) el("result").scrollIntoView({block:"nearest"})};
+ el("list").append(b);
+});
+el("next").onclick=()=>show((current+1)%data.turns.length);show(4);
+</script></html>

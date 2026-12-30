@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 216" width="1000" height="216" role="img" aria-label="Meriem Lmoubariki, AI Engineer and Researcher, Embedded Systems and Robotics">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="1" y2=".65"><stop stop-color="#125cdb"/><stop offset=".53" stop-color="#7536d8"/><stop offset="1" stop-color="#de4099"/></linearGradient>
+<linearGradient id="ocean"><stop stop-color="#38bdf8"/><stop offset="1" stop-color="#cf76fc"/></linearGradient>
+</defs>
+<style>@media(prefers-reduced-motion:no-preference){.waves{animation:swell 7s ease-in-out infinite alternate}.stars{animation:twinkle 2.5s ease-in-out infinite alternate}}@keyframes swell{to{transform:translate(-100px,4px)}}@keyframes twinkle{to{opacity:.32}}</style>
+<path fill="url(#ocean)" opacity=".65" d="M0 0H1000V187Q803 145 577 193T0 169Z"/>
+<path fill="url(#sky)" d="M0 0H1000V159Q800 126 542 173T0 146Z"/>
+<path class="waves" fill="url(#sky)" opacity=".7" d="M0 0H1120V168Q953 208 650 167T0 188Z"/>
+<g class="stars" fill="#fff"><path d="m104 43 3 10 10 3-10 3-3 10-3-10-10-3 10-3zM865 81l3 12 12 3-12 3-3 12-3-12-12-3 12-3z"/><circle cx="912" cy="42" r="4"/><circle cx="188" cy="129" r="3"/><circle cx="744" cy="24" r="3"/><circle cx="58" cy="122" r="2"/></g>
+<g text-anchor="middle" fill="#fff" font-family="Arial,Helvetica,sans-serif"><text x="500" y="88" font-size="64" font-weight="bold" letter-spacing="-2">Meriem Lmoubariki</text><text x="500" y="134" font-size="28" letter-spacing=".25">AI Engineer &amp; Researcher · Embedded Systems &amp; Robotics</text></g></svg>
