@@ -1,113 +1,127 @@
-<a href="https://www.meriemlmoubariki.pro/"><img src="./assets/profile.svg" width="100%" alt="Meriem Lmoubariki · Applied AI and research · Morocco"></a>
+<div align="center">
+  <img width="100%" src="./assets/welcome.svg" alt="Meriem Lmoubariki · AI Engineer and Researcher">
+  <img width="88%" src="./assets/intro.svg" alt="Hi, I’m Meriem from Morocco. I build AI that speaks Darija.">
+  <br>
+  <img src="https://img.shields.io/badge/Computer_Vision-2563EB?style=for-the-badge&logo=opencv&logoColor=white" alt="Computer vision">
+  <img src="https://img.shields.io/badge/AI_Agents-8338EC?style=for-the-badge&logo=langchain&logoColor=white" alt="AI agents">
+  <img src="https://img.shields.io/badge/RAG-008675?style=for-the-badge&logo=databricks&logoColor=white" alt="Retrieval augmented generation">
+  <img src="https://img.shields.io/badge/Machine_Learning-D53A78?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Machine learning">
+  <h3>Al Akhawayn University · Morocco</h3>
+  <p>Arabic · French · English<br>Open to full-time AI engineering roles and international relocation</p>
+  <a href="https://www.meriemlmoubariki.pro/"><img src="https://img.shields.io/badge/Portfolio-6D4AE6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/meriem-lmoubariki-591710351/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:m.lmoubariki@aui.ma"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</div>
 
-<p align="center">
-  <a href="https://www.meriemlmoubariki.pro/"><img src="./assets/links/portfolio.svg" width="132" alt="Portfolio"></a>
-  <a href="https://myriamlmiii.github.io/myriamlmiii/"><img src="./assets/links/lab.svg" width="132" alt="Try the interactive lab"></a>
-  <a href="https://www.linkedin.com/in/meriem-lmoubariki-591710351/"><img src="./assets/links/linkedin.svg" width="132" alt="LinkedIn"></a>
-  <a href="mailto:m.lmoubariki@aui.ma"><img src="./assets/links/email.svg" width="132" alt="Email me at m.lmoubariki@aui.ma"></a>
-</p>
+## 🏆 [SOVA · AI smart glasses](https://www.meriemlmoubariki.pro/work/sova)
 
-<h2 align="center">Applied AI Engineer &amp; Researcher</h2>
+**The first Moroccan AI smart glasses, built for visually impaired users.**
 
-I’m Meriem. I build software that reads signs aloud in Moroccan Darija, helps students check an answer against their lecture slides and predicts when solar equipment might fail.
+[**Joint 1st place, Most Innovative Capstone Project**](https://aui.ma/news/human-intelligence-meets-ai-at-the-first-aui-innovation-fair) · AUI Innovation Fair, Fall 2026
 
-**Based in Morocco** · Open to full-time engineering roles and international relocation
+<a href="https://www.meriemlmoubariki.pro/work/sova"><img align="right" width="34%" src="https://raw.githubusercontent.com/myriamlmiii/sova-smart-glasses/main/hardware/glasses_front.jpg" alt="The printed SOVA frame with its camera"></a>
 
-## Featured work
+I designed and 3D printed the frame, connected a Raspberry Pi and built a voice assistant that reads signs and describes scenes in Moroccan Darija and English.
 
-<p align="center">
-  <a href="https://www.meriemlmoubariki.pro/work/sova"><img src="./assets/sova.svg" width="238" alt="SOVA smart glasses case study"></a>
-  <a href="https://www.meriemlmoubariki.pro/work/calculus-tutor"><img src="./assets/tutor.svg" width="238" alt="Calculus II tutor case study"></a>
-  <a href="https://doi.org/10.21741/9781644904091-28"><img src="./assets/noor.svg" width="238" alt="Noor Ouarzazate solar maintenance paper"></a>
-</p>
+On a replay of **420 requests**, SOVA went from handling **73% to 93%**. It handled 84 more requests without losing a previously successful case.
 
-### [SOVA](https://www.meriemlmoubariki.pro/work/sova) · Smart glasses for blind and low-vision users
+[Portfolio case study](https://www.meriemlmoubariki.pro/work/sova) · [Watch the demo](https://github.com/myriamlmiii/sova-smart-glasses/blob/main/demo.mp4) · [Architecture and results](https://github.com/myriamlmiii/sova-smart-glasses) · [3D model](https://github.com/myriamlmiii/sova-smart-glasses/blob/main/hardware/sova_glasses.stl) · [Audio experiment](https://myriamlmiii.github.io/myriamlmiii/#sova)
 
-SOVA reads text and describes scenes in Moroccan Darija and English. I cut the median time from a question to the first spoken word from **4.40 to 0.94 seconds**. Twenty people tested the glasses, including four with visual impairments.
+<br clear="right">
 
-**Best Capstone Project Innovation** · Al Akhawayn University · 1st among 99 projects
+## 🚀 What I Do
 
-[Try interrupting speech with a warning](https://myriamlmiii.github.io/myriamlmiii/#sova) · [Read the case study](https://www.meriemlmoubariki.pro/work/sova)
-
-### [Calculus II tutor](https://www.meriemlmoubariki.pro/work/calculus-tutor) · Retrieval with slide citations
-
-I built a tutor for **600 engineering students** at Al Akhawayn University. Each answer points to the lecture slide that supports it. The tutor answered **47 of 50 questions** correctly on the course evaluation set.
-
-[Ask a question about sample notes](https://myriamlmiii.github.io/myriamlmiii/#tutor) · [See how retrieval works](https://www.meriemlmoubariki.pro/work/calculus-tutor)
-
-### [Noor Ouarzazate](https://doi.org/10.21741/9781644904091-28) · Predictive maintenance
-
-How early can a solar plant spot a failing mirror? I studied **18 months of operating logs from 7,400 sun-tracking mirrors**. In the study, a spiking neural network predicted failures **48 to 72 hours** ahead with **91.3% accuracy**.
-
-<a href="https://myriamlmiii.github.io/myriamlmiii/#noor"><img src="./assets/warning-window.svg" width="100%" alt="Synthetic example. Warnings 60 and 72 hours before failure meet the target. A 12-hour warning comes too late."></a>
-
-[Read my ICEF 2026 paper](https://doi.org/10.21741/9781644904091-28) · [Slides (PDF)](https://www.meriemlmoubariki.pro/images/projects/ICEF26_Technical_Professional.pptx.pdf) · [Test the warning window](https://myriamlmiii.github.io/myriamlmiii/#noor) · [Python code](./research/noor/README.md)
-
-## Open source contributions
-
-**[NVDA screen reader](https://github.com/nvaccess/nvda/pull/21359#pullrequestreview-6534689883)** · In a code review, I showed how splitting an Arabic phrase across two OCR fragments could reverse the spoken words. [Reproduce the issue across 60 layouts](./research/ocr/README.md).
-
-**[Microsoft VS Code](https://github.com/microsoft/vscode/pull/355028)** · I [reported a color picker bug](https://github.com/microsoft/vscode/issues/355027) and proposed a fix. In isolated tests, converting colors to RGB or HSL and back changed 155 of 256 opacity values. My patch preserved all 256 in both formats.
-
-**[Darija Open Dataset](https://github.com/darija-open-dataset/dataset/pull/220)** · I submitted English translations for **50 Moroccan Darija sentences**, keeping both original spellings for each one.
-
-## Tech stack
-
-<p align="center">
-  <a href="https://www.python.org/"><img src="./assets/tools/python.svg" width="76" alt="Python"></a>
-  <a href="https://pytorch.org/"><img src="./assets/tools/pytorch.svg" width="76" alt="PyTorch"></a>
-  <a href="https://opencv.org/"><img src="./assets/tools/opencv.svg" width="76" alt="OpenCV"></a>
-  <a href="https://fastapi.tiangolo.com/"><img src="./assets/tools/fastapi.svg" width="76" alt="FastAPI"></a>
-  <a href="https://www.typescriptlang.org/"><img src="./assets/tools/typescript.svg" width="76" alt="TypeScript"></a>
-  <a href="https://nextjs.org/"><img src="./assets/tools/nextjs.svg" width="76" alt="Next.js"></a>
-  <a href="https://www.postgresql.org/docs/current/sql.html"><img src="./assets/tools/sql.svg" width="76" alt="SQL"></a>
-  <a href="https://www.docker.com/"><img src="./assets/tools/docker.svg" width="76" alt="Docker"></a>
-</p>
-
-| Area | Tools I use |
+| Project | Engineering work |
 | --- | --- |
-| Vision and speech | Python, PyTorch, OpenCV, YOLO, Vosk |
-| Language and retrieval | Gensim, Hugging Face, FAISS, LangChain |
-| Data and modeling | SQL, pandas, scikit-learn, TensorFlow, Spark, Kafka |
-| Applications and deployment | TypeScript, React, Next.js, FastAPI, PostgreSQL, Docker |
+| [Calculus II RAG assistant](https://github.com/myriamlmiii/aui-calculus-rag-assistant) | Designed for **600 students**. Each answer cites a lecture slide. The original suite has **325 automated tests**. |
+| [AUI customer center agents](https://github.com/myriamlmiii/aui-customer-center-agents) | Automated **20 email responses** and saved **3 hours per day**. The public demo shows when an agent hands a request to staff. |
+| [KMUTT virtual screening](https://github.com/myriamlmiii/kmutt-aromatase-virtual-screening) | Screened **51,837 compounds**. The research summary includes an aggregate notebook and a reported **0.978 ROC AUC**. |
+| [UFV crop disease vision](https://github.com/myriamlmiii/ufv-crop-disease-vision) | Computer vision for crop health with **96.7% reported accuracy**. |
+| [Freelance automation](https://github.com/myriamlmiii/ai-automation-portfolio) | Workflows for n8n, Make and Zapier with LLM calls and human review. |
+| [U-Investors deal flow](https://github.com/myriamlmiii/u-investors-deal-flow-architecture) | Ten agents helped cut file review time from **30 to 5 minutes** across a pipeline of **575 internal and 2,000 external startups**. |
+| [LLM and RAG evaluation toolkit](https://github.com/myriamlmiii/llm-and-rag-evaluation-toolkit) | Score retrieval, abstention and handoffs in Python. Includes sample cases and regression tests. |
 
-## Interactive lab
+## 🛠️ Tech Stack
+
+### AI, vision and speech
 
 <p align="center">
-  <a href="https://myriamlmiii.github.io/myriamlmiii/#darija"><img width="360" src="./assets/darija.svg" alt="Compare spelling variants of بزاف in Darija Word2Vec"></a>
-  <a href="https://myriamlmiii.github.io/myriamlmiii/#observer"><img width="360" src="./assets/observer.svg" alt="Explore the motion of particles in The Observer"></a>
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,raspberrypi&theme=dark" alt="Python, PyTorch, TensorFlow, scikit-learn, OpenCV, Raspberry Pi"><br>
+  <img src="https://img.shields.io/badge/YOLOv8_%2F_11-111827?style=for-the-badge&logo=ultralytics&logoColor=00C5FF" alt="YOLOv8 and YOLO11">
+  <img src="https://img.shields.io/badge/Whisper_%2B_LoRA-6342B5?style=for-the-badge" alt="Whisper with LoRA">
+  <img src="https://img.shields.io/badge/Ollama-20242B?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama">
+  <img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini">
+  <br>MiDaS · Piper TTS · Onshape CAD · Jupyter · RDKit
 </p>
 
-**[Darija Word2Vec](https://github.com/myriamlmiii/darija-word2vec-nlp/blob/main/nlp_final.ipynb)** · Can a model recognize an elongated spelling? The nearest neighbor to **بزاف** (“a lot”) was **بزااف**, the same word with an extra vowel. [Compare the spellings](https://myriamlmiii.github.io/myriamlmiii/#darija).
-
-**[The Observer](https://github.com/myriamlmiii/the-observer)** · I measure prediction error and the spread of particle speeds to explore when motion becomes hard to predict. [Run the simulation](https://the-observer.pages.dev/observe).
-
-**[Connect](https://github.com/myriamlmiii/connect-cih-hackathon)** · Split a courier’s earnings into spending and savings using integer centimes and simulated banking APIs. [Try a payout](https://myriamlmiii.github.io/myriamlmiii/#connect) · [See the tests](https://github.com/myriamlmiii/connect-cih-hackathon/blob/story-mode/e2e/journey.spec.ts).
-
-<details>
-<summary><strong>More code, benchmarks and reproducible tests</strong></summary>
-
-| Engineering question | Implementation | How to check it |
-| --- | --- | --- |
-| Does a forecast accidentally use future observations? | [Rolling forecast comparison](https://github.com/myriamlmiii/montreal-aqi-forecasting-ml-comparative-study/tree/main/demo) | [Change a target hour and check that the prediction stays the same](https://github.com/myriamlmiii/montreal-aqi-forecasting-ml-comparative-study/blob/main/demo/compare-windows.test.cjs) |
-| How much search does a better heuristic save? | [A* solver in Python](https://github.com/myriamlmiii/15-puzzle-ai-heuristics/blob/main/15puzzle/search.py) | [Check optimality on 414 boards](https://github.com/myriamlmiii/15-puzzle-ai-heuristics#a-reproducible-benchmark) |
-| Do spelling variants stay close in Moroccan Darija? | [Word2Vec notebook](https://github.com/myriamlmiii/darija-word2vec-nlp/blob/main/nlp_final.ipynb) | [Compare nearest neighbors](https://myriamlmiii.github.io/myriamlmiii/#darija) |
-
-| System | Engineering detail | Inspect |
-| --- | --- | --- |
-| Darija NLP | The notebook trains on 1 million sentences with a context window of 5 and 10 negative samples. The report also covers a 3 million sentence run. | [Training report](https://github.com/myriamlmiii/darija-word2vec-nlp/blob/main/darija_word2vec_final_report.pdf) |
-| Computer vision | The tuned CIFAR-10 CNN reached 72.4% validation accuracy and 67.3% test accuracy. Cats and dogs were a frequent source of errors. | [Keras notebook](https://github.com/myriamlmiii/computer-vision-cnn/blob/main/cnn_cifar10.ipynb) |
-| Simulation | Each step updates particle velocities and positions. The analysis groups speeds into 24 bins to estimate entropy. | [Physics](https://github.com/myriamlmiii/the-observer/blob/master/lib/physics.js) · [Analysis](https://github.com/myriamlmiii/the-observer/blob/master/lib/analysis.js) |
-| Algorithms | Our Python Fibonacci heap uses cascading cuts for decrease-key. Tests cover minimum updates, invalid key increases and deletion. | [Heap](https://github.com/myriamlmiii/fibonacci-heap-algorithm/blob/main/src/fibonacci_heap.py) · [Tests](https://github.com/myriamlmiii/fibonacci-heap-algorithm/blob/main/tests/test_decrease_delete.py) |
-| Data engineering | A PySpark job filters invalid quantities and prices, calculates revenue per line item and aggregates sales by hour. | [Spark job](https://github.com/myriamlmiii/E-Commerce-Customer-Behavior-Analysis-BigData/blob/master/app.py) |
-
-</details>
-
-<a href="./PROJECTS.md"><img src="./assets/index.svg" width="100%" alt="Explore the index of 28 public projects across six areas"></a>
+### Agents, search and automation
 
 <p align="center">
-  <a href="./PROJECTS.md"><strong>Project index</strong></a> ·
+  <img src="https://img.shields.io/badge/OpenAI_Agents-087F68?style=for-the-badge" alt="OpenAI Agents SDK">
+  <img src="https://img.shields.io/badge/Google_ADK-3566CE?style=for-the-badge&logo=google&logoColor=white" alt="Google ADK">
+  <img src="https://img.shields.io/badge/Mistral-F65326?style=for-the-badge&logo=mistralai&logoColor=white" alt="Mistral">
+  <img src="https://img.shields.io/badge/n8n-DD375D?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n">
+  <img src="https://img.shields.io/badge/Make-7734CC?style=for-the-badge&logo=make&logoColor=white" alt="Make">
+  <img src="https://img.shields.io/badge/Zapier-FF4F00?style=for-the-badge&logo=zapier&logoColor=white" alt="Zapier">
+  <br>FAISS · Qdrant · Pinecone · BM25 · RRF · BGE-M3 · HyDE · Groq · Copilot Studio
+</p>
+
+### Development, data and cloud
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,fastapi,postgres,supabase,docker,nginx,linux,git,githubactions,vercel&perline=6" alt="TypeScript, React, Next.js, FastAPI, PostgreSQL, Supabase, Docker, Nginx, Linux, Git, GitHub Actions and Vercel">
+  <br>Oracle Cloud · Entra ID · Microsoft Graph · OAuth · Google Drive API · Airtable
+</p>
+
+## ☀️ Research · Predictive maintenance at Noor Ouarzazate
+
+<a href="https://doi.org/10.21741/9781644904091-28"><img align="left" width="36%" src="./assets/noor-iii.jpg" alt="Photograph of the Noor III solar tower in Ouarzazate by Marc Lacoste"></a>
+
+How early can a maintenance crew spot a failing mirror? I analyzed **18 months** of operating logs from **7,400 heliostats** at the solar complex in Morocco.
+
+In my ICEF 2026 study, a spiking neural network predicted failures **48 to 72 hours** in advance with **91.3% accuracy**.
+
+[Paper](https://doi.org/10.21741/9781644904091-28) · [Python experiment](./research/noor/README.md) · [Test the warning window](https://myriamlmiii.github.io/myriamlmiii/#noor)
+
+<br clear="left">
+<sub>[Noor III solar tower](https://commons.wikimedia.org/wiki/File:Ouarzazate_Power_Station_Noor_III_Solar_Tower.jpg) · Marc Lacoste · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · Resized</sub>
+
+## 🌍 Open Source
+
+- **[Darija Open Dataset #220](https://github.com/darija-open-dataset/dataset/pull/220)** · I submitted 50 English translations of Moroccan Darija sentences, preserving the Latin and Arabic spellings. [Contribution plan](./DODA.md)
+- **[Microsoft VS Code #355028](https://github.com/microsoft/vscode/pull/355028)** · I proposed a fix that preserved all 256 opacity values in isolated color conversion tests.
+- **[NVDA screen reader review](https://github.com/nvaccess/nvda/pull/21359#pullrequestreview-6534689883)** · I reproduced a reading-order issue in mixed Arabic and English text. [Run the 60-layout test](./research/ocr/README.md)
+
+## 📊 GitHub Activity
+
+<p align="center">
+  <img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=myriamlmiii&theme=tokyonight" alt="GitHub contributions over time">
+  <img width="47%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=myriamlmiii&theme=tokyonight" alt="Repositories by language">
+  <img width="47%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=myriamlmiii&theme=tokyonight" alt="GitHub statistics">
+</p>
+
+### 🏅 Achievements
+
+<p align="center">
+  <img width="96%" src="https://github-profile-trophy.vercel.app/?username=myriamlmiii&theme=tokyonight&no-frame=true&column=6&margin-w=8" alt="GitHub trophies">
+</p>
+
+| Recognition | Project |
+| --- | --- |
+| 🏆 AUI Innovation Fair · Joint first place, 2026 | SOVA smart glasses |
+| 🥇 UFV Community Ideation Jam · First place, 2025 | AgriVerse |
+| 🥈 ALX × AUI Data Analytics Hackathon · Second place, 2025 | Data analytics |
+
+### 🐍 My contribution snake
+
+<img src="./assets/snake.svg" width="100%" alt="Animated calendar of my GitHub contributions through December 30, 2026">
+
+## 💬 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/meriem-lmoubariki-591710351/">LinkedIn</a> ·
+  <a href="https://www.meriemlmoubariki.pro/">Portfolio</a> ·
+  <a href="mailto:m.lmoubariki@aui.ma">Email</a> ·
   <a href="https://myriamlmiii.github.io/myriamlmiii/">Interactive lab</a> ·
-  <a href="https://www.meriemlmoubariki.pro/#record">Research</a> ·
-  <a href="mailto:m.lmoubariki@aui.ma">m.lmoubariki@aui.ma</a>
+  <a href="./PROJECTS.md">More projects</a>
 </p>
