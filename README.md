@@ -74,7 +74,7 @@ At the University of the Fraser Valley, I studied who spoke when using **pyannot
   <img src="https://img.shields.io/badge/Whisper_%2B_LoRA-6342B5?style=for-the-badge" alt="Whisper with LoRA">
   <img src="https://img.shields.io/badge/Ollama-20242B?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama">
   <img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini">
-  <br>MiDaS · Piper TTS · Onshape CAD · Jupyter · RDKit
+  <br>MiDaS · Piper TTS · Onshape CAD · Jupyter · RDKit · GROMACS · CHARMM36 · GAFF2 · AutoDock Vina
 </p>
 
 ### Agents, search and automation
@@ -86,14 +86,14 @@ At the University of the Fraser Valley, I studied who spoke when using **pyannot
   <img src="https://img.shields.io/badge/n8n-DD375D?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n">
   <img src="https://img.shields.io/badge/Make-7734CC?style=for-the-badge&logo=make&logoColor=white" alt="Make">
   <img src="https://img.shields.io/badge/Zapier-FF4F00?style=for-the-badge&logo=zapier&logoColor=white" alt="Zapier">
-  <br>FAISS · Qdrant · Pinecone · BM25 · RRF · BGE-M3 · HyDE · Groq · Copilot Studio
+  <br>FAISS · Qdrant · Pinecone · BM25 · RRF · BGE-M3 · HyDE · Groq · Copilot Studio · bge reranker · Cohere Rerank · multilingual-e5
 </p>
 
 ### Development, data and cloud
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,react,nextjs,fastapi,postgres,supabase,docker,nginx,linux,git,githubactions,vercel&perline=6" alt="TypeScript, React, Next.js, FastAPI, PostgreSQL, Supabase, Docker, Nginx, Linux, Git, GitHub Actions and Vercel">
-  <br>Oracle Cloud · Entra ID · Microsoft Graph · OAuth · Google Drive API · Airtable
+  <br>Oracle Cloud · Entra ID · Microsoft Graph · OAuth · Google Drive API · Airtable · fail2ban · HTTPS · webhooks · Row Level Security
 </p>
 
 ## ☀️ Quantum AI · Predictive maintenance at Noor Ouarzazate
