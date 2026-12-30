@@ -86,7 +86,7 @@ At the University of the Fraser Valley, I studied who spoke when using **pyannot
   <img src="https://img.shields.io/badge/n8n-DD375D?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n">
   <img src="https://img.shields.io/badge/Make-7734CC?style=for-the-badge&logo=make&logoColor=white" alt="Make">
   <img src="https://img.shields.io/badge/Zapier-FF4F00?style=for-the-badge&logo=zapier&logoColor=white" alt="Zapier">
-  <br>FAISS · Qdrant · Pinecone · BM25 · RRF · BGE-M3 · HyDE · Groq · Copilot Studio · bge reranker · Cohere Rerank · multilingual-e5
+  <br>FAISS · Qdrant · Pinecone · BM25 · RRF · BGE-M3 · HyDE · Groq · Copilot Studio · bge reranker
 </p>
 
 ### Development, data and cloud
