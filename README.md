@@ -1,69 +1,97 @@
-# Meriem Lmoubariki
-
-**Applied AI Engineer and Researcher** · Morocco · Open to international relocation
-
-I build assistive technology in Moroccan Darija and English. My work spans computer vision, speech and machine learning for energy systems. I’m looking for a full-time engineering role.
-
-[Portfolio](https://www.meriemlmoubariki.pro/) · [Research](https://www.meriemlmoubariki.pro/#record) · [Interactive lab](https://myriamlmiii.github.io/myriamlmiii/) · [Project index](./PROJECTS.md) · [LinkedIn](https://www.linkedin.com/in/meriem-lmoubariki-591710351/) · [Email](mailto:m.lmoubariki@aui.ma)
-
-## Open source
-
-- **[Microsoft VS Code · pull request #355028](https://github.com/microsoft/vscode/pull/355028)**. I proposed a fix for opacity loss in the color picker. In isolated tests, **all 256 alpha values** survived a round trip through either RGB or HSL. Before the fix, 155 changed in each format. [Bug report](https://github.com/microsoft/vscode/issues/355027)
-- **[NVDA screen reader · code review](https://github.com/nvaccess/nvda/pull/21359#pullrequestreview-6534689883)**. I reproduced an Arabic reading-order bug. Splitting a sentence into two OCR fragments changed the order of the words. [Run my 60-layout Python experiment](./research/ocr/README.md)
-- **[Darija Open Dataset · pull request #220](https://github.com/darija-open-dataset/dataset/pull/220)**. I submitted 50 English translations of Moroccan Darija sentences and preserved both source spellings. [Translation task](https://github.com/darija-open-dataset/dataset/issues/94)
-
-## Selected work
+<a href="https://www.meriemlmoubariki.pro/"><img src="./assets/profile.svg" width="100%" alt="Meriem Lmoubariki · Applied AI and research · Morocco"></a>
 
 <p align="center">
-  <a href="https://meriemlmoubariki.pro/work/sova"><img src="./assets/sova.svg" width="32%" alt="SOVA smart glasses prototype · Read the case study"></a>
-  <a href="https://meriemlmoubariki.pro/work/calculus-tutor"><img src="./assets/tutor.svg" width="32%" alt="Calculus II tutor · See how it cites lecture slides"></a>
-  <a href="https://github.com/myriamlmiii/connect-cih-hackathon"><img src="./assets/connect.svg" width="32%" alt="Connect · Open the courier payout prototype"></a>
+  <a href="https://www.meriemlmoubariki.pro/"><img src="./assets/links/portfolio.svg" width="132" alt="Portfolio"></a>
+  <a href="https://myriamlmiii.github.io/myriamlmiii/"><img src="./assets/links/lab.svg" width="132" alt="Try the interactive lab"></a>
+  <a href="https://www.linkedin.com/in/meriem-lmoubariki-591710351/"><img src="./assets/links/linkedin.svg" width="132" alt="LinkedIn"></a>
+  <a href="mailto:m.lmoubariki@aui.ma"><img src="./assets/links/email.svg" width="132" alt="Email me at m.lmoubariki@aui.ma"></a>
 </p>
 
-**[SOVA smart glasses](https://www.meriemlmoubariki.pro/work/sova)** read text and describe scenes in Moroccan Darija and English. I cut the median time from a question to the first spoken word from **4.40 to 0.94 seconds**. Twenty people tested the glasses, including four visually impaired users. The project used over 250 GB of raw Darija speech and text. [Try the audio queue](https://myriamlmiii.github.io/myriamlmiii/#sova)
+<h2 align="center">Applied AI Engineer &amp; Researcher</h2>
 
-**[Calculus II tutor](https://www.meriemlmoubariki.pro/work/calculus-tutor)** serves **600 engineering students** at Al Akhawayn University. Each answer cites a lecture slide. The tutor answered **47 of 50** questions correctly on a course evaluation set. [Query sample notes](https://myriamlmiii.github.io/myriamlmiii/#tutor)
+I’m Meriem. I build software that reads signs aloud in Moroccan Darija, helps students check an answer against their lecture slides and predicts when solar equipment might fail.
 
-**[Connect](https://github.com/myriamlmiii/connect-cih-hackathon)** splits courier payouts using integer centimes and simulated banking APIs. [Playwright tests](https://github.com/myriamlmiii/connect-cih-hackathon/blob/story-mode/e2e/journey.spec.ts) cover the payout flow and Arabic layout. [Try a payout](https://myriamlmiii.github.io/myriamlmiii/#connect)
+**Based in Morocco** · Open to full-time engineering roles and international relocation
 
-## Code you can run
+## Featured work
+
+<p align="center">
+  <a href="https://www.meriemlmoubariki.pro/work/sova"><img src="./assets/sova.svg" width="238" alt="SOVA smart glasses case study"></a>
+  <a href="https://www.meriemlmoubariki.pro/work/calculus-tutor"><img src="./assets/tutor.svg" width="238" alt="Calculus II tutor case study"></a>
+  <a href="https://doi.org/10.21741/9781644904091-28"><img src="./assets/noor.svg" width="238" alt="Noor Ouarzazate solar maintenance paper"></a>
+</p>
+
+### [SOVA](https://www.meriemlmoubariki.pro/work/sova) · Smart glasses for blind and low-vision users
+
+SOVA reads text and describes scenes in Moroccan Darija and English. I cut the median time from a question to the first spoken word from **4.40 to 0.94 seconds**. Twenty people tested the glasses, including four with visual impairments.
+
+**Best Capstone Project Innovation** · Al Akhawayn University · 1st among 99 projects
+
+[Try interrupting speech with a warning](https://myriamlmiii.github.io/myriamlmiii/#sova) · [Read the case study](https://www.meriemlmoubariki.pro/work/sova)
+
+### [Calculus II tutor](https://www.meriemlmoubariki.pro/work/calculus-tutor) · Retrieval with slide citations
+
+I built a tutor for **600 engineering students** at Al Akhawayn University. Each answer points to the lecture slide that supports it. The tutor answered **47 of 50 questions** correctly on the course evaluation set.
+
+[Ask a question about sample notes](https://myriamlmiii.github.io/myriamlmiii/#tutor) · [See how retrieval works](https://www.meriemlmoubariki.pro/work/calculus-tutor)
+
+### [Noor Ouarzazate](https://doi.org/10.21741/9781644904091-28) · Predictive maintenance
+
+How early can a solar plant spot a failing mirror? I studied **18 months of operating logs from 7,400 sun-tracking mirrors**. In the study, a spiking neural network predicted failures **48 to 72 hours** ahead with **91.3% accuracy**.
+
+<a href="https://myriamlmiii.github.io/myriamlmiii/#noor"><img src="./assets/warning-window.svg" width="100%" alt="Synthetic example. Warnings 60 and 72 hours before failure meet the target. A 12-hour warning comes too late."></a>
+
+[Read my ICEF 2026 paper](https://doi.org/10.21741/9781644904091-28) · [Slides (PDF)](https://www.meriemlmoubariki.pro/images/projects/ICEF26_Technical_Professional.pptx.pdf) · [Test the warning window](https://myriamlmiii.github.io/myriamlmiii/#noor) · [Python code](./research/noor/README.md)
+
+## Open source contributions
+
+**[NVDA screen reader](https://github.com/nvaccess/nvda/pull/21359#pullrequestreview-6534689883)** · In a code review, I showed how splitting an Arabic phrase across two OCR fragments could reverse the spoken words. [Reproduce the issue across 60 layouts](./research/ocr/README.md).
+
+**[Microsoft VS Code](https://github.com/microsoft/vscode/pull/355028)** · I [reported a color picker bug](https://github.com/microsoft/vscode/issues/355027) and proposed a fix. In isolated tests, converting colors to RGB or HSL and back changed 155 of 256 opacity values. My patch preserved all 256 in both formats.
+
+**[Darija Open Dataset](https://github.com/darija-open-dataset/dataset/pull/220)** · I submitted English translations for **50 Moroccan Darija sentences**, keeping both original spellings for each one.
+
+## Tech stack
+
+<p align="center">
+  <a href="https://www.python.org/"><img src="./assets/tools/python.svg" width="76" alt="Python"></a>
+  <a href="https://pytorch.org/"><img src="./assets/tools/pytorch.svg" width="76" alt="PyTorch"></a>
+  <a href="https://opencv.org/"><img src="./assets/tools/opencv.svg" width="76" alt="OpenCV"></a>
+  <a href="https://fastapi.tiangolo.com/"><img src="./assets/tools/fastapi.svg" width="76" alt="FastAPI"></a>
+  <a href="https://www.typescriptlang.org/"><img src="./assets/tools/typescript.svg" width="76" alt="TypeScript"></a>
+  <a href="https://nextjs.org/"><img src="./assets/tools/nextjs.svg" width="76" alt="Next.js"></a>
+  <a href="https://www.postgresql.org/docs/current/sql.html"><img src="./assets/tools/sql.svg" width="76" alt="SQL"></a>
+  <a href="https://www.docker.com/"><img src="./assets/tools/docker.svg" width="76" alt="Docker"></a>
+</p>
+
+| Area | Tools I use |
+| --- | --- |
+| Vision and speech | Python, PyTorch, OpenCV, YOLO, Vosk |
+| Language and retrieval | Gensim, Hugging Face, FAISS, LangChain |
+| Data and modeling | SQL, pandas, scikit-learn, TensorFlow, Spark, Kafka |
+| Applications and deployment | TypeScript, React, Next.js, FastAPI, PostgreSQL, Docker |
+
+## Interactive lab
+
+<p align="center">
+  <a href="https://myriamlmiii.github.io/myriamlmiii/#darija"><img width="360" src="./assets/darija.svg" alt="Compare spelling variants of بزاف in Darija Word2Vec"></a>
+  <a href="https://myriamlmiii.github.io/myriamlmiii/#observer"><img width="360" src="./assets/observer.svg" alt="Explore the motion of particles in The Observer"></a>
+</p>
+
+**[Darija Word2Vec](https://github.com/myriamlmiii/darija-word2vec-nlp/blob/main/nlp_final.ipynb)** · Can a model recognize an elongated spelling? The nearest neighbor to **بزاف** (“a lot”) was **بزااف**, the same word with an extra vowel. [Compare the spellings](https://myriamlmiii.github.io/myriamlmiii/#darija).
+
+**[The Observer](https://github.com/myriamlmiii/the-observer)** · I measure prediction error and the spread of particle speeds to explore when motion becomes hard to predict. [Run the simulation](https://the-observer.pages.dev/observe).
+
+**[Connect](https://github.com/myriamlmiii/connect-cih-hackathon)** · Split a courier’s earnings into spending and savings using integer centimes and simulated banking APIs. [Try a payout](https://myriamlmiii.github.io/myriamlmiii/#connect) · [See the tests](https://github.com/myriamlmiii/connect-cih-hackathon/blob/story-mode/e2e/journey.spec.ts).
+
+<details>
+<summary><strong>More code, benchmarks and reproducible tests</strong></summary>
 
 | Engineering question | Implementation | How to check it |
 | --- | --- | --- |
 | Does a forecast accidentally use future observations? | [Rolling forecast comparison](https://github.com/myriamlmiii/montreal-aqi-forecasting-ml-comparative-study/tree/main/demo) | [Change a target hour and check that the prediction stays the same](https://github.com/myriamlmiii/montreal-aqi-forecasting-ml-comparative-study/blob/main/demo/compare-windows.test.cjs) |
 | How much search does a better heuristic save? | [A* solver in Python](https://github.com/myriamlmiii/15-puzzle-ai-heuristics/blob/main/15puzzle/search.py) | [Check optimality on 414 boards](https://github.com/myriamlmiii/15-puzzle-ai-heuristics#a-reproducible-benchmark) |
 | Do spelling variants stay close in Moroccan Darija? | [Word2Vec notebook](https://github.com/myriamlmiii/darija-word2vec-nlp/blob/main/nlp_final.ipynb) | [Compare nearest neighbors](https://myriamlmiii.github.io/myriamlmiii/#darija) |
-
-## Research in energy systems
-
-<a href="https://myriamlmiii.github.io/myriamlmiii/#noor"><img src="./assets/research.svg" width="100%" alt="Meriem Lmoubariki · Predictive maintenance and AI research"></a>
-
-### [Predicting failures at the Noor Ouarzazate solar complex](https://mrforum.com/product/9781644904091-28/)
-
-In my [ICEF 2026 study](https://doi.org/10.21741/9781644904091-28), I used spiking neural networks to flag potential failures and quantum-inspired optimization to schedule maintenance.
-
-I analyzed **18 months** of operating logs from **7,400 heliostats**, the mirrors that track the sun. The model predicted failures **48 to 72 hours** in advance with **91.3% accuracy**.
-
-**[Read the paper](https://doi.org/10.21741/9781644904091-28)** · **[View slides (PDF)](https://www.meriemlmoubariki.pro/images/projects/ICEF26_Technical_Professional.pptx.pdf)** · **[Run the solar experiment](https://myriamlmiii.github.io/myriamlmiii/#noor)** · [Python code](./research/noor/README.md)
-
-<a href="https://myriamlmiii.github.io/myriamlmiii/#noor"><img src="./assets/warning-window.svg" width="100%" alt="Synthetic warning example. Alerts 60 and 72 hours before failure meet the target. A 12-hour warning arrives too late. Try the interactive experiment."></a>
-
-## [Explore the interactive lab](https://myriamlmiii.github.io/myriamlmiii/)
-
-Change the weather to [reroute a campus delivery](https://myriamlmiii.github.io/myriamlmiii/#dorms?v0=East&v1=Snow&v2=6), [schedule an audio cue in Darija](https://myriamlmiii.github.io/myriamlmiii/#sova) or [split a courier payout](https://myriamlmiii.github.io/myriamlmiii/#connect). Each experiment shows its inputs, method and results. You can download a run as JSON.
-
-## More projects
-
-<p align="center">
-  <a href="https://github.com/myriamlmiii/darija-word2vec-nlp/blob/main/nlp_final.ipynb"><img width="49%" src="./assets/darija.svg" alt="Darija Word2Vec terminal showing three spelling variants of بزاف. Open the notebook."></a>
-  <a href="https://the-observer.pages.dev/observe"><img width="49%" src="./assets/observer.svg" alt="Orbital illustration of The Observer’s gravity experiment. Open the interactive simulation."></a>
-</p>
-
-- **[Darija Word2Vec](https://github.com/myriamlmiii/darija-word2vec-nlp/blob/main/nlp_final.ipynb)** · I trained 100-dimensional skip-gram embeddings. The closest match to **بزاف** (“a lot”) was **بزااف**, the same word stretched for emphasis, with a cosine similarity of **0.899**.
-- **[The Observer](https://github.com/myriamlmiii/the-observer)** · I track prediction error and compute Shannon entropy over particle speeds to explore when motion becomes hard to predict. [Run the simulation](https://the-observer.pages.dev/observe).
-
-<details>
-<summary><strong>Implementation notes, benchmarks and tests</strong></summary>
 
 | System | Engineering detail | Inspect |
 | --- | --- | --- |
@@ -75,17 +103,11 @@ Change the weather to [reroute a campus delivery](https://myriamlmiii.github.io/
 
 </details>
 
-## Tools I use
+<a href="./PROJECTS.md"><img src="./assets/index.svg" width="100%" alt="Explore the index of 28 public projects across six areas"></a>
 
 <p align="center">
-  <a href="https://www.python.org/"><img src="./assets/tools/python.svg" height="76" alt="Python"></a>
-  <a href="https://pytorch.org/"><img src="./assets/tools/pytorch.svg" height="76" alt="PyTorch"></a>
-  <a href="https://opencv.org/"><img src="./assets/tools/opencv.svg" height="76" alt="OpenCV"></a>
-  <a href="https://fastapi.tiangolo.com/"><img src="./assets/tools/fastapi.svg" height="76" alt="FastAPI"></a>
-  <a href="https://www.typescriptlang.org/"><img src="./assets/tools/typescript.svg" height="76" alt="TypeScript"></a>
-  <a href="https://nextjs.org/"><img src="./assets/tools/nextjs.svg" height="76" alt="Next.js"></a>
-  <a href="https://www.postgresql.org/docs/current/sql.html"><img src="./assets/tools/sql.svg" height="76" alt="SQL"></a>
-  <a href="https://www.docker.com/"><img src="./assets/tools/docker.svg" height="76" alt="Docker"></a>
+  <a href="./PROJECTS.md"><strong>Project index</strong></a> ·
+  <a href="https://myriamlmiii.github.io/myriamlmiii/">Interactive lab</a> ·
+  <a href="https://www.meriemlmoubariki.pro/#record">Research</a> ·
+  <a href="mailto:m.lmoubariki@aui.ma">m.lmoubariki@aui.ma</a>
 </p>
-
-[Browse the project index](./PROJECTS.md) · [Run the experiments](https://myriamlmiii.github.io/myriamlmiii/)

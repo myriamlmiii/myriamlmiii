@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 960 178" width="960" height="178" role="img" aria-labelledby="title desc">
+  <title id="title">Explore 28 public projects</title>
+  <desc id="desc">A trail moves across 28 tiles, one per project. The six colors represent the six sections of the project index.</desc>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .trail {animation:travel 12s linear infinite}
+      .tile {animation:glow 12s ease-in-out infinite}
+    }
+    @keyframes travel { from {stroke-dashoffset:145} to {stroke-dashoffset:-1275} }
+    @keyframes glow {0%,100% {opacity:1} 7%,92% {opacity:.56}}
+  </style>
+  <rect width="960" height="178" rx="20" fill="#083b39"/>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <text x="38" y="78" fill="#fff6de" font-size="43" font-weight="bold" letter-spacing="-1">28 public projects</text>
+    <text x="40" y="125" fill="#a4ecd4" font-size="27">Browse the index ↗</text>
+  </g>
+  <path d="M436 16H919V89H436V162H919" fill="none" stroke="#326560" stroke-width="2" stroke-dasharray="3 7"/>
+  <defs>
+    <path id="piece" d="M0-17 5-12 12-12 12-5 17 0 12 5 12 12 5 12 0 17-5 12-12 12-12 5-17 0-12-5-12-12-5-12Z"/>
+  </defs>
+  <use xlink:href="#piece" x="437" y="52" fill="#9de4cf" class="tile" style="animation-delay:-12.00s"/>
+  <use xlink:href="#piece" x="474" y="52" fill="#9de4cf" class="tile" style="animation-delay:-11.69s"/>
+  <use xlink:href="#piece" x="511" y="52" fill="#9de4cf" class="tile" style="animation-delay:-11.37s"/>
+  <use xlink:href="#piece" x="548" y="52" fill="#9de4cf" class="tile" style="animation-delay:-11.06s"/>
+  <use xlink:href="#piece" x="585" y="52" fill="#9de4cf" class="tile" style="animation-delay:-10.75s"/>
+  <use xlink:href="#piece" x="622" y="52" fill="#9cc9fb" class="tile" style="animation-delay:-10.44s"/>
+  <use xlink:href="#piece" x="659" y="52" fill="#9cc9fb" class="tile" style="animation-delay:-10.12s"/>
+  <use xlink:href="#piece" x="696" y="52" fill="#9cc9fb" class="tile" style="animation-delay:-9.81s"/>
+  <use xlink:href="#piece" x="733" y="52" fill="#9cc9fb" class="tile" style="animation-delay:-9.50s"/>
+  <use xlink:href="#piece" x="770" y="52" fill="#9cc9fb" class="tile" style="animation-delay:-9.19s"/>
+  <use xlink:href="#piece" x="807" y="52" fill="#d2b8ff" class="tile" style="animation-delay:-8.87s"/>
+  <use xlink:href="#piece" x="844" y="52" fill="#d2b8ff" class="tile" style="animation-delay:-8.56s"/>
+  <use xlink:href="#piece" x="881" y="52" fill="#d2b8ff" class="tile" style="animation-delay:-8.25s"/>
+  <use xlink:href="#piece" x="918" y="52" fill="#d2b8ff" class="tile" style="animation-delay:-7.94s"/>
+  <use xlink:href="#piece" x="918" y="126" fill="#d2b8ff" class="tile" style="animation-delay:-7.31s"/>
+  <use xlink:href="#piece" x="881" y="126" fill="#ffc167" class="tile" style="animation-delay:-7.00s"/>
+  <use xlink:href="#piece" x="844" y="126" fill="#ffc167" class="tile" style="animation-delay:-6.68s"/>
+  <use xlink:href="#piece" x="807" y="126" fill="#ffc167" class="tile" style="animation-delay:-6.37s"/>
+  <use xlink:href="#piece" x="770" y="126" fill="#ffc167" class="tile" style="animation-delay:-6.06s"/>
+  <use xlink:href="#piece" x="733" y="126" fill="#ffc167" class="tile" style="animation-delay:-5.75s"/>
+  <use xlink:href="#piece" x="696" y="126" fill="#ffc167" class="tile" style="animation-delay:-5.43s"/>
+  <use xlink:href="#piece" x="659" y="126" fill="#ff966a" class="tile" style="animation-delay:-5.12s"/>
+  <use xlink:href="#piece" x="622" y="126" fill="#ff966a" class="tile" style="animation-delay:-4.81s"/>
+  <use xlink:href="#piece" x="585" y="126" fill="#ff966a" class="tile" style="animation-delay:-4.50s"/>
+  <use xlink:href="#piece" x="548" y="126" fill="#ff966a" class="tile" style="animation-delay:-4.18s"/>
+  <use xlink:href="#piece" x="511" y="126" fill="#ff966a" class="tile" style="animation-delay:-3.87s"/>
+  <use xlink:href="#piece" x="474" y="126" fill="#fbe18b" class="tile" style="animation-delay:-3.56s"/>
+  <use xlink:href="#piece" x="437" y="126" fill="#fbe18b" class="tile" style="animation-delay:-3.25s"/>
+  <path d="M437 52H918V126H437" fill="none" stroke="#fff7df" stroke-dasharray="2 10 4 10 6 10 8 10 10 10 12 1338" stroke-width="5" stroke-linecap="round" class="trail"/>
+</svg>
