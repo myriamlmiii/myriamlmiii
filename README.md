@@ -24,8 +24,8 @@
 [**Joint 1st place, Most Innovative Capstone Project**](https://aui.ma/news/human-intelligence-meets-ai-at-the-first-aui-innovation-fair) · AUI Innovation Fair, Fall 2026
 
 <p align="center">
-  <a href="https://www.meriemlmoubariki.pro/work/sova"><img width="26%" src="https://raw.githubusercontent.com/myriamlmiii/sova-smart-glasses/main/hardware/sova-worn.jpg" alt="Meriem wearing the SOVA glasses with the camera at eye level"></a>
-  <a href="https://www.meriemlmoubariki.pro/work/sova"><img width="69%" src="https://raw.githubusercontent.com/myriamlmiii/sova-smart-glasses/main/hardware/sova-kit.jpg" alt="SOVA glasses, Raspberry Pi in its red case, battery pack and earbuds"></a>
+  <a href="https://www.meriemlmoubariki.pro/work/sova"><img width="44%" src="https://raw.githubusercontent.com/myriamlmiii/sova-smart-glasses/main/hardware/sova-in-use.jpg" alt="Meriem Lmoubariki wearing the SOVA smart glasses, with both cameras at eye level"></a>
+  <a href="https://www.meriemlmoubariki.pro/work/sova"><img width="52%" src="https://raw.githubusercontent.com/myriamlmiii/sova-smart-glasses/main/hardware/sova-kit.jpg" alt="SOVA glasses, Raspberry Pi in its red case, battery pack and earbuds"></a>
 </p>
 
 I designed and 3D printed the frame, connected a Raspberry Pi and built a voice assistant that reads signs and describes scenes in Moroccan Darija and English.
