@@ -31,6 +31,9 @@ Each demo identifies the data it uses. Some run an algorithm, some replay saved 
 
 ## Language and vision
 
+- **[Darija Open Dataset · contribution fork](https://github.com/myriamlmiii/dataset)** · [Translation log](./DODA.md)  
+  Review my English translations alongside the original Latin and Arabic spellings.
+
 - **[Moroccan Darija embeddings](https://github.com/myriamlmiii/darija-word2vec-nlp)** · [Run demo](https://myriamlmiii.github.io/myriamlmiii/#darija) · [Notebook](https://github.com/myriamlmiii/darija-word2vec-nlp/blob/main/nlp_final.ipynb)  
   See which spellings of **بزاف** cluster together in Word2Vec.
 - **[CIFAR-10 image classification](https://github.com/myriamlmiii/computer-vision-cnn)** · [Run demo](https://myriamlmiii.github.io/myriamlmiii/#cnn) · [Notebook](https://github.com/myriamlmiii/computer-vision-cnn/blob/main/cnn_cifar10.ipynb)  

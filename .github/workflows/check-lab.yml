@@ -27,3 +27,4 @@ jobs:
           server=$!
           trap 'kill "$server"' EXIT
           CHROME_PATH="$(command -v google-chrome)" node tests/browser.cjs
+          CHROME_PATH="$(command -v google-chrome)" node tests/showcases.cjs
