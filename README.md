@@ -1,11 +1,14 @@
 <div align="center">
-  <img width="100%" src="./assets/welcome.svg" alt="Meriem Lmoubariki · AI Engineer and Researcher">
+  <img width="100%" src="./assets/welcome.svg" alt="Meriem Lmoubariki · AI Engineer &amp; Researcher · Embedded Systems &amp; Robotics">
+  <br>
+  <img src="https://komarev.com/ghpvc/?username=myriamlmiii&label=PROFILE+VIEWS&color=6954db&style=for-the-badge" alt="Profile views">
+  <br>
   <img width="88%" src="./assets/intro.svg" alt="Hi, I’m Meriem from Morocco. I build AI that speaks Darija.">
   <br>
   <img src="https://img.shields.io/badge/Computer_Vision-2563EB?style=for-the-badge&logo=opencv&logoColor=white" alt="Computer vision">
   <img src="https://img.shields.io/badge/AI_Agents-8338EC?style=for-the-badge&logo=langchain&logoColor=white" alt="AI agents">
-  <img src="https://img.shields.io/badge/RAG-008675?style=for-the-badge&logo=databricks&logoColor=white" alt="Retrieval augmented generation">
-  <img src="https://img.shields.io/badge/Machine_Learning-D53A78?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Machine learning">
+  <img src="https://img.shields.io/badge/Embedded_Systems-B51659?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="Embedded systems">
+  <img src="https://img.shields.io/badge/Robotics-046D76?style=for-the-badge&logo=probot&logoColor=white" alt="Robotics">
   <h3>Al Akhawayn University · Morocco</h3>
   <p>Arabic · French · English<br>Open to full-time AI engineering roles and international relocation</p>
   <a href="https://www.meriemlmoubariki.pro/"><img src="https://img.shields.io/badge/Portfolio-6D4AE6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
@@ -19,7 +22,10 @@
 
 [**Joint 1st place, Most Innovative Capstone Project**](https://aui.ma/news/human-intelligence-meets-ai-at-the-first-aui-innovation-fair) · AUI Innovation Fair, Fall 2026
 
-<a href="https://www.meriemlmoubariki.pro/work/sova"><img align="right" width="34%" src="https://raw.githubusercontent.com/myriamlmiii/sova-smart-glasses/main/hardware/glasses_front.jpg" alt="The printed SOVA frame with its camera"></a>
+<p align="center">
+  <a href="https://www.meriemlmoubariki.pro/work/sova"><img width="26%" src="https://raw.githubusercontent.com/myriamlmiii/sova-smart-glasses/main/hardware/sova-worn.jpg" alt="Meriem wearing the SOVA glasses with the camera at eye level"></a>
+  <a href="https://www.meriemlmoubariki.pro/work/sova"><img width="69%" src="https://raw.githubusercontent.com/myriamlmiii/sova-smart-glasses/main/hardware/sova-kit.jpg" alt="SOVA glasses, Raspberry Pi in its red case, battery pack and earbuds"></a>
+</p>
 
 I designed and 3D printed the frame, connected a Raspberry Pi and built a voice assistant that reads signs and describes scenes in Moroccan Darija and English.
 
@@ -27,9 +33,7 @@ On a replay of **420 requests**, SOVA went from handling **73% to 93%**. It hand
 
 [Portfolio case study](https://www.meriemlmoubariki.pro/work/sova) · [Watch the demo](https://github.com/myriamlmiii/sova-smart-glasses/blob/main/demo.mp4) · [Architecture and results](https://github.com/myriamlmiii/sova-smart-glasses) · [3D model](https://github.com/myriamlmiii/sova-smart-glasses/blob/main/hardware/sova_glasses.stl) · [Audio experiment](https://myriamlmiii.github.io/myriamlmiii/#sova)
 
-<br clear="right">
-
-## 🚀 What I Do
+## 🚀 Selected projects
 
 | Project | Engineering work |
 | --- | --- |
@@ -73,13 +77,13 @@ On a replay of **420 requests**, SOVA went from handling **73% to 93%**. It hand
   <br>Oracle Cloud · Entra ID · Microsoft Graph · OAuth · Google Drive API · Airtable
 </p>
 
-## ☀️ Research · Predictive maintenance at Noor Ouarzazate
+## ☀️ Quantum AI · Predictive maintenance at Noor Ouarzazate
 
 <a href="https://doi.org/10.21741/9781644904091-28"><img align="left" width="36%" src="./assets/noor-iii.jpg" alt="Photograph of the Noor III solar tower in Ouarzazate by Marc Lacoste"></a>
 
 How early can a maintenance crew spot a failing mirror? I analyzed **18 months** of operating logs from **7,400 heliostats** at the solar complex in Morocco.
 
-In my ICEF 2026 study, a spiking neural network predicted failures **48 to 72 hours** in advance with **91.3% accuracy**.
+In my ICEF 2026 study, a **spiking neural network** predicted failures **48 to 72 hours** in advance with **91.3% accuracy**. I used **quantum-inspired optimization** to schedule maintenance. The study reported a **32% reduction in costs**.
 
 [Paper](https://doi.org/10.21741/9781644904091-28) · [Python experiment](./research/noor/README.md) · [Test the warning window](https://myriamlmiii.github.io/myriamlmiii/#noor)
 

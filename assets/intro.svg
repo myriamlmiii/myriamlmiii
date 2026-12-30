@@ -2,4 +2,4 @@
 <style>.second,.third{opacity:0}text{fill:#7164ef;font:bold 29px monospace;text-anchor:middle}@media(prefers-color-scheme:dark){text{fill:#a49aff}}@media(prefers-reduced-motion:no-preference){.line{animation:type 15s steps(34) infinite}.second{animation-delay:-10s}.third{animation-delay:-5s}}@keyframes type{0%{opacity:1;clip-path:inset(0 100% 0 0)}14%,26%{opacity:1;clip-path:inset(0 0 0 0)}33%,100%{opacity:0;clip-path:inset(0 100% 0 0)}}</style>
 <text x="400" y="42" class="line">Hi, I'm Meriem from Morocco!</text>
 <text x="400" y="42" class="line second">I build AI that speaks Darija.</text>
-<text x="400" y="42" class="line third">Computer vision · RAG · AI agents</text></svg>
+<text x="400" y="42" class="line third">Embedded systems · Robotics · AI</text></svg>
