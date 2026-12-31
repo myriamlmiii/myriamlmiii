@@ -36,6 +36,19 @@ On a replay of **420 requests**, SOVA went from handling **73% to 93%**. It hand
 
 <a href="./WORKFLOWS.md"><img src="./docs/workflows/sova.svg" width="100%" alt="Camera and speech inputs feed a priority queue. Urgent warnings interrupt narration."></a>
 
+## 🌍 Open Source
+
+| Project | What I submitted | Status |
+| --- | --- | --- |
+| [Microsoft VS Code](https://github.com/microsoft/vscode/pull/355028) | Keeps a color's exact transparency when the picker switches from hex to RGBA or HSLA | Open PR |
+| [ROS 2 message_filters](https://github.com/ros2/message_filters/pull/381) | Stops synchronized messages from stalling when two inputs share a timestamp | Open PR |
+| [Home Assistant intents](https://github.com/OHF-Voice/intents/pull/4510) | Lets people send a robot vacuum to its charger in Moroccan Darija | Open PR |
+| [PythonRobotics](https://github.com/AtsushiSakai/PythonRobotics/pull/1563) | Finds the lowest cost route in the wavefront coverage planner | Open PR |
+| [Darija Open Dataset](https://github.com/darija-open-dataset/dataset/pull/220) | Adds 50 English translations. A [second PR](https://github.com/darija-open-dataset/dataset/pull/221) counts four files the dashboard skipped | 2 open PRs |
+| [NVDA screen reader](https://github.com/nvaccess/nvda/pull/21359#pullrequestreview-6534689883) | Reproduced a reading order problem in mixed Arabic and English text. [Run the 60-layout test](./research/ocr/README.md) | Code review |
+
+[11 more Darija translation drafts and my contribution plan](./DODA.md)
+
 ## 🇨🇦 Meeting Intelligence · UFV, Canada
 
 **“I can help if my calendar clears.”** Should an agent assign that person a task?
@@ -59,45 +72,18 @@ At the University of the Fraser Valley, I studied who spoke when using **pyannot
 | [Calculus II RAG assistant](https://github.com/myriamlmiii/aui-calculus-rag-assistant) | Designed for **600 students**. Each answer cites a lecture slide. The original suite has **325 automated tests**. |
 | [AUI customer center agents](https://github.com/myriamlmiii/aui-customer-center-agents) | Automated **20 email responses** and saved **3 hours per day**. The public demo shows when an agent hands a request to staff. |
 | [KMUTT virtual screening](https://github.com/myriamlmiii/kmutt-aromatase-virtual-screening) | Screened **51,837 compounds**. The research summary includes an aggregate notebook and a reported **0.978 ROC AUC**. |
-| [UFV crop disease vision](https://github.com/myriamlmiii/ufv-crop-disease-vision) | Computer vision for crop health with **96.7% reported accuracy**. |
-| [Freelance automation](https://github.com/myriamlmiii/ai-automation-portfolio) | Workflows for n8n, Make and Zapier with LLM calls and human review. |
 | [U-Investors deal flow](https://github.com/myriamlmiii/u-investors-deal-flow-architecture) | Ten agents helped cut file review time from **30 to 5 minutes** across a pipeline of **575 internal and 2,000 external startups**. |
 | [LLM and RAG evaluation toolkit](https://github.com/myriamlmiii/llm-and-rag-evaluation-toolkit) | Score retrieval, abstention and handoffs in Python. Includes sample cases and regression tests. |
-| [Robot Dock Lab](https://github.com/myriamlmiii/robot-dock-lab) | Compares a range sensor, a camera marker and a switch to check whether a robot really docked. Answers in Darija, English and French. |
-| [Workflow Lens](https://github.com/myriamlmiii/workflow-lens) | Opens a ComfyUI image or n8n export in the browser and draws the workflow inside it. |
 | [Post-quantum signature lab](https://github.com/myriamlmiii/pq-signature-lab) | Lamport, Winternitz and Merkle signatures built from scratch and measured against ECDSA and Ed25519. |
 
 ## 🛠️ Tech Stack
 
-### AI, vision and speech
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,raspberrypi&theme=dark" alt="Python, PyTorch, TensorFlow, scikit-learn, OpenCV, Raspberry Pi"><br>
-  <img src="https://img.shields.io/badge/YOLOv8_%2F_11-111827?style=for-the-badge&logo=ultralytics&logoColor=00C5FF" alt="YOLOv8 and YOLO11">
-  <img src="https://img.shields.io/badge/Whisper_%2B_LoRA-6342B5?style=for-the-badge" alt="Whisper with LoRA">
-  <img src="https://img.shields.io/badge/Ollama-20242B?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama">
-  <img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini">
-  <br>MiDaS · Piper TTS · Onshape CAD · Jupyter · RDKit · GROMACS · CHARMM36 · GAFF2 · AutoDock Vina
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,raspberrypi,ts,react,fastapi,postgres,docker,linux&theme=dark&perline=6" alt="Python, PyTorch, TensorFlow, scikit-learn, OpenCV, Raspberry Pi, TypeScript, React, FastAPI, PostgreSQL, Docker and Linux">
 </p>
 
-### Agents, search and automation
-
-<p align="center">
-  <img src="https://img.shields.io/badge/OpenAI_Agents-087F68?style=for-the-badge" alt="OpenAI Agents SDK">
-  <img src="https://img.shields.io/badge/Google_ADK-3566CE?style=for-the-badge&logo=google&logoColor=white" alt="Google ADK">
-  <img src="https://img.shields.io/badge/Mistral-F65326?style=for-the-badge&logo=mistralai&logoColor=white" alt="Mistral">
-  <img src="https://img.shields.io/badge/n8n-DD375D?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n">
-  <img src="https://img.shields.io/badge/Make-7734CC?style=for-the-badge&logo=make&logoColor=white" alt="Make">
-  <img src="https://img.shields.io/badge/Zapier-FF4F00?style=for-the-badge&logo=zapier&logoColor=white" alt="Zapier">
-  <br>FAISS · Qdrant · Pinecone · BM25 · RRF · BGE-M3 · HyDE · Groq · Copilot Studio · bge reranker
-</p>
-
-### Development, data and cloud
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,fastapi,postgres,supabase,docker,nginx,linux,git,githubactions,vercel&perline=6" alt="TypeScript, React, Next.js, FastAPI, PostgreSQL, Supabase, Docker, Nginx, Linux, Git, GitHub Actions and Vercel">
-  <br>Oracle Cloud · Entra ID · Microsoft Graph · OAuth · Google Drive API · Airtable · fail2ban · HTTPS · webhooks · Row Level Security
-</p>
+**Vision and speech:** YOLO, Whisper with LoRA, Piper TTS<br>
+**Agents and retrieval:** FAISS, Qdrant, BM25, n8n
 
 ## ☀️ Quantum AI · Predictive maintenance at Noor Ouarzazate
 
@@ -113,19 +99,6 @@ In my ICEF 2026 study, a **spiking neural network** predicted failures **48 to 7
 <sub><a href="https://commons.wikimedia.org/wiki/File:Ouarzazate_Power_Station_Noor_III_Solar_Tower.jpg">Noor III solar tower</a> by Marc Lacoste, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, resized</sub>
 
 [![Operating logs feed a spiking network. The failure forecast informs quantum-inspired repair planning.](./docs/workflows/noor.svg)](./WORKFLOWS.md)
-
-## 🌍 Open Source
-
-| Project | What I submitted | Status |
-| --- | --- | --- |
-| [Microsoft VS Code](https://github.com/microsoft/vscode/pull/355028) | Keeps a color's exact transparency when the picker switches from hex to RGBA or HSLA | Open PR |
-| [ROS 2 message_filters](https://github.com/ros2/message_filters/pull/381) | Stops synchronized messages from stalling when two inputs share a timestamp | Open PR |
-| [Home Assistant intents](https://github.com/OHF-Voice/intents/pull/4510) | Lets people send a robot vacuum to its charger in Moroccan Darija | Open PR |
-| [PythonRobotics](https://github.com/AtsushiSakai/PythonRobotics/pull/1563) | Finds the lowest cost route in the wavefront coverage planner | Open PR |
-| [Darija Open Dataset](https://github.com/darija-open-dataset/dataset/pull/220) | Adds 50 English translations. A [second PR](https://github.com/darija-open-dataset/dataset/pull/221) counts four files the dashboard skipped | 2 open PRs |
-| [NVDA screen reader](https://github.com/nvaccess/nvda/pull/21359#pullrequestreview-6534689883) | Reproduced a reading order problem in mixed Arabic and English text. [Run the 60-layout test](./research/ocr/README.md) | Code review |
-
-[11 more Darija translation drafts and my contribution plan](./DODA.md)
 
 ## 📊 GitHub Activity
 
