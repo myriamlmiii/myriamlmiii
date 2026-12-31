@@ -143,6 +143,7 @@ In my ICEF 2026 study, a **spiking neural network** predicted failures **48 to 7
 | --- | --- |
 | Darija speech and assistive vision | Which words still fail on unseen questions? |
 | Retrieval and customer service agents | When should an agent ask someone to step in? |
+| Quantum security and optimization | How exposed blockchain signatures are to quantum attacks |
 
 ## 💬 Connect With Me
 
