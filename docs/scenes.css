@@ -57,8 +57,6 @@ dialog{border-radius:16px;box-shadow:0 12px 65px #0002}
 [data-id=debug] .lab,[data-id=logs] .lab{border:1px solid var(--accent)}
 [data-id=darija] .lab,[data-id=retail] .lab{border-top:4px double var(--accent);border-bottom:4px double var(--accent)}
 [data-id=tutor] .stage{border:6px solid #92734d;border-radius:6px}
-[data-id=shop] .stage{background:linear-gradient(130deg,#e7e3da,#d6d3c9)}
-[data-id=noor] .top{color:#fff}
 [data-id=log] #metrics b,[data-id=darija] #metrics b{font-family:Georgia,serif}
 .stepper{display:flex;align-items:center;gap:15px;justify-content:center;font-size:14px}
 .stepper button{border:1px solid var(--dim);border-radius:10px;padding:4px 16px;font-size:20px}
@@ -151,7 +149,6 @@ dialog{border-radius:16px;box-shadow:0 12px 65px #0002}
   [data-layout=immersive] #visual{min-height:385px}
   [data-layout=immersive] .readout{background:transparent}
   [data-layout=immersive] .intro{border-left:4px solid var(--accent);padding-left:24px}
-  [data-id=noor] #visual{min-height:355px;aspect-ratio:auto}
   [data-id=retail] .stage{border:0;border-top:4px double #396356;border-bottom:4px double #396356}
   [data-id=plans] .stage{background:radial-gradient(ellipse at 38% 0%,#6c1d30,#180b11 68%)}
 }

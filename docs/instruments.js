@@ -69,18 +69,22 @@ scenes.debug=({data:d},v)=>`<div class="profiler"><small>● &nbsp; ● &nbsp; �
   ${['dfs','bfs'].map(k=>`<div><b>${k.toUpperCase()}</b><code>${d[k]}${d.unit}</code></div><div class="segs">${many(32,j=>`<span class="${j<Math.round(32*d[k]/Math.max(d.dfs,d.bfs))?'on':''}"></span>`)}</div>`).join('')}</div>`
 scenes.incubator=({data:d})=>`<div class="mentor-list">${d.rows.map(([name,n],i)=>`<div class="mentor"><b>${esc(name.slice(0,1))}</b><div><strong>${esc(name)}</strong><small>${esc(d.profiles[name].join('  /  '))}</small></div><em>${n} of 2</em></div>`).join('')}</div>`
 scenes.shop=({data:d},v)=>{
-  const tee=v[0]==='Tee',fabric=tee?'#776551':'#374937'
-  const garment=tee?'M-52 -112L-108 -92L-165 -18L-108 19L-94 0L-98 146L98 146L94 0L108 19L165 -18L108 -92L52 -112Q0 -69 -52 -112Z':'M-52 -112L-113 -83L-171 124L-129 138L-91 17L-89 144H89L91 17L129 138L171 124L113 -83L52 -112Q0 -69 -52 -112Z'
-  let s='<defs><linearGradient id="knit"><stop stop-color="#17130b" stop-opacity=".22"/><stop offset=".3" stop-color="#fff" stop-opacity=".08"/><stop offset=".83" stop-color="#161511" stop-opacity=".11"/><stop offset="1" stop-color="#fff" stop-opacity=".16"/></linearGradient></defs>'
-  s+=group(shape(garment,'#252217','opacity=".16" transform="translate(5 7)"')+shape(garment,fabric)+shape(garment,'url(#knit)')+
-    shape('M-54 -110Q0 -42 54 -110M-88 130H88M-92 -76L-78 104M87 -76L81 81','none','stroke="#e9e4d4" stroke-width="2" opacity=".32"')+
-    txt(0,12,'BASIX','#fff4d4',23),'transform="translate(203 151)"')
-  s+=txt(436,80,'01  /  ESSENTIALS',ink,16,'start')+txt(436,135,v[0],ink,35,'start')+txt(436,177,tee?'160 MAD':'320 MAD',ink,25,'start')
-  s+=many(4,i=>{
-    const size=['S','M','L','XL'][i],selected=v[1]===size
-    return touch(1,size,rect(436+i*65,212,54,51,selected?'#292820':'#fdfbf1')+txt(463+i*65,245,size,selected?cream:ink,20))
-  })
-  return frame(s+txt(436,308,d.stock[['S','M','L','XL'].indexOf(v[1])]+' in stock',ink,18,'start'))
+  // A lookbook page: the garment, a price, and sizes you can see are sold out.
+  const [style,size,wanted]=v,tee=style==='Tee',sizes=['S','M','L','XL']
+  const ink=tee?'#ff4b1f':'#2438c9',price=tee?160:320
+  const body=tee?'M150 50L80 78L24 168L88 204L108 172L104 372H336L332 172L352 204L416 168L360 78L290 50Q220 108 150 50Z'
+    :'M150 50L78 82L26 330L86 344L120 190L114 372H326L320 190L354 344L414 330L362 82L290 50Q220 108 150 50Z'
+  const art=shape(body,ink)+shape('M150 50Q220 108 290 50Q220 84 150 50Z','#0000002e')+shape(tee?'M108 352H332':'M114 346H326M114 372V346M326 372V346','none','stroke="#ffffff55" stroke-width="3"')+txt(220,200,'BIGONEZ','#fff',46)+txt(220,232,'BRAND','#fff',18)
+  const have=d.stock[sizes.indexOf(size)]
+  const picks=sizes.map((z,i)=>{
+    const out=!d.stock[i]
+    const face=rect(1,1,70,58,z===size?'var(--ink)':'transparent')+txt(36,39,z,z===size?'var(--paper)':'currentColor',24)+(out?path([[8,52],[64,8]],'currentColor',2):'')
+    return `<div class="size${out?' out':''}">${svg(group(face,`data-field="1" data-set="${z}"`),'0 0 72 60')}<span>${out?'sold out':d.stock[i]+' left'}</span></div>`
+  }).join('')
+  const say=!have?`No ${style.toLowerCase()} in ${size}.`:d.units<wanted?`Only ${d.units} of ${wanted} can ship.`:`All ${wanted} can ship.`
+  return `<div class="look"><p class="name">${esc(style)}</p>${svg(art,'0 0 440 390')}
+    <div class="buy"><p class="price">${price}<small>MAD</small></p><p class="say">${say}</p></div>
+    <div class="sizes">${picks}</div></div>`
 }
 scenes.plans=({data:d},v)=>{
   let s=shape('M42 47Q360 -8 678 47L667 151Q360 119 53 151Z','#faeee0')+txt(360,91,v[0].toUpperCase(),'#7a1631',27)
@@ -119,24 +123,45 @@ scenes.stream=({data:d},v)=>{
   return frame(s+['Success','Retry','Failure'].map((k,i)=>txt(135+221*i,313,k,[mint,gold,'#ff8877'][i],19)).join(''))
 }
 scenes.kafka=({data:d},v)=>{
-  let s=txt(20,24,'TOPIC',ink,16,'start')
-  const count=v[1]*v[2],height=275/count
-  const colors=['#9dbeff','#99eece','#f8be98']
-  const ypos=p=>43+270*(p+.5)/v[0]
-  d.assignments.forEach(({group:g,members})=>{
-    const c=colors[g-1]
-    s+=txt(675,47+(g-.5)*275/v[2],'G'+g,c,23)
+  // Drawn as a transit map: each partition is a line, each consumer a station.
+  const [partitions,consumers,groups]=v
+  const inks=['#e32017','#0057b8','#00843d','#f2a900','#8e258d','#f36f21','#0098d8','#8a5a2b','#e4579b']
+  const idle=Math.max(0,consumers-partitions)
+  const head=idle?`${idle} consumer${idle>1?'s have':' has'} nothing to read.`
+    :consumers===partitions?'Full. One line per consumer.':'Every consumer is busy.'
+  const sub=`${partitions} partition${partitions>1?'s':''}, ${consumers} consumer${consumers>1?'s':''} in each group`
+  const maps=d.assignments.map(({group,members})=>{
+    const rows=Math.max(partitions,consumers),height=rows*34+10
+    const from=p=>22+34*p,to=i=>22+34*i
+    let lines='',stations=''
     members.forEach((list,i)=>{
-      const y=43+height*((g-1)*v[1]+i+.5),h=Math.min(28,height-1)
-      list.forEach(p=>s+=shape(`M83 ${ypos(p)}C260 ${ypos(p)} 291 ${y} 479 ${y}`,'none',`stroke="${c}" opacity=".83" stroke-width="2" class="trace"`))
-      s+=rect(476,y-h/2,140,h,list.length?c:'#394351',4)+txt(546,y+5,'C'+(i+1)+' · '+(list.length||'idle'),list.length?'#152435':cream,Math.min(16,h))
+      list.forEach((p,k)=>{
+        const y0=from(p),y1=to(i)+(k-(list.length-1)/2)*Math.min(7,22/list.length)
+        const run=Math.min(150,Math.abs(y1-y0)),x=250-run/2
+        lines+=path([[44,y0],[x,y0],[x+run,y1],[356,y1]],inks[p],5,'class="trace"')
+      })
+      const y=to(i)
+      stations+=`<g class="${list.length?'on':'off'}">${rect(352,y-14,22,28,'var(--station)',11)}${txt(386,y+6,list.length?'Consumer '+(i+1):'Consumer '+(i+1)+', idle','currentColor',21,'start')}</g>`
     })
-  })
-  return frame(s+many(v[0],i=>rect(15,ypos(i)-13,70,26,'#233450',5)+txt(50,ypos(i)+6,'P'+i,cream,18))+txt(476,24,'CONSUMER / LOAD',ink,16,'start'))
+    const starts=range(partitions).map(p=>circle(30,from(p),14,inks[p])+txt(30,from(p)+6,p,p===3?'#111':'#fff',16)).join('')
+    return `<figure><figcaption>Group ${group}</figcaption>${svg(lines+starts+stations,'0 0 580 '+height)}</figure>`
+  }).join('')
+  return `<div class="metro"><p class="say">${head}</p><p class="sub">${sub}</p>${maps}</div>`
 }
 scenes.logs=({data:d},v)=>{
-  const s=d.rows.map(r=>`<tr><td>${esc(r.path)}</td><td>${r.requests}</td><td>${fmt(r.average)} ms</td><td>${r.slow}</td><td>${r.errors}</td></tr>`).join('')
-  return `<div class="logbook"><small>GET &nbsp; / &nbsp; ${esc(v[0])} &nbsp; / &nbsp; ≥ ${v[1]} ms</small><table><thead><tr><th>Path</th><th>Hits</th><th>Mean</th><th>Slow</th><th>Errors</th></tr></thead><tbody>${s}</tbody></table><code>${d.rejected} invalid line skipped</code></div>`
+  // Every request is one dot on a latency axis, so the slow ones stand apart.
+  const [filter,slow]=v,total=sum(d.rows.map(r=>r.slow))
+  const worst=[...d.rows].sort((a,b)=>b.slow-a.slow||b.average-a.average)[0]
+  const head=!worst?'No requests match.':!total?`Nothing is as slow as ${slow} ms.`
+    :`<em>${esc(worst.path)}</em> has ${worst.slow} of ${total} slow request${total>1?'s':''}.`
+  const x=ms=>24+Math.min(700,ms)/700*512
+  const lanes=d.rows.map(r=>{
+    const dots=d.requests.filter(q=>q.path===r.path).map(q=>`<circle cx="${x(q.duration)}" cy="34" r="11" class="${q.duration>=slow?'late':'fine'}${q.status>=400?' bad':''}"/>`).join('')
+    const line=path([[24,34],[536,34]],'var(--rule)',2)
+    const mark=path([[x(slow),6],[x(slow),62]],'currentColor',2,'stroke-dasharray="3 5"')
+    return `<div class="lane"><p><b>${esc(r.path)}</b><span>mean ${fmt(r.average)} ms, ${r.errors} error${r.errors===1?'':'s'}</span></p>${svg(line+mark+dots,'0 0 560 68')}</div>`
+  }).join('')
+  return `<div class="probe"><p class="say">${head}</p><p class="key"><i class="late"></i>${slow} ms or slower <i class="fine"></i>faster <i class="ring"></i>error response</p>${lanes}<p class="axis"><span>0 ms</span><span>350 ms</span><span>700 ms</span></p><p class="sub">${d.rejected} malformed line skipped. ${filter==='All'?'All statuses':filter+' only'}.</p></div>`
 }
 scenes.hive=({rows:r,data:d})=>{
   let s=txt(24,39,'MAPPERS',ink,17,'start')

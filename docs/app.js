@@ -27,7 +27,7 @@ function refresh(){
   el('caption').textContent=output.caption
   el('metrics').innerHTML=output.metrics.map(([label,value])=>`<div><span>${esc(label)}</span><b>${esc(value)}</b></div>`).join('')
   el('share').textContent='Copy link ↗'
-  if(id==='noor')el('hint').textContent=output.data.missed?'Aim for 48–72 hours of notice. A second alert follows A four hours later. Try adjusting the amber mirrors.':'All three are in range. One repeat for A still counts against precision.'
+  if(id==='noor')el('hint').textContent=output.data.missed?'Aim for 48–72 hours of notice. A second alert follows A four hours later. Move the orange mirror into the yellow band.':'All three are in range. One repeat for A still counts against precision.'
 }
 function controls(params){
   const [,id]=catalog[active],{fields}=experiments[id]
@@ -72,6 +72,8 @@ function openLab(){
   el('title').textContent=title
   el('question').textContent=question
   if(el('facts'))el('facts').innerHTML=`<a href="${esc(repo===null?projectUrl(27,'docs/experiments.js'):projectUrl(repo))}">View source</a><span>${esc(stack.split(' · ').join(', '))}</span>`
+  el('lead').innerHTML=stories[id]?.lead||''
+  el('story').innerHTML=stories[id]?.body||''
   el('method').textContent=method
   el('kind').textContent=kind
   el('hint').textContent=hint+(experiments[id].fields.some(f=>typeof f[1]==='string'&&!f[2])?' Typed text stays out of shared links.':'')

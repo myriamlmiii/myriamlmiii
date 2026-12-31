@@ -1,6 +1,6 @@
 // Each route owns a canvas, page palette, type treatment and control layout.
 const designs={
-  noor:['horizon','literary','Warnings','Move the amber alert into the 48–72 hour window.'],
+  noor:['horizon','literary','Warnings','Move the orange alert into the 48–72 hour window.'],
   sova:['reverse','studio','Speech queue','Set a new event and compare how soon the second voice begins.'],
   dorms:['atlas','round','Plan a drop','Tap a residence on the map. Snow closes the shortcut by the gym.'],
   connect:['split','studio','Your shift','Move part of today’s remaining balance into savings.'],

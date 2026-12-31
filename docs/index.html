@@ -14,6 +14,8 @@
 <link rel="stylesheet" href="skins.css">
 <link rel="stylesheet" href="brand.css">
 <link rel="stylesheet" href="room.css">
+<link rel="stylesheet" href="art.css">
+<link rel="stylesheet" href="story.css">
 <script src="catalog.js" defer></script>
 <script src="marks.js" defer></script>
 <script src="records.js" defer></script>
@@ -34,6 +36,7 @@
 <script src="designs.js" defer></script>
 <script src="scenes.js" defer></script>
 <script src="instruments.js" defer></script>
+<script src="story.js" defer></script>
 <script src="app.js" defer></script>
 </head>
 <body>
@@ -45,6 +48,7 @@
 <section class="intro"><div><div id="meta" class="micro"></div>
 <h1 id="title"></h1><p id="question"></p><div id="facts"></div></div>
 <div class="navbuttons"><button id="back" aria-label="Previous experiment">←</button><button id="next" aria-label="Next experiment">→</button></div></section>
+<div id="lead"></div>
 <section class="lab">
 <div class="stage"><div class="top"><span id="kind"></span><button id="share">Copy link ↗</button></div>
 <div id="visual"></div>
@@ -55,6 +59,7 @@
 <div class="row actions"><button id="inspect">Inspect data</button><button id="save">JSON ↓</button></div>
 </div>
 </section>
+<div id="story"></div>
 <section id="notes"><article><h2>How it works</h2><p id="method"></p><div id="refs"></div></article><aside><h2>Project stack</h2><div id="stack"></div><a id="code" href=""></a></aside></section>
 <details id="quality">
 <summary>Test results &amp; privacy <span>31 experiments · 2 screen sizes</span></summary>

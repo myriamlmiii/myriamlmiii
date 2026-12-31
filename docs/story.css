@@ -1,0 +1,49 @@
+/* Photographs and project explanations. */
+#lead:empty,#story:empty{display:none}
+#lead{margin:0 0 20px}
+.photo{margin:0}
+.photo img{display:block;width:100%;height:auto}
+body[data-id=climate] .photo img{border-radius:14px}
+.photo figcaption{font-size:13px;line-height:1.45;color:var(--muted);margin-top:8px}
+.photo a,#story a{color:var(--link);text-decoration:underline;text-underline-offset:3px}
+#story{padding:36px 0 8px}
+#story h2{font-size:24px;font-weight:700;letter-spacing:-.02em;line-height:1.2;margin:0 0 6px}
+#story h2:not(:first-child){margin-top:36px}
+#story p{max-width:62ch;margin:0;color:var(--muted)}
+#story>svg{display:block;width:100%;max-width:600px;height:auto;margin:18px auto 0}
+#story text{font-size:18px;font-weight:600;fill:var(--ink);text-anchor:middle;font-family:inherit}
+#story text.l{text-anchor:start}
+#story .path{list-style:none;counter-reset:s;margin:18px 0 0;padding:0}
+#story .path li{counter-increment:s;position:relative;padding:0 0 22px 52px;color:var(--muted);max-width:64ch}
+#story .path li::before{content:counter(s);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:50%;background:var(--ink);color:var(--paper);display:grid;place-items:center;font-weight:700;font-size:15px;z-index:1}
+#story .path li:not(:last-child)::after{content:"";position:absolute;left:14px;top:32px;bottom:0;width:4px;background:var(--ink)}
+#story .path b{display:block;color:var(--ink);font-size:17px;line-height:32px}
+#story code{font:600 .92em ui-monospace,Consolas,monospace;color:var(--ink)}
+#story .team{font-size:14px;margin-top:22px}
+.board{fill:#17212e}.sensor{fill:#2f8fd0}.slot{fill:#155a8a}.header{fill:#1f1f22}
+#story svg text[y="160"]{fill:#fff}
+.pin{fill:#77777d}.pin.used{fill:#ffd24a}.pad{fill:#ffd24a}
+.w-vcc,.w-gnd,.w-data{fill:none;stroke-width:5;stroke-linejoin:round}
+.w-vcc{stroke:#d4452a}.w-gnd{stroke:#77777d}.w-data{stroke:#1f9d57}
+.modes{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:18px}
+.modes svg{display:block;width:100%;height:auto}
+.modes path{fill:none;stroke-width:5;stroke-linejoin:round}
+.modes rect{fill:var(--paper);stroke:var(--ink);stroke-width:4}
+#story .modes text{text-anchor:start;font-size:17px}
+.modes h3{font-size:18px;margin:8px 0 4px;letter-spacing:-.01em}
+#story .modes a{display:inline-flex;align-items:center;min-height:44px}
+body[data-id=kafka] #story .path li::before{background:#fff;color:#111;border:4px solid #111;box-sizing:border-box}
+body[data-id=kafka] #story .path li:not(:last-child)::after{background:#e32017}
+@media(max-width:600px){.modes{grid-template-columns:1fr}}
+html body:is([data-id=climate],[data-id=kafka],[data-id=noor],[data-id=shop],[data-id=logs]) #recommend strong{font-family:inherit;color:var(--ink)}
+html body:is([data-id=climate],[data-id=kafka],[data-id=noor],[data-id=shop],[data-id=logs]) :is(#browse2,#quality span){color:var(--link)}
+html body:is([data-id=kafka],[data-id=noor],[data-id=shop],[data-id=logs]){--hum:var(--link);--accent:var(--link);color-scheme:light}
+html body[data-id=climate]{color-scheme:light dark}
+html body[data-id=kafka] :is(.intro,.intro>div,.console,.lab,.stage){border-left:0}
+html body[data-id=kafka] .intro{padding-left:0}
+@media(min-width:601px){html body:is([data-id=kafka],[data-id=noor],[data-id=shop]) #fields{grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-flow:row}}
+/* Links carry their own project id, which would otherwise swap in that project's text colour. */
+html body:is([data-id=climate],[data-id=kafka],[data-id=noor],[data-id=shop],[data-id=logs]) :is(#recommend a,#recommend a strong){color:inherit}
+html body[data-id=shop] h1{font-size:clamp(38px,7.2vw,76px)}
+html body[data-id=logs] :is(button,nav a,.github,#browse2){font-family:inherit}
+@media(min-width:601px){html body[data-id=logs] #fields{grid-template-columns:1fr 1fr}}
