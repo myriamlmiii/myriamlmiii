@@ -48,6 +48,8 @@ At the University of the Fraser Valley, I studied who spoke when using **pyannot
 
 | Experiment | What to try |
 | --- | --- |
+| [Robot Dock Lab](https://github.com/myriamlmiii/robot-dock-lab) | Replay a robot rolling back while the dock switch stays closed. See how the camera and range sensor catch the mismatch, then ask about it in Darija, English or French. |
+| [ROS 2 sensor timing](https://github.com/ros2/message_filters/pull/381) | Two sensors report the same timestamp. [Follow the regression tests](https://github.com/ros2/message_filters/pull/381/files) to see how a queued reading can wait behind an empty input. |
 | [Two-wheel robot](https://myriamlmiii.github.io/myriamlmiii/robotics/) | Reverse one wheel to spin in place. Vary the axle width to change the turn radius. [Motion model](./docs/robotics/drive.mjs) |
 | [Raspberry Pi climate monitor](https://github.com/myriamlmiii/iot-smart-temperature-humidity-monitor) | [Replay a missing DHT11 sample](https://myriamlmiii.github.io/myriamlmiii/#climate) and see how the display handles it. |
 | [DC motor build](https://github.com/myriamlmiii/electromagnetism-motor-applied-physics) | [Turn the coil](https://myriamlmiii.github.io/myriamlmiii/#motor) to explore the relationship between angle and torque. |
