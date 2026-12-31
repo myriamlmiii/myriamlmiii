@@ -1,0 +1,66 @@
+/* Room monitor: a wall panel. System type, two signal colours, no decoration. */
+html body[data-id=climate]{--bg:#f5f5f7;--paper:#f5f5f7;--ink:#1d1d1f;--muted:#5f5f64;--surface:#fff;--rule:#e3e3e8;--gap:#ececf1;--temp:#b8430a;--hum:#0062c4;--line:#d9d9de;--accent:#0062c4;--link:#0062c4;background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI Variable Text","Segoe UI",system-ui,sans-serif}
+html body[data-id=climate] :is(main,header,footer){max-width:760px}
+html body[data-id=climate] header{height:56px;border-bottom:1px solid var(--line)}
+html body[data-id=climate] .brand{font-size:15px;font-weight:600;color:var(--ink)}
+html body[data-id=climate] .brand::before,html body[data-id=climate] .intro>div:first-child::before,html body[data-id=climate] #meta,html body[data-id=climate] #kind{display:none}
+html body[data-id=climate] #browse{background:transparent;color:var(--link);padding:12px 0;min-height:44px;font-weight:500}
+html body[data-id=climate] #browse :is(span,b){display:none}
+html body[data-id=climate] .github{color:var(--link);font-weight:500}
+html body[data-id=climate] .intro{margin:24px 0 16px;align-items:flex-start}
+html body[data-id=climate] h1{font:700 34px/1.15 -apple-system,BlinkMacSystemFont,"Segoe UI Variable Display","Segoe UI",system-ui,sans-serif;letter-spacing:-.015em;text-transform:none;margin:0 0 6px}
+html body[data-id=climate] #question{font-weight:400;font-size:17px;line-height:1.45;color:var(--muted)}
+html body[data-id=climate] #facts{margin-top:8px;gap:6px 16px;font-weight:400;font-size:15px;line-height:1.4}
+html body[data-id=climate] #facts a{border:0;padding:0;color:var(--link);min-height:44px}
+html body[data-id=climate] #facts span{color:var(--muted);opacity:1}
+html body[data-id=climate] .navbuttons button{border:0;background:var(--surface);color:var(--link);width:44px;height:44px}
+html body[data-id=climate] .lab{display:block;background:var(--surface);border:0;border-radius:14px;box-shadow:none;overflow:hidden}
+html body[data-id=climate] .stage{background:var(--surface);color:var(--ink)}
+html body[data-id=climate] .top{position:static;display:flex;justify-content:flex-end;padding:8px 16px 0;color:var(--ink)}
+html body[data-id=climate] .top button{border:0;background:transparent;color:var(--link);min-height:44px;font-weight:400;font-size:15px;padding:0 4px}
+html body[data-id=climate] #visual{display:block;background:transparent;min-height:0;padding:0 28px 8px;overflow:visible}
+html body[data-id=climate] #visual>.rm>.rm-chart>svg,html body[data-id=climate] .rm svg{display:block;width:100%;height:auto;max-height:none;overflow:visible}
+.rm-now{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.rm-now span{display:block;font-size:15px;color:var(--muted)}
+.rm-now b{display:block;font-size:clamp(56px,13vw,96px);line-height:1;font-weight:300;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.rm-now small{font-size:.34em;font-weight:400;margin-left:4px;letter-spacing:0;vertical-align:.9em}
+.rm-temp b{color:var(--temp)}.rm-hum b{color:var(--hum)}
+.rm.stale .rm-now b{color:var(--muted);opacity:.7}
+.rm-status{margin:8px 0 8px;font-size:15px;line-height:1.4;min-height:2.8em}
+.rm.stale .rm-status{font-weight:600}
+.rm-chart{border-top:1px solid var(--rule);padding:10px 0 4px;cursor:pointer}
+.rm-chart p{display:flex;justify-content:space-between;font-size:13px;color:var(--muted);margin-bottom:8px}
+.rm-t svg{color:var(--temp)}.rm-h svg{color:var(--hum)}.rm-h{cursor:default}
+.rm-axis{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+html body[data-id=climate] .readout{background:var(--surface);padding:0 28px}
+html body[data-id=climate] #caption{display:none}
+html body[data-id=climate] #metrics{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);border:0;padding:0}
+html body[data-id=climate] .console{background:var(--surface);border-top:1px solid var(--rule);padding:20px 28px;display:grid;grid-template-columns:1fr auto;gap:8px 32px;align-items:end}
+html body[data-id=climate] .console>.row:first-child{grid-column:1/-1}
+html body[data-id=climate] .console h2{font-weight:600;font-size:17px}
+html body[data-id=climate] #fields{grid-column:1/-1;display:grid;grid-template-columns:1fr 110px;gap:24px;margin:0;align-items:end}
+html body[data-id=climate] #fields label{font-weight:400;font-size:15px}
+html body[data-id=climate] label output{font-weight:400;font-size:15px;color:var(--muted)}
+html body[data-id=climate] input[type=range]{accent-color:var(--hum);height:44px}
+html body[data-id=climate] select{background:var(--paper);border:0;border-radius:8px;color:var(--ink);min-height:44px}
+html body[data-id=climate] #hint{grid-column:1/-1;margin:4px 0;font-size:13px;color:var(--muted)}
+html body[data-id=climate] .actions{grid-column:1/-1;justify-content:flex-start;margin:0;gap:20px}
+html body[data-id=climate] :is(#inspect,#save,#reset){background:transparent;border:0;box-shadow:none;color:var(--link);font-weight:400;font-size:15px;min-height:44px;padding:0;flex:none;text-decoration:none}
+html body[data-id=climate] #notes{display:block;border:0;padding:28px 0}
+html body[data-id=climate] #notes aside{display:none}
+html body[data-id=climate] #notes h2,html body[data-id=climate] .more h2{font-weight:600;font-size:20px}
+html body[data-id=climate] :is(#quality,#recommend a){background:var(--surface);border:0;border-radius:12px}
+html body[data-id=climate] #recommend strong{font-weight:500;font-size:17px}
+html body[data-id=climate] #recommend .micro{background:none;padding:0;color:var(--muted);font-weight:400;font-size:13px;text-transform:none;letter-spacing:0}
+html body[data-id=climate] footer{border-top:1px solid var(--line)}
+@media(max-width:600px){
+html body[data-id=climate] .intro{display:block}
+html body[data-id=climate] .navbuttons{position:static;justify-content:flex-start;margin-top:8px}
+html body[data-id=climate] #visual{padding:0 18px 8px}
+html body[data-id=climate] .readout{padding:0 18px}
+html body[data-id=climate] .console{padding:16px 18px}
+html body[data-id=climate] #fields{grid-template-columns:1fr}
+}
+@media(prefers-color-scheme:dark){
+html body[data-id=climate]{--bg:#000;--paper:#000;--ink:#f5f5f7;--muted:#a1a1a6;--surface:#1c1c1e;--rule:#38383a;--gap:#2c2c2e;--temp:#ff9f5a;--hum:#64b5ff;--line:#38383a;--accent:#64b5ff;--link:#64b5ff}
+}

@@ -169,15 +169,37 @@ scenes.hdfs=({data:d},v)=>{
   return frame(s)
 }
 scenes.climate=({data:d},v)=>{
-  const latest=d.latest,temp=latest.temp,humidity=latest.humidity
-  let s=''
-  for(const [i,x] of [186,534].entries()){
-    const val=i?humidity:v[1]==='°C'?temp*2:(temp-32)*10/9,c=i?'#2872aa':'#bb542b'
-    s+=arc(x,152,117,218,284,'#d9e1d8',17)+arc(x,152,117,218,284*val/100,c,17)
-    s+=many(26,j=>path([rotate(x,152,93,218+j*284/25),rotate(x,152,j%5?88:79,218+j*284/25)],'#506f64',2))
-    s+=txt(x,163,i?humidity+'%':temp+v[1],c,36)+txt(x,209,i?'HUMIDITY':'TEMPERATURE',ink,15)
+  // A wall panel: big readings, then the history, with a missed reading left as a gap.
+  const [sample,unit]=v,latest=d.latest,stale=latest.sample!==sample
+  const byId=new Map(d.series.map(r=>[r.sample,r]))
+  const x=i=>25+(i-1)*50
+  const chart=(key,lo,hi,cls,pick)=>{
+    const y=val=>72-(val-lo)/(hi-lo)*64
+    let s=many(3,i=>path([[0,8+i*32],[600,8+i*32]],'var(--rule)',1)),run=[]
+    const flush=()=>{if(run.length>1)s+=path(run,'currentColor',3);run=[]}
+    for(let i=1;i<=sample;i++){
+      const r=byId.get(i)
+      if(!r){flush();s+=rect(x(i)-25,0,50,80,'var(--gap)');continue}
+      run.push([x(i),y(r[key])])
+    }
+    flush()
+    s+=d.series.map(r=>circle(x(r.sample),y(r[key]),r.sample===latest.sample?7:3.5,'currentColor')).join('')
+    if(pick)s+=many(12,i=>touch(0,i+1,rect(i*50,0,50,80,'transparent')))
+    return `<div class="rm-chart ${cls}"><p>${key==='temp'?'Temperature':'Humidity'}<span>${lo} to ${hi}${key==='temp'?unit:'%'}</span></p>${svg(s,'0 0 600 80')}</div>`
   }
-  return frame(s+many(12,i=>touch(0,i+1,rect(78+i*48,287,40,15,i>=v[0]?'#cad4c8':i===5?'#d6683d':'#267761',7)))+txt(360,332,'SAMPLE '+v[0]+' / 12',ink,16))
+  const missed=range(sample).map(i=>i+1).filter(i=>!byId.has(i))
+  const status=stale?`Sensor missed sample ${sample}. Showing the reading from sample ${latest.sample}.`
+    :`Sample ${sample} of 12${missed.length?`. Sample ${missed.join(', ')} was missed and left blank`:''}.`
+  const [lo,hi]=unit==='°C'?[15,30]:[59,86]
+  return `<div class="rm ${stale?'stale':''}">
+    <div class="rm-now">
+      <div class="rm-temp"><span>Temperature</span><b>${latest.temp}<small>${unit}</small></b></div>
+      <div class="rm-hum"><span>Humidity</span><b>${latest.humidity}<small>%</small></b></div>
+    </div>
+    <p class="rm-status">${status}</p>
+    ${chart('temp',lo,hi,'rm-t',true)}${chart('humidity',30,70,'rm-h',false)}
+    <p class="rm-axis"><span>Sample 1</span><span>Sample 12</span></p>
+  </div>`
 }
 scenes.motor=({data:d,rows},v)=>{
   let s=many(23,i=>path([[i*32,0],[i*32,336]],'#193860',1))+many(11,i=>path([[0,32*i],[720,32*i]],'#193860',1))

@@ -56,7 +56,6 @@ dialog{border-radius:16px;box-shadow:0 12px 65px #0002}
 [data-id=neural] #visual{background:repeating-linear-gradient(-55deg,#ffffff03 0 1px,transparent 1px 20px)}
 [data-id=debug] .lab,[data-id=logs] .lab{border:1px solid var(--accent)}
 [data-id=darija] .lab,[data-id=retail] .lab{border-top:4px double var(--accent);border-bottom:4px double var(--accent)}
-[data-id=climate] .lab{box-shadow:0 12px 30px #34472812}
 [data-id=tutor] .stage{border:6px solid #92734d;border-radius:6px}
 [data-id=shop] .stage{background:linear-gradient(130deg,#e7e3da,#d6d3c9)}
 [data-id=noor] .top{color:#fff}
