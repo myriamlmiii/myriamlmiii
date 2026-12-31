@@ -68,7 +68,7 @@ function openLab(){
   el('controlName').textContent=controlName
   document.title=title+' · Meriem Lmoubariki'
   el('quality').open=false
-  el('meta').textContent='0'.concat(active+1).slice(-2)+' / 31  ·  '+group
+    el('meta').textContent=group
   el('title').textContent=title
   el('question').textContent=question
   el('method').textContent=method
