@@ -113,9 +113,9 @@ In my ICEF 2026 study, a **spiking neural network** predicted failures **48 to 7
 
 ## 🌍 Open Source
 
-- **[Darija Open Dataset #220](https://github.com/darija-open-dataset/dataset/pull/220)** · I submitted 50 English translations of Moroccan Darija sentences, preserving the Latin and Arabic spellings. [11 more drafts and my contribution plan](./DODA.md)
-- **[Microsoft VS Code #355028](https://github.com/microsoft/vscode/pull/355028)** · I proposed a fix that preserved all 256 opacity values in isolated color conversion tests.
-- **[NVDA screen reader review](https://github.com/nvaccess/nvda/pull/21359#pullrequestreview-6534689883)** · I reproduced a reading-order issue in mixed Arabic and English text. [Run the 60-layout test](./research/ocr/README.md)
+- **[Darija Open Dataset #220](https://github.com/darija-open-dataset/dataset/pull/220)** `Open PR` · I submitted 50 English translations of Moroccan Darija sentences, preserving the Latin and Arabic spellings. [11 more drafts and my contribution plan](./DODA.md)
+- **[Microsoft VS Code #355028](https://github.com/microsoft/vscode/pull/355028)** `Open PR` · I proposed a fix that preserved all 256 opacity values in isolated color conversion tests.
+- **[NVDA screen reader](https://github.com/nvaccess/nvda/pull/21359#pullrequestreview-6534689883)** `Code review` · I reproduced a reading-order issue in mixed Arabic and English text. [Run the 60-layout test](./research/ocr/README.md)
 
 ## 📊 GitHub Activity
 
