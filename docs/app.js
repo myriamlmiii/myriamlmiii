@@ -71,6 +71,7 @@ function openLab(){
     el('meta').textContent=group
   el('title').textContent=title
   el('question').textContent=question
+  if(el('facts'))el('facts').innerHTML=anchor('View source',repo===null?projectUrl(27,'docs/experiments.js'):projectUrl(repo))+'<span>'+esc(stack)+'</span>'
   el('method').textContent=method
   el('kind').textContent=kind
   el('hint').textContent=hint+(experiments[id].fields.some(f=>typeof f[1]==='string'&&!f[2])?' Typed text stays out of shared links.':'')
