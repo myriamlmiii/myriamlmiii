@@ -131,6 +131,8 @@ In my ICEF 2026 study, a **spiking neural network** predicted failures **48 to 7
   <img width="100%" src="./assets/awards.svg" alt="Joint first for SOVA at AUI Innovation Fair 2026, first for AgriVerse at UFV Ideation Jam 2025, second at ALX × AUI Data Analytics Hackathon 2025">
 </p>
 
+**Hackathons and competitions** · 🥇 1st place, UFV Energy Hackathon (2024) · 🥇 1st place, UFV Community Ideation Jam (2025), AgriVerse · 🥈 2nd place, ALX × AUI Data Analytics Hackathon (2025) · [Connect](https://github.com/myriamlmiii/connect-cih-hackathon), built for the CIH hackathon · L'Oréal Brandstorm team project
+
 ### 🐍 My contribution snake
 
 <img src="./assets/snake.svg" width="100%" alt="Animated calendar of my GitHub contributions through December 30, 2026">
