@@ -1,0 +1,46 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="880" height="490" viewBox="0 0 880 490" role="img" aria-labelledby="title desc">
+  <title id="title">Two ways to reach the same cell</title>
+  <desc id="desc">On the same five by five map, the left route takes four diagonals for a cost of 5.657. The right route takes four straight steps and one diagonal for 5.414. Three gray cells are blocked.</desc>
+  <defs>
+    <g id="board">
+      <rect width="280" height="280" rx="7" fill="#ffffff" stroke="#aabaca" stroke-width="2"/>
+      <path d="M56 0V280M112 0V280M168 0V280M224 0V280M0 56H280M0 112H280M0 168H280M0 224H280" fill="none" stroke="#d2dbe6" stroke-width="1.4"/>
+      <path d="M56 112h56v56h56v56H56Z" fill="#62738a"/>
+      <path d="M56 168H112V224" fill="none" stroke="#d2dbe6" stroke-width="1.4"/>
+    </g>
+    <g id="ends">
+      <circle cx="28" cy="28" r="16" fill="#152841"/>
+      <circle cx="140" cy="252" r="16" fill="#152841"/>
+      <g text-anchor="middle" fill="white" font-size="17" font-weight="700">
+        <text x="28" y="34">S</text><text x="140" y="258">G</text>
+      </g>
+    </g>
+  </defs>
+  <rect width="880" height="490" rx="16" fill="#f3f6fa"/>
+  <path d="M440 32V450" stroke="#c3d0df" stroke-width="1.5"/>
+  <g font-family="DejaVu Sans, sans-serif" text-anchor="middle">
+    <g transform="translate(80,106)">
+      <text x="140" y="-59" font-size="18" font-weight="bold" fill="#9b4614">By number of moves</text>
+      <text x="140" y="-24" font-size="26" font-weight="bold" fill="#152841">4 moves · 5.657</text>
+      <use xlink:href="#board"/>
+      <path d="M28 28L84 84L140 140L196 196L140 252" fill="none" stroke="#c15a1c" stroke-width="6" stroke-linejoin="round"/>
+      <g fill="#fff" stroke="#c15a1c" stroke-width="4">
+        <circle cx="84" cy="84" r="7"/><circle cx="140" cy="140" r="7"/><circle cx="196" cy="196" r="7"/>
+      </g>
+      <use xlink:href="#ends"/>
+      <text x="140" y="321" font-size="19" fill="#152841">4 × √2</text>
+    </g>
+    <g transform="translate(520,106)">
+      <text x="140" y="-59" font-size="18" font-weight="bold" fill="#007266">By total cost</text>
+      <text x="140" y="-24" font-size="26" font-weight="bold" fill="#152841">5 moves · 5.414</text>
+      <use xlink:href="#board"/>
+      <path d="M28 28V196L84 252H140" fill="none" stroke="#008474" stroke-width="6" stroke-linejoin="round"/>
+      <g fill="#fff" stroke="#008474" stroke-width="4">
+        <circle cx="28" cy="84" r="7"/><circle cx="28" cy="140" r="7"/><circle cx="28" cy="196" r="7"/><circle cx="84" cy="252" r="7"/>
+      </g>
+      <use xlink:href="#ends"/>
+      <text x="140" y="321" font-size="19" fill="#152841">4 + √2</text>
+    </g>
+    <text x="440" y="469" font-size="15" fill="#43536c">S = start     ·     G = goal     ·     Shaded cells are blocked</text>
+  </g>
+</svg>

@@ -62,7 +62,7 @@ At the University of the Fraser Valley, I studied who spoke when using **pyannot
 | [UFV crop disease vision](https://github.com/myriamlmiii/ufv-crop-disease-vision) | Computer vision for crop health with **96.7% reported accuracy**. |
 | [Freelance automation](https://github.com/myriamlmiii/ai-automation-portfolio) | Workflows for n8n, Make and Zapier with LLM calls and human review. |
 | [U-Investors deal flow](https://github.com/myriamlmiii/u-investors-deal-flow-architecture) | Ten agents helped cut file review time from **30 to 5 minutes** across a pipeline of **575 internal and 2,000 external startups**. |
-| [LLM and RAG evaluation toolkit](https://github.com/myriamlmiii/llm-and-rag-evaluation-toolkit) | Score retrieval, abstention and handoffs in Python. Includes sample cases and regression tests. |
+| [LLM and RAG evaluation toolkit](https://github.com/myriamlmiii/llm-and-rag-evaluation-toolkit) | [Compare two retrieval runs](https://github.com/myriamlmiii/llm-and-rag-evaluation-toolkit/tree/73a30063488616d508c7e81d82522cb4a497f5cc) by question. A regression check flags losses even when the average improves. |
 
 ## 🛠️ Tech Stack
 
@@ -113,9 +113,14 @@ In my ICEF 2026 study, a **spiking neural network** predicted failures **48 to 7
 
 ## 🌍 Open Source
 
-- **[Darija Open Dataset #220](https://github.com/darija-open-dataset/dataset/pull/220)** · I submitted 50 English translations of Moroccan Darija sentences, preserving the Latin and Arabic spellings. [11 more drafts and my contribution plan](./DODA.md)
-- **[Microsoft VS Code #355028](https://github.com/microsoft/vscode/pull/355028)** · I proposed a fix that preserved all 256 opacity values in isolated color conversion tests.
-- **[NVDA screen reader review](https://github.com/nvaccess/nvda/pull/21359#pullrequestreview-6534689883)** · I reproduced a reading-order issue in mixed Arabic and English text. [Run the 60-layout test](./research/ocr/README.md)
+**“رجع المكنسة للشاحن”** means “Send the vacuum back to the charger.” My [Home Assistant proposal](https://github.com/OHF-Voice/intents/pull/4510) adds Moroccan Darija phrases for a named vacuum. In a separate [PythonRobotics contribution](https://github.com/AtsushiSakai/PythonRobotics/pull/1563), I tested why a five-step route across a room can cost less than four diagonal steps. [Reproduce the 356-map comparison](./research/wavefront/README.md)
+
+| Project | Contribution |
+| --- | --- |
+| [NVDA screen reader](https://github.com/nvaccess/nvda/pull/21359#pullrequestreview-6534689883) | I found a case where a line break reversed an Arabic greeting. The [author added a fix and tests](https://github.com/nvaccess/nvda/pull/21359#issuecomment-8167263390). My isolated replay improved from 27 to 60 correct layouts out of 60. [Run the checks](./research/ocr/README.md) |
+| [Docling](https://github.com/docling-project/docling/pull/6146#pullrequestreview-6574824870) | I showed how a discarded OCR box can reverse two Arabic words and tested a change to the order of filtering and sorting. |
+| [Darija Open Dataset](https://github.com/darija-open-dataset/dataset/pull/221) | I proposed a dashboard fix that restores 2,567 missing rows to the count. I also submitted [50 English translations](https://github.com/darija-open-dataset/dataset/pull/220). [Translation notes](./DODA.md) |
+| [Microsoft VS Code](https://github.com/microsoft/vscode/pull/355028) | I proposed a color conversion fix that preserved all 256 opacity values in isolated tests. |
 
 ## 📊 GitHub Activity
 
