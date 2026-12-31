@@ -63,6 +63,9 @@ At the University of the Fraser Valley, I studied who spoke when using **pyannot
 | [Freelance automation](https://github.com/myriamlmiii/ai-automation-portfolio) | Workflows for n8n, Make and Zapier with LLM calls and human review. |
 | [U-Investors deal flow](https://github.com/myriamlmiii/u-investors-deal-flow-architecture) | Ten agents helped cut file review time from **30 to 5 minutes** across a pipeline of **575 internal and 2,000 external startups**. |
 | [LLM and RAG evaluation toolkit](https://github.com/myriamlmiii/llm-and-rag-evaluation-toolkit) | Score retrieval, abstention and handoffs in Python. Includes sample cases and regression tests. |
+| [Robot Dock Lab](https://github.com/myriamlmiii/robot-dock-lab) | Compares a range sensor, a camera marker and a switch to check whether a robot really docked. Answers in Darija, English and French. |
+| [Workflow Lens](https://github.com/myriamlmiii/workflow-lens) | Opens a ComfyUI image or n8n export in the browser and draws the workflow inside it. |
+| [Post-quantum signature lab](https://github.com/myriamlmiii/pq-signature-lab) | Lamport, Winternitz and Merkle signatures built from scratch and measured against ECDSA and Ed25519. |
 
 ## 🛠️ Tech Stack
 
@@ -107,15 +110,22 @@ In my ICEF 2026 study, a **spiking neural network** predicted failures **48 to 7
 [Paper](https://doi.org/10.21741/9781644904091-28) · [Python experiment](./research/noor/README.md) · [Test the warning window](https://myriamlmiii.github.io/myriamlmiii/#noor)
 
 <br clear="left">
-<sub>[Noor III solar tower](https://commons.wikimedia.org/wiki/File:Ouarzazate_Power_Station_Noor_III_Solar_Tower.jpg) · Marc Lacoste · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · Resized</sub>
+<sub><a href="https://commons.wikimedia.org/wiki/File:Ouarzazate_Power_Station_Noor_III_Solar_Tower.jpg">Noor III solar tower</a> by Marc Lacoste, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, resized</sub>
 
 [![Operating logs feed a spiking network. The failure forecast informs quantum-inspired repair planning.](./docs/workflows/noor.svg)](./WORKFLOWS.md)
 
 ## 🌍 Open Source
 
-- **[Darija Open Dataset #220](https://github.com/darija-open-dataset/dataset/pull/220)** `Open PR` · I submitted 50 English translations of Moroccan Darija sentences, preserving the Latin and Arabic spellings. [11 more drafts and my contribution plan](./DODA.md)
-- **[Microsoft VS Code #355028](https://github.com/microsoft/vscode/pull/355028)** `Open PR` · I proposed a fix that preserved all 256 opacity values in isolated color conversion tests.
-- **[NVDA screen reader](https://github.com/nvaccess/nvda/pull/21359#pullrequestreview-6534689883)** `Code review` · I reproduced a reading-order issue in mixed Arabic and English text. [Run the 60-layout test](./research/ocr/README.md)
+| Project | What I submitted | Status |
+| --- | --- | --- |
+| [Microsoft VS Code](https://github.com/microsoft/vscode/pull/355028) | Keeps a color's exact transparency when the picker switches from hex to RGBA or HSLA | Open PR |
+| [ROS 2 message_filters](https://github.com/ros2/message_filters/pull/381) | Stops synchronized messages from stalling when two inputs share a timestamp | Open PR |
+| [Home Assistant intents](https://github.com/OHF-Voice/intents/pull/4510) | Lets people send a robot vacuum to its charger in Moroccan Darija | Open PR |
+| [PythonRobotics](https://github.com/AtsushiSakai/PythonRobotics/pull/1563) | Finds the lowest cost route in the wavefront coverage planner | Open PR |
+| [Darija Open Dataset](https://github.com/darija-open-dataset/dataset/pull/220) | Adds 50 English translations. A [second PR](https://github.com/darija-open-dataset/dataset/pull/221) counts four files the dashboard skipped | 2 open PRs |
+| [NVDA screen reader](https://github.com/nvaccess/nvda/pull/21359#pullrequestreview-6534689883) | Reproduced a reading order problem in mixed Arabic and English text. [Run the 60-layout test](./research/ocr/README.md) | Code review |
+
+[11 more Darija translation drafts and my contribution plan](./DODA.md)
 
 ## 📊 GitHub Activity
 
@@ -132,10 +142,6 @@ In my ICEF 2026 study, a **spiking neural network** predicted failures **48 to 7
 </p>
 
 **Hackathons and competitions** · 🥇 1st place, UFV Energy Hackathon (2024) · 🥇 1st place, UFV Community Ideation Jam (2025), AgriVerse · 🥈 2nd place, ALX × AUI Data Analytics Hackathon (2025) · [Connect](https://github.com/myriamlmiii/connect-cih-hackathon), built for the CIH hackathon · L'Oréal Brandstorm team project
-
-### 🐍 My contribution snake
-
-<img src="./assets/snake.svg" width="100%" alt="Animated calendar of my GitHub contributions through December 30, 2026">
 
 ## 🎯 Current Focus
 
