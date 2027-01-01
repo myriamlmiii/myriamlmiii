@@ -1,101 +1,138 @@
-<p align="center">
-  <a href="https://www.meriemlmoubariki.pro/"><img width="100%" src="./assets/motion/atlas.svg" alt="Meriem Lmoubariki · AI Engineer and Researcher · Morocco"></a>
-</p>
+<div align="center">
+  <a href="https://www.meriemlmoubariki.pro/"><picture><source media="(max-width: 650px)" srcset="./assets/profile/identity-mobile.svg"><img width="100%" src="./assets/profile/identity.svg" alt="Meriem Lmoubariki · AI Engineer &amp; Researcher · Embedded Systems &amp; Robotics"></picture></a>
+  <br>
+  <a href="https://www.meriemlmoubariki.pro/work/sova"><img width="88%" src="./assets/profile/intro.svg" alt="I build AI that speaks Darija. I 3D printed the frame for SOVA. My glasses read signs aloud."></a>
+  <br>
+  <a href="https://github.com/myriamlmiii/sova-smart-glasses"><img src="./assets/profile/vision.svg" alt="Computer vision · SOVA"></a>
+  <a href="https://myriamlmiii.github.io/myriamlmiii/meetings/"><img src="./assets/profile/agents.svg" alt="AI agents · Meeting Intelligence"></a>
+  <a href="https://github.com/myriamlmiii/iot-smart-temperature-humidity-monitor"><img src="./assets/profile/embedded.svg" alt="Embedded systems · Raspberry Pi monitor"></a>
+  <a href="https://myriamlmiii.github.io/myriamlmiii/robotics/"><img src="./assets/profile/robotics.svg" alt="Robotics · Robot simulator"></a>
+  <h3>Al Akhawayn University · Morocco</h3>
+  <p><a href="./WORKFLOWS.md"><strong>15 project workflows</strong></a> · <a href="https://myriamlmiii.github.io/myriamlmiii/meetings/">Meeting agents</a> · <a href="https://myriamlmiii.github.io/myriamlmiii/robotics/">Robot simulator</a></p>
+  <p>Arabic · French · English<br>Open to full-time AI engineering roles and international relocation</p>
+  <a href="https://www.meriemlmoubariki.pro/"><img src="./assets/profile/portfolio.svg" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/meriem-lmoubariki-591710351/"><img src="./assets/profile/linkedin.svg" alt="LinkedIn"></a>
+  <a href="mailto:m.lmoubariki@aui.ma"><img src="./assets/profile/email.svg" alt="Email"></a>
+</div>
 
-<p align="center">
-  <a href="https://www.meriemlmoubariki.pro/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
-  <a href="https://myriamlmiii.github.io/myriamlmiii/"><strong>Interactive lab</strong></a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/meriem-lmoubariki-591710351/"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
-  <a href="mailto:m.lmoubariki@aui.ma"><strong>Email</strong></a>
-</p>
+## 🏆 [SOVA · AI smart glasses](https://www.meriemlmoubariki.pro/work/sova)
 
-<p align="center">
-  Computer vision · Speech AI · Embedded systems · Robotics<br>
-  <sub>Al Akhawayn University · Morocco · Open to full-time AI engineering roles and international relocation</sub>
-</p>
-
-## [SOVA](https://github.com/myriamlmiii/sova-smart-glasses) · Smart glasses that speak Darija
-
-**<span dir="rtl" lang="ary">شنو مكتوب هنا؟</span>** &nbsp; *What’s written here?*
-
-I designed and 3D printed the frame and connected it to a Raspberry Pi. The glasses read signs and describe scenes for blind and low-vision users in Moroccan Darija and English. An urgent warning can interrupt a description mid-sentence.
+[**Joint 1st place, Most Innovative Capstone Project**](https://aui.ma/news/human-intelligence-meets-ai-at-the-first-aui-innovation-fair) · AUI Innovation Fair, Fall 2026
 
 <p align="center">
   <a href="https://www.meriemlmoubariki.pro/work/sova"><img width="49%" src="https://raw.githubusercontent.com/myriamlmiii/sova-smart-glasses/main/hardware/sova-in-use.jpg" alt="Meriem wearing SOVA. Open the case study."></a>
   <a href="https://github.com/myriamlmiii/sova-smart-glasses/blob/main/hardware/sova_glasses.stl"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/myriamlmiii/sova-smart-glasses/main/hardware/sova-turntable.jpg"><img width="49%" src="https://raw.githubusercontent.com/myriamlmiii/sova-smart-glasses/main/hardware/sova-turntable.webp" alt="360° render of my SOVA frame. Inspect the 3D model."></picture></a>
 </p>
 
-[**Joint first place, Most Innovative Capstone Project**](https://aui.ma/news/human-intelligence-meets-ai-at-the-first-aui-innovation-fair) · AUI Innovation Fair 2026
+**<span dir="rtl" lang="ary">شنو مكتوب هنا؟</span>** &nbsp; *What’s written here?*
 
-I replayed **420 bilingual requests** using synthetic speech and recorded frames. SOVA handled **93%**, up from **73%**. My fixes resolved 84 more requests without losing any of the original 307. [See the replay and held-out results](https://github.com/myriamlmiii/sova-smart-glasses#performance).
+I built SOVA for blind and low-vision users who want to ask that question in Moroccan Darija or English. I designed and 3D printed the frame, connected it to a Raspberry Pi and wrote the voice assistant. An urgent warning can interrupt SOVA mid-sentence.
 
-[**Watch the 34-second demo**](https://github.com/myriamlmiii/sova-smart-glasses/blob/main/demo.mp4) · [Try the audio queue](https://myriamlmiii.github.io/myriamlmiii/#sova) · [Inspect the 3D frame](https://github.com/myriamlmiii/sova-smart-glasses/blob/main/hardware/sova_glasses.stl) · [Read the case study](https://www.meriemlmoubariki.pro/work/sova)
+On a replay of **420 requests** with synthetic speech and recorded frames, I raised the share SOVA handled from **73% to 93%**. I fixed 84 cases and kept all 307 previous successes.
 
-## Try my experiments
+<a href="https://github.com/myriamlmiii/sova-smart-glasses#performance"><img width="100%" src="./assets/profile/replay.svg" alt="420 requests grouped by outcome. 307 succeeded in both runs, 84 were fixed, and 29 still failed."></a>
 
-<p align="center">
-  <a href="https://myriamlmiii.github.io/myriamlmiii/robotics/"><img width="32%" src="./assets/motion/drive.svg" alt="Run the two-wheel robot simulator"></a>
-  <a href="https://myriamlmiii.github.io/myriamlmiii/meetings/"><img width="32%" src="./assets/motion/talk.svg" alt="Inspect the meeting agents’ notes"></a>
-  <a href="https://myriamlmiii.github.io/myriamlmiii/#noor"><img width="32%" src="./assets/motion/solar.svg" alt="Test a solar maintenance forecast"></a>
-</p>
-
-- [**Robot simulator**](https://myriamlmiii.github.io/myriamlmiii/robotics/) · Reverse one wheel to spin in place. Increase the axle width and see how the turn changes. [Motion model](./docs/robotics/drive.mjs)
-- [**Meeting agents**](https://myriamlmiii.github.io/myriamlmiii/meetings/) · “I can help if my calendar clears.” See why my agents flag that line for review and leave the task unassigned. This prototype grew out of my speaker diarization research at UFV in Canada.
-- [**Solar forecast**](https://myriamlmiii.github.io/myriamlmiii/#noor) · Move a warning closer to a simulated mirror failure. Does the maintenance team still have time to act?
-
-[All experiments](https://myriamlmiii.github.io/myriamlmiii/) · [15 project workflows](./WORKFLOWS.md) · [Project index](./PROJECTS.md)
+[**Watch the 34-second demo**](https://github.com/myriamlmiii/sova-smart-glasses/blob/main/demo.mp4) · [Architecture and results](https://github.com/myriamlmiii/sova-smart-glasses) · [Inspect the 3D frame](https://github.com/myriamlmiii/sova-smart-glasses/blob/main/hardware/sova_glasses.stl) · [Try the audio queue](https://myriamlmiii.github.io/myriamlmiii/#sova) · [Case study](https://www.meriemlmoubariki.pro/work/sova)
 
 ## Open source
 
-| Project | My contribution | Status |
+| Project | What I submitted | Status |
 | --- | --- | --- |
-| Microsoft VS Code | Preserve color transparency when switching between hex, RGBA and HSLA. | [Open PR](https://github.com/microsoft/vscode/pull/355028) |
-| ROS 2 | Prevent a queue from stalling when sensor messages share a timestamp. | [Open PR](https://github.com/ros2/message_filters/pull/381) |
-| Home Assistant | Recognize Moroccan Darija requests to send a robot vacuum to its charger. | [Open PR](https://github.com/OHF-Voice/intents/pull/4510) |
-| PythonRobotics | Compute minimum-cost routes for a robot covering an area. | [Open PR](https://github.com/AtsushiSakai/PythonRobotics/pull/1563) |
-| Darija Open Dataset | Add [50 English translations](https://github.com/darija-open-dataset/dataset/pull/220) and [fix the dashboard count](https://github.com/darija-open-dataset/dataset/pull/221). | 2 open PRs |
-| NVDA screen reader | Reproduced a reading order issue with Arabic and English. [Run the 60-layout test](./research/ocr/README.md). | [Code review](https://github.com/nvaccess/nvda/pull/21359#pullrequestreview-6534689883) |
+| [Microsoft VS Code](https://github.com/microsoft/vscode/pull/355028) | Keeps a color's exact transparency when the picker switches from hex to RGBA or HSLA | Open PR |
+| [ROS 2 message_filters](https://github.com/ros2/message_filters/pull/381) | Prevents a stall when two incoming messages share a timestamp | Open PR |
+| [Home Assistant intents](https://github.com/OHF-Voice/intents/pull/4510) | Lets people send a robot vacuum to its charger in Moroccan Darija | Open PR |
+| [PythonRobotics](https://github.com/AtsushiSakai/PythonRobotics/pull/1563) | Finds the lowest cost route in the wavefront coverage planner | Open PR |
+| [Darija Open Dataset](https://github.com/darija-open-dataset/dataset/pull/220) | Adds 50 English translations. A [second PR](https://github.com/darija-open-dataset/dataset/pull/221) counts four files the dashboard skipped | 2 open PRs |
+| [NVDA screen reader](https://github.com/nvaccess/nvda/pull/21359#pullrequestreview-6534689883) | Reproduced a reading order problem in mixed Arabic and English text. [Run the 60-layout test](./research/ocr/README.md) | Code review |
 
-[Check live PR status](https://github.com/search?q=is%3Apr+author%3Amyriamlmiii+-user%3Amyriamlmiii&type=pullrequests) · [Darija translation log](./DODA.md)
+[11 more Darija translation drafts](./DODA.md) · [Live pull request status](https://github.com/search?q=is%3Apr+author%3Amyriamlmiii+-user%3Amyriamlmiii&type=pullrequests)
 
-## Research at Noor Ouarzazate
+## Meeting Intelligence · UFV, Canada
 
-**How early can we spot a failing solar mirror?** I studied 18 months of operating logs from **7,400 heliostats** in Morocco. My spiking neural network predicted failures **48 to 72 hours** ahead with 91.3% accuracy. The study reported a 32% reduction in maintenance costs using quantum-inspired scheduling.
+At the University of the Fraser Valley, I studied who spoke when using **pyannote.audio** and the **AMI Meeting Corpus**. In my follow-up prototype, four rule-based agents turn a timestamped transcript into draft meeting notes.
 
-[ICEF 2026 paper](https://doi.org/10.21741/9781644904091-28) · [Run the warning-time evaluation in Python](./research/noor/README.md)
+<a href="https://myriamlmiii.github.io/myriamlmiii/meetings/"><img width="100%" src="./assets/profile/meeting.svg" alt="Sample meeting with three speakers. Leo’s conditional offer goes to review. Maya gets the task she accepted."></a>
 
-## Selected engineering work
+At **00:33**, Leo says “I can help if my calendar clears.” The agents flag his offer for review. Seven seconds later, Maya promises to send the draft by Friday. Her name and deadline go into the notes.
 
-| Project | What I built |
+[**Explore the sample meeting**](https://myriamlmiii.github.io/myriamlmiii/meetings/) · [Meeting workflow](./WORKFLOWS.md#meeting-intelligence--canada)
+
+## Embedded systems and robotics
+
+<a href="https://myriamlmiii.github.io/myriamlmiii/robotics/"><img width="100%" src="./assets/profile/drive.svg" alt="Six seconds of a two-wheel robot running straight, turning and spinning in place. Select to change wheel speeds."></a>
+
+| Experiment | What to try |
 | --- | --- |
-| [Calculus II tutor](https://github.com/myriamlmiii/aui-calculus-rag-assistant) | A retrieval assistant designed for **600 students**. Answers cite lecture notes. The university deployment had **325 automated tests**. |
-| [U-Investors](https://github.com/myriamlmiii/u-investors-deal-flow-architecture) | A ten-agent workflow that cut startup file review from **30 minutes to 5**. |
-| [AUI customer center](https://github.com/myriamlmiii/aui-customer-center-agents) | Automated 20 email responses and saved **3 hours a day**. The public demo shows when a person takes over. |
-| [KMUTT virtual screening](https://github.com/myriamlmiii/kmutt-aromatase-virtual-screening) | Screened **51,837 compounds** in Bangkok. The study reported a **0.978 ROC AUC**. |
-| [RAG evaluation toolkit](https://github.com/myriamlmiii/llm-and-rag-evaluation-toolkit) | Python tests for retrieval quality and decisions to answer, abstain or ask a person for help. |
+| [Two-wheel robot](https://myriamlmiii.github.io/myriamlmiii/robotics/) | Reverse one wheel to spin in place. Vary the axle width to change the turn radius. [Motion model](./docs/robotics/drive.mjs) |
+| [Raspberry Pi climate monitor](https://github.com/myriamlmiii/iot-smart-temperature-humidity-monitor) | [Replay a missing DHT11 sample](https://myriamlmiii.github.io/myriamlmiii/#climate) and see how the display handles it. |
+| [DC motor build](https://github.com/myriamlmiii/electromagnetism-motor-applied-physics) | [Turn the coil](https://myriamlmiii.github.io/myriamlmiii/#motor) to explore the relationship between angle and torque. |
 
-<details>
-<summary><strong>More hardware, experiments and competitions</strong></summary>
+## Selected projects
 
-- [Raspberry Pi climate monitor](https://github.com/myriamlmiii/iot-smart-temperature-humidity-monitor) · [Replay a missing sensor reading](https://myriamlmiii.github.io/myriamlmiii/#climate).
-- [DC motor](https://github.com/myriamlmiii/electromagnetism-motor-applied-physics) · [Rotate the coil](https://myriamlmiii.github.io/myriamlmiii/#motor) to see how torque changes.
-- [Post-quantum signature lab](https://github.com/myriamlmiii/pq-signature-lab) · A collection of signature implementations and measurements.
-- **First place** at the UFV Community Ideation Jam with AgriVerse in 2025 and the UFV Energy Hackathon in 2024.
-- **Second place** at the ALX × AUI Data Analytics Hackathon in 2025.
-- Other team projects include [Connect for the CIH hackathon](https://github.com/myriamlmiii/connect-cih-hackathon) and L’Oréal Brandstorm.
+| Project | Engineering work |
+| --- | --- |
+| [Calculus II RAG assistant](https://github.com/myriamlmiii/aui-calculus-rag-assistant) | Designed for **600 students**. Students can check answers against lecture notes. The university deployment had **325 automated tests**. |
+| [AUI customer center agents](https://github.com/myriamlmiii/aui-customer-center-agents) | Automated **20 email responses** and saved **3 hours per day**. The public demo shows when an agent hands a request to staff. |
+| [KMUTT virtual screening](https://github.com/myriamlmiii/kmutt-aromatase-virtual-screening) | Screened **51,837 compounds**. The research summary includes an aggregate notebook and a reported **0.978 ROC AUC**. |
+| [U-Investors deal flow](https://github.com/myriamlmiii/u-investors-deal-flow-architecture) | Ten agents helped cut file review time from **30 to 5 minutes** across a pipeline of **575 internal and 2,000 external startups**. |
+| [LLM and RAG evaluation toolkit](https://github.com/myriamlmiii/llm-and-rag-evaluation-toolkit) | Score retrieval, abstention and handoffs in Python. Includes sample cases and regression tests. |
+| [Post-quantum signature lab](https://github.com/myriamlmiii/pq-signature-lab) | Lamport, Winternitz and Merkle signatures built from scratch and measured against ECDSA and Ed25519. |
 
-</details>
-
-## Tools I use
-
-<img src="./assets/motion/night-train.svg" width="100%" alt="Python, PyTorch, OpenCV, FastAPI, SQL, Docker, TypeScript and Next.js on a night train through the mountains">
-
-**Vision and speech** · Python, PyTorch, OpenCV, YOLO, Whisper, LoRA, Piper TTS, Raspberry Pi<br>
-**Retrieval and applications** · FAISS, Qdrant, BM25, FastAPI, PostgreSQL, Docker, TypeScript, Next.js
+## Tech stack
 
 <p align="center">
-  Arabic · French · English<br>
-  <a href="mailto:m.lmoubariki@aui.ma">m.lmoubariki@aui.ma</a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/meriem-lmoubariki-591710351/">LinkedIn</a> &nbsp; · &nbsp;
-  <a href="https://www.meriemlmoubariki.pro/">meriemlmoubariki.pro</a>
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,raspberrypi,ts,react,fastapi,postgres,docker,linux&theme=dark&perline=6" alt="Python, PyTorch, TensorFlow, scikit-learn, OpenCV, Raspberry Pi, TypeScript, React, FastAPI, PostgreSQL, Docker and Linux">
+</p>
+
+**Vision and speech** · YOLO, Whisper with LoRA, Piper TTS<br>
+**Agents and retrieval** · FAISS, Qdrant, BM25, n8n
+
+## Predictive maintenance at Noor Ouarzazate
+
+<a href="https://doi.org/10.21741/9781644904091-28"><img align="left" width="36%" src="./assets/noor-iii.jpg" alt="Photograph of the Noor III solar tower in Ouarzazate by Marc Lacoste"></a>
+
+I analyzed **18 months** of operating logs from **7,400 heliostats**, the mirrors that track the sun at Morocco’s Noor solar complex.
+
+In my ICEF 2026 study, a **spiking neural network** predicted failures **48 to 72 hours** in advance with **91.3% accuracy**. I used **quantum-inspired optimization** to schedule maintenance. The study reported a **32% reduction in costs**.
+
+[Read the ICEF 2026 paper](https://doi.org/10.21741/9781644904091-28)
+
+<br clear="left">
+<sub><a href="https://commons.wikimedia.org/wiki/File:Ouarzazate_Power_Station_Noor_III_Solar_Tower.jpg">Noor III solar tower</a> by Marc Lacoste, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, resized</sub>
+
+<a href="https://myriamlmiii.github.io/myriamlmiii/#noor"><img width="100%" src="./assets/profile/forecast.svg" alt="Synthetic example. Mirrors A and C have 60 and 72 hours of warning. Mirror B has only 12 hours. Adjust the timings in the lab."></a>
+
+The [Python example](./research/noor/README.md) uses synthetic alerts. Move a warning in the [simulator](https://myriamlmiii.github.io/myriamlmiii/#noor) to see when it falls outside the 48 to 72 hour window.
+
+## GitHub activity
+
+<p align="center">
+  <img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=myriamlmiii&theme=tokyonight" alt="GitHub contributions over time">
+  <img width="47%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=myriamlmiii&theme=tokyonight" alt="Repositories by language">
+  <img width="47%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=myriamlmiii&theme=tokyonight" alt="GitHub statistics">
+  <br>
+  <img src="https://komarev.com/ghpvc/?username=myriamlmiii&label=PROFILE+VIEWS&color=6954db&style=for-the-badge" alt="Profile views">
+</p>
+
+## Awards and competitions
+
+<p align="center">
+  <img width="100%" src="./assets/awards.svg" alt="Joint first for SOVA at AUI Innovation Fair 2026, first for AgriVerse at UFV Ideation Jam 2025, second at ALX × AUI Data Analytics Hackathon 2025">
+</p>
+
+I also won the UFV Energy Hackathon in 2024. Other team projects include [Connect](https://github.com/myriamlmiii/connect-cih-hackathon) for the CIH hackathon and our L’Oréal Brandstorm entry.
+
+## What I’m testing
+
+- Which Darija phrases does SOVA still miss when someone asks a familiar question in a new way?
+- When should a retrieval assistant send a request to a person? [Run the evaluation](https://github.com/myriamlmiii/llm-and-rag-evaluation-toolkit)
+
+## Contact
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/meriem-lmoubariki-591710351/">LinkedIn</a> ·
+  <a href="https://www.meriemlmoubariki.pro/">Portfolio</a> ·
+  <a href="mailto:m.lmoubariki@aui.ma">m.lmoubariki@aui.ma</a> ·
+  <a href="https://myriamlmiii.github.io/myriamlmiii/">Interactive lab</a> ·
+  <a href="./PROJECTS.md">More projects</a>
 </p>

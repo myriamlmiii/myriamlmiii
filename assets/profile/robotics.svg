@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="120" height="36" viewBox="0 0 120 36" role="img" aria-labelledby="title desc">
+  <title id="title">ROBOTICS</title>
+  <desc id="desc">Open ROBOTICS.</desc>
+  <defs>
+    <linearGradient id="finish">
+      <stop offset="0" stop-color="#03494f" stop-opacity="1"/>
+      <stop offset="1" stop-color="#0a0d22" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+  <style>
+    @keyframes flow{to{stroke-dashoffset:-207}}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  </style>
+  <path fill="url(#finish)" stroke="#42f1de" stroke-width="1.2" d="M.8 9L9 .8H119.2V27L111 35.2H.8Z"/>
+  <g transform="translate(10 8)">
+    <g transform="scale(.79)">
+      <path fill="none" stroke="#42f1de" stroke-width="2.12" stroke-linejoin="round" stroke-linecap="round" d="M9 5h6m-3 0v3M4 8H20V21H4ZM1 13V16M23 13V16M9 13V15M15 13V15"/>
+    </g>
+  </g>
+  <text x="36" y="22.5" font-size="12" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-weight="bold" letter-spacing=".84">ROBOTICS</text>
+  <path fill="none" stroke="#42f1de" stroke-width="1.5" stroke-dasharray="19 188" style="animation:flow 6.8s -4.1s ease-in-out infinite" d="M7 35H107"/>
+</svg>

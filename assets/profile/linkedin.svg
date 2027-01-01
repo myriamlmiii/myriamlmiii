@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="118" height="34" viewBox="0 0 118 34" role="img" aria-labelledby="title desc">
+  <title id="title">LINKEDIN</title>
+  <desc id="desc">Open LINKEDIN.</desc>
+  <defs>
+    <linearGradient id="finish">
+      <stop offset="0" stop-color="#055c9b" stop-opacity="1"/>
+      <stop offset="1" stop-color="#055c9b" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+  <style>
+    @keyframes flow{to{stroke-dashoffset:-207}}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  </style>
+  <path fill="url(#finish)" stroke="#52d2ff" stroke-width="1.2" d="M.8 9L9 .8H117.2V25L109 33.2H.8Z"/>
+  <g transform="translate(10 8)">
+    <g transform="scale(.79)">
+      <path fill="none" stroke="#fff" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" d="M4 9V21M4 3V4M10 9V21M10 14Q10 9 15.5 9T21 14V21"/>
+    </g>
+  </g>
+  <text x="36" y="21.5" font-size="12" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-weight="bold" letter-spacing=".84">LINKEDIN</text>
+  <path fill="none" stroke="#52d2ff" stroke-width="1.5" stroke-dasharray="19 188" style="animation:flow 6.8s -3s ease-in-out infinite" d="M7 33H105"/>
+</svg>

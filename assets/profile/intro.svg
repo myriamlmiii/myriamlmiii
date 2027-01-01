@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="820" height="63" viewBox="0 0 820 63" role="img" aria-labelledby="title desc">
+  <title id="title">I build AI that speaks Darija.</title>
+  <desc id="desc">I designed and 3D printed the frame for SOVA, a pair of glasses that can read signs aloud.</desc>
+  <defs>
+    <clipPath id="mask0">
+      <rect x="0" y="0" width="790" height="62" fill="white" class="reveal "/>
+    </clipPath>
+    <clipPath id="mask1">
+      <rect x="0" y="0" width="790" height="62" fill="white" class="reveal next"/>
+    </clipPath>
+    <clipPath id="mask2">
+      <rect x="0" y="0" width="790" height="62" fill="white" class="reveal last"/>
+    </clipPath>
+  </defs>
+  <style>
+    .letters{fill:#744ee1}
+    @media (prefers-reduced-motion:reduce){.blink{display:none}}
+    .caret{fill:#9f1861}
+    @media (prefers-color-scheme:dark){.letters{fill:#bba7ff}.caret{fill:#ff68c1}}
+    .alt{opacity:0}
+    @media (prefers-reduced-motion:no-preference){
+    .line{opacity:0;animation:type 16.5s linear infinite}
+    .reveal{animation:mask 16.5s steps(31,end) infinite}
+    .caret{animation:caret 16.5s steps(31,end) infinite}
+    .blink{animation:blink .85s steps(1,end) infinite}
+    .line,.caret,.reveal{animation-delay:-2s}
+    .next,.next *{animation-delay:-13s}
+    .last,.last *{animation-delay:-7.5s}
+    }
+    @keyframes blink{50%{opacity:.12}}
+    @keyframes type{0%,33.2%{opacity:1}33.27%,100%{opacity:0}}
+    @keyframes mask{0%{transform:translateX(-790px)}10%,29%{transform:translateX(0)}33%,100%{transform:translateX(-790px)}}
+    @keyframes caret{0%{transform:translateX(0)}10%,29%{transform:translateX(790px)}33%,100%{transform:translateX(0)}}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  </style>
+  <g transform="translate(146 0)">
+    <g class="line ">
+      <g transform="scale(0.6683544303797468 1)">
+        <g clip-path="url(#mask0)">
+          <text x="0" y="42" font-size="29" fill="currentColor" class="letters" font-family="Consolas, Menlo, monospace" textLength="779" lengthAdjust="spacingAndGlyphs" font-weight="bold">I build AI that speaks Darija.</text>
+        </g>
+        <g class="blink">
+          <rect x="0" y="16" width="7.48" height="31" fill="currentColor" class="caret"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(128.4 0)">
+    <g class="line alt next">
+      <g transform="scale(0.7129113924050633 1)">
+        <g clip-path="url(#mask1)">
+          <text x="0" y="42" font-size="29" fill="currentColor" class="letters" font-family="Consolas, Menlo, monospace" textLength="779" lengthAdjust="spacingAndGlyphs" font-weight="bold">I 3D printed the frame for SOVA.</text>
+        </g>
+        <g class="blink">
+          <rect x="0" y="16" width="7.01" height="31" fill="currentColor" class="caret"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(163.6 0)">
+    <g class="line alt last">
+      <g transform="scale(0.6237974683544305 1)">
+        <g clip-path="url(#mask2)">
+          <text x="0" y="42" font-size="29" fill="currentColor" class="letters" font-family="Consolas, Menlo, monospace" textLength="779" lengthAdjust="spacingAndGlyphs" font-weight="bold">My glasses read signs aloud.</text>
+        </g>
+        <g class="blink">
+          <rect x="0" y="16" width="8.02" height="31" fill="currentColor" class="caret"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
