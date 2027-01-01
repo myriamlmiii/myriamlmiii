@@ -1,12 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="605" height="70" viewBox="107 -3 605 70" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="605" height="86" viewBox="107 -11 605 86" role="img" aria-labelledby="title desc">
   <title id="title">I build AI that speaks Darija.</title>
-  <desc id="desc">I designed and 3D printed the frame for SOVA, a pair of glasses that can read signs aloud.</desc>
+  <desc id="desc">I build AI infrastructure for universities. My glasses read signs aloud.</desc>
   <defs>
     <clipPath id="mask0">
       <rect x="0" y="0" width="790" height="62" fill="white" class="reveal "/>
     </clipPath>
     <clipPath id="mask1">
-      <rect x="0" y="0" width="790" height="62" fill="white" class="reveal next"/>
+      <rect x="189" y="-4" width="441" height="36" class="reveal next top"/>
+      <rect x="259.4" y="32" width="300.2" height="36" class="reveal next bottom"/>
     </clipPath>
     <clipPath id="mask2">
       <rect x="0" y="0" width="790" height="62" fill="white" class="reveal last"/>
@@ -24,8 +25,27 @@
     .caret{animation:caret 16.5s steps(31,end) infinite}
     .blink{animation:blink .85s steps(1,end) infinite}
     .line,.caret,.reveal{animation-delay:-2s}
+    .top{animation-name:firstRow;animation-timing-function:steps(25,end)}
+    .bottom{animation-name:secondRow;animation-timing-function:steps(17,end)}
+    .next .caret{animation-name:wrap;animation-timing-function:steps(25,end)}
     .next,.next *{animation-delay:-13s}
     .last,.last *{animation-delay:-7.5s}
+    }
+    @keyframes firstRow{
+      0%,33%,100%{transform:translateX(-440px)}
+      6%,30.6%{transform:translateX(0)}
+    }
+    @keyframes secondRow{
+      0%,6%,30.6%,100%{transform:translateX(-299.2px)}
+      10%,29%{transform:translateX(0)}
+    }
+    @keyframes wrap{
+      0%,33%,100%{transform:translate(190px, -18px)}
+      5.99%{transform:translate(630px, -18px);animation-timing-function:steps(1,end)}
+      6%{transform:translate(260.4px, 18px);animation-timing-function:steps(17,end)}
+      10%,29%{transform:translate(559.6px, 18px);animation-timing-function:steps(17,end)}
+      30.6%{transform:translate(260.4px, 18px);animation-timing-function:steps(1,end)}
+      30.61%{transform:translate(630px, -18px)}
     }
     @keyframes blink{50%{opacity:.12}}
     @keyframes type{0%,33.2%{opacity:1}33.27%,100%{opacity:0}}
@@ -45,16 +65,13 @@
       </g>
     </g>
   </g>
-  <g transform="translate(128.4 0)">
-    <g class="line alt next">
-      <g transform="scale(0.7129113924050633 1)">
-        <g clip-path="url(#mask1)">
-          <text x="0" y="42" font-size="29" fill="currentColor" class="letters" font-family="Consolas, Menlo, monospace" textLength="779" lengthAdjust="spacingAndGlyphs" font-weight="bold">I 3D printed the frame for SOVA.</text>
-        </g>
-        <g class="blink">
-          <rect x="0" y="16" width="7.01" height="31" fill="currentColor" class="caret"/>
-        </g>
-      </g>
+  <g class="line alt next" aria-label="I build AI infrastructure for universities.">
+    <g clip-path="url(#mask1)" font-size="29" class="letters" font-family="Consolas, Menlo, monospace" font-weight="bold">
+      <text x="190" y="24" textLength="440" lengthAdjust="spacingAndGlyphs">I build AI infrastructure</text>
+      <text x="260.4" y="60" textLength="299.2" lengthAdjust="spacingAndGlyphs">for universities.</text>
+    </g>
+    <g class="blink">
+      <rect x="3" y="16" width="5" height="31" class="caret"/>
     </g>
   </g>
   <g transform="translate(163.6 0)">

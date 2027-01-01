@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="820" height="63" viewBox="0 0 820 63" role="img" aria-labelledby="title desc">
   <title id="title">I build AI that speaks Darija.</title>
-  <desc id="desc">I designed and 3D printed the frame for SOVA, a pair of glasses that can read signs aloud.</desc>
+  <desc id="desc">I build AI infrastructure for universities. My glasses read signs aloud.</desc>
   <defs>
     <clipPath id="mask0">
       <rect x="0" y="0" width="790" height="62" fill="white" class="reveal "/>
@@ -24,6 +24,7 @@
     .caret{animation:caret 16.5s steps(31,end) infinite}
     .blink{animation:blink .85s steps(1,end) infinite}
     .line,.caret,.reveal{animation-delay:-2s}
+    .reveal.next,.next .caret{animation-timing-function:steps(43,end)}
     .next,.next *{animation-delay:-13s}
     .last,.last *{animation-delay:-7.5s}
     }
@@ -45,14 +46,14 @@
       </g>
     </g>
   </g>
-  <g transform="translate(128.4 0)">
+  <g transform="translate(31.6 0)">
     <g class="line alt next">
-      <g transform="scale(0.7129113924050633 1)">
+      <g transform="scale(0.9579746835443038 1)">
         <g clip-path="url(#mask1)">
-          <text x="0" y="42" font-size="29" fill="currentColor" class="letters" font-family="Consolas, Menlo, monospace" textLength="779" lengthAdjust="spacingAndGlyphs" font-weight="bold">I 3D printed the frame for SOVA.</text>
+          <text x="0" y="42" font-size="29" fill="currentColor" class="letters" font-family="Consolas, Menlo, monospace" textLength="779" lengthAdjust="spacingAndGlyphs" font-weight="bold">I build AI infrastructure for universities.</text>
         </g>
         <g class="blink">
-          <rect x="0" y="16" width="7.01" height="31" fill="currentColor" class="caret"/>
+          <rect x="0" y="16" width="5.22" height="31" fill="currentColor" class="caret"/>
         </g>
       </g>
     </g>

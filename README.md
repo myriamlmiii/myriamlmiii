@@ -1,7 +1,7 @@
 <div align="center">
   <a href="https://www.meriemlmoubariki.pro/"><picture><source media="(max-width: 650px)" srcset="./assets/profile/identity-mobile.svg"><img width="100%" src="./assets/profile/identity.svg" alt="Meriem Lmoubariki · AI Engineer &amp; Researcher · Embedded Systems &amp; Robotics"></picture></a>
   <br>
-  <a href="https://www.meriemlmoubariki.pro/work/sova"><picture><source media="(max-width: 710px)" srcset="./assets/profile/mobile/intro.svg"><img width="88%" src="./assets/profile/intro.svg" alt="I build AI that speaks Darija. I 3D printed the frame for SOVA. My glasses read signs aloud."></picture></a>
+  <a href="https://www.meriemlmoubariki.pro/work/sova"><picture><source media="(max-width: 710px)" srcset="./assets/profile/mobile/intro.svg"><img width="88%" src="./assets/profile/intro.svg" alt="I build AI that speaks Darija. I build AI infrastructure for universities. My glasses read signs aloud."></picture></a>
   <br>
   <a href="https://github.com/myriamlmiii/sova-smart-glasses"><picture><source media="(max-width: 710px)" srcset="./assets/profile/mobile/vision.svg"><img src="./assets/profile/vision.svg" alt="Computer vision · SOVA"></picture></a>
   <a href="https://myriamlmiii.github.io/myriamlmiii/meetings/"><picture><source media="(max-width: 710px)" srcset="./assets/profile/mobile/agents.svg"><img src="./assets/profile/agents.svg" alt="AI agents · Meeting Intelligence"></picture></a>
