@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1040" height="327" viewBox="0 0 1040 327" role="img" aria-labelledby="title desc">
+  <title id="title">Meeting Intelligence</title>
+  <desc id="desc">Seven timed turns from the example transcript, played at double speed. At 00:33 Leo offers to help if his calendar clears, so the agents flag it for review.</desc>
+  <defs>
+    <!-- Source: docs/meetings/example.json. Seconds 4 to 54 play in 25 seconds. -->
+    <linearGradient id="edge">
+      <stop offset="0" stop-color="#32efff" stop-opacity="1"/>
+      <stop offset="1" stop-color="#ff49c9" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="playhead">
+      <stop offset="0" stop-color="#e4f4ff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#cfecff" stop-opacity="0.21"/>
+    </linearGradient>
+    <clipPath id="lanes">
+      <rect x="146" y="9" width="856" height="125" fill="#fff"/>
+    </clipPath>
+  </defs>
+  <style>
+    .cue{opacity:0}
+    .cue-4{opacity:1}
+    @keyframes play{0%{transform:translateX(0)}100%{transform:translateX(854px)}}
+    @media (prefers-reduced-motion:no-preference){
+    .cursor{animation:play 25s -14.8s linear infinite}
+    }
+    @keyframes quote0{0%,100%{opacity:0}0%{opacity:1}13.99%{opacity:1}14%{opacity:0}}
+    @media(prefers-reduced-motion:no-preference){.cue-0{animation:quote0 25s -14.8s steps(1,end) infinite}}
+    @keyframes quote1{0%,100%{opacity:0}14%{opacity:1}31.99%{opacity:1}32%{opacity:0}}
+    @media(prefers-reduced-motion:no-preference){.cue-1{animation:quote1 25s -14.8s steps(1,end) infinite}}
+    @keyframes quote2{0%,100%{opacity:0}32%{opacity:1}45.99%{opacity:1}46%{opacity:0}}
+    @media(prefers-reduced-motion:no-preference){.cue-2{animation:quote2 25s -14.8s steps(1,end) infinite}}
+    @keyframes quote3{0%,100%{opacity:0}46%{opacity:1}57.99%{opacity:1}58%{opacity:0}}
+    @media(prefers-reduced-motion:no-preference){.cue-3{animation:quote3 25s -14.8s steps(1,end) infinite}}
+    @keyframes quote4{0%,100%{opacity:0}58%{opacity:1}71.99%{opacity:1}72%{opacity:0}}
+    @media(prefers-reduced-motion:no-preference){.cue-4{animation:quote4 25s -14.8s steps(1,end) infinite}}
+    @keyframes quote5{0%,100%{opacity:0}72%{opacity:1}87.99%{opacity:1}88%{opacity:0}}
+    @media(prefers-reduced-motion:no-preference){.cue-5{animation:quote5 25s -14.8s steps(1,end) infinite}}
+    @keyframes quote6{0%,100%{opacity:0}88%{opacity:1}99.99%{opacity:1}100%{opacity:0}}
+    @media(prefers-reduced-motion:no-preference){.cue-6{animation:quote6 25s -14.8s steps(1,end) infinite}}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  </style>
+  <rect x="0" y="0" width="1040" height="327" fill="#090d21" rx="10"/>
+  <path fill="none" stroke="url(#edge)" stroke-width="7" d="M0 48V0H54M986 327h54v-48"/>
+  <path fill="none" stroke="#5f5989" stroke-width="2.2" d="M2 326V310M1038 1V17"/>
+  <g transform="translate(33 35)">
+    <text x="0" y="7" font-size="34" fill="#32efff" font-weight="bold" font-family="Arial, Helvetica, sans-serif">Maya</text>
+    <rect x="114" y="-11" width="854" height="22" fill="#191d39" rx="3"/>
+  </g>
+  <g transform="translate(33 73)">
+    <text x="0" y="7" font-size="34" fill="#ff75ce" font-weight="bold" font-family="Arial, Helvetica, sans-serif">Leo</text>
+    <rect x="114" y="-11" width="854" height="22" fill="#191d39" rx="3"/>
+  </g>
+  <g transform="translate(33 111)">
+    <text x="0" y="7" font-size="34" fill="#b59aff" font-weight="bold" font-family="Arial, Helvetica, sans-serif">Nora</text>
+    <rect x="114" y="-11" width="854" height="22" fill="#191d39" rx="3"/>
+  </g>
+  <path fill="none" stroke="#8180b7" stroke-width="1" opacity="0.25" d="M147 15v115M232.4 15v115M317.8 15v115M403.20000000000005 15v115M488.6 15v115M574 15v115M659.4000000000001 15v115M744.8000000000001 15v115M830.2 15v115M915.6 15v115M1001 15v115"/>
+  <rect x="147" y="24" width="102.48" height="22" fill="#32efff" rx="3"/>
+  
+  <rect x="266.56" y="62" width="136.64" height="22" fill="#ff75ce" rx="3"/>
+  
+  <rect x="420.28" y="100" width="85.4" height="22" fill="#b59aff" rx="3"/>
+  
+  <rect x="539.84" y="24" width="85.4" height="22" fill="#32efff" rx="3"/>
+  
+  <rect x="642.32" y="62" width="85.4" height="22" fill="#ff75ce" rx="3"/>
+  
+  <rect x="761.88" y="24" width="102.48" height="22" fill="#32efff" rx="3"/>
+  
+  <rect x="898.52" y="100" width="102.48" height="22" fill="#b59aff" rx="3"/>
+  
+  <g clip-path="url(#lanes)">
+    <g transform="translate(147 0)">
+      <g class="cursor" transform="translate(536 0)">
+        <rect x="-47" y="13" width="47" height="119" fill="url(#playhead)"/>
+        <rect x="-1" y="13" width="2.2" height="119" fill="#fff"/>
+        <path fill="#fcfcff" d="M-6 10H6L0 17Z"/>
+      </g>
+    </g>
+  </g>
+  <path fill="none" stroke="#43416a" stroke-width="1" d="M33 136H1004"/>
+  <g class="cue cue-0">
+    <text x="33" y="183" font-size="32" fill="#32efff" font-family="Consolas, Menlo, monospace" font-weight="bold">Maya   /   00:04</text>
+    <text x="1001" y="183" font-size="32" fill="#32efff" font-family="Arial, Helvetica, sans-serif" font-weight="bold" text-anchor="end">Open question</text>
+    <text x="32" y="242" fill="#f6f6ff" font-family="Arial,Helvetica,sans-serif" font-size="41">“Could we send the transcript directly to</text>
+    <text x="32" y="294" fill="#f6f6ff" font-family="Arial,Helvetica,sans-serif" font-size="41">everyone?”</text>
+  </g>
+  <g class="cue cue-1">
+    <text x="33" y="183" font-size="32" fill="#ff75ce" font-family="Consolas, Menlo, monospace" font-weight="bold">Leo   /   00:11</text>
+    <text x="1001" y="183" font-size="32" fill="#ff75ce" font-family="Arial, Helvetica, sans-serif" font-weight="bold" text-anchor="end">Decision</text>
+    <text x="32" y="242" fill="#f6f6ff" font-family="Arial,Helvetica,sans-serif" font-size="41">“We agreed to keep the transcript local and</text>
+    <text x="32" y="294" fill="#f6f6ff" font-family="Arial,Helvetica,sans-serif" font-size="41">share only reviewed notes.”</text>
+  </g>
+  <g class="cue cue-2">
+    <text x="33" y="183" font-size="32" fill="#b59aff" font-family="Consolas, Menlo, monospace" font-weight="bold">Nora   /   00:20</text>
+    <text x="1001" y="183" font-size="32" fill="#b59aff" font-family="Arial, Helvetica, sans-serif" font-weight="bold" text-anchor="end">Assigned to Nora</text>
+    <text x="32" y="242" fill="#f6f6ff" font-family="Arial,Helvetica,sans-serif" font-size="41">“I'll check the speaker labels by</text>
+    <text x="32" y="294" fill="#f6f6ff" font-family="Arial,Helvetica,sans-serif" font-size="41">Thursday.”</text>
+  </g>
+  <g class="cue cue-3">
+    <text x="33" y="183" font-size="32" fill="#32efff" font-family="Consolas, Menlo, monospace" font-weight="bold">Maya   /   00:27</text>
+    <text x="1001" y="183" font-size="32" fill="#32efff" font-family="Arial, Helvetica, sans-serif" font-weight="bold" text-anchor="end">Open question</text>
+    <text x="32" y="242" fill="#f6f6ff" font-family="Arial,Helvetica,sans-serif" font-size="41">“Who will review the French captions?”</text>
+  </g>
+  <g class="cue cue-4">
+    <text x="33" y="183" font-size="32" fill="#ff75ce" font-family="Consolas, Menlo, monospace" font-weight="bold">Leo   /   00:33</text>
+    <text x="1001" y="183" font-size="32" fill="#ff75ce" font-family="Arial, Helvetica, sans-serif" font-weight="bold" text-anchor="end">Needs review</text>
+    <text x="32" y="242" fill="#f6f6ff" font-family="Arial,Helvetica,sans-serif" font-size="41">“I can help if my calendar clears.”</text>
+  </g>
+  <g class="cue cue-5">
+    <text x="33" y="183" font-size="32" fill="#32efff" font-family="Consolas, Menlo, monospace" font-weight="bold">Maya   /   00:40</text>
+    <text x="1001" y="183" font-size="32" fill="#32efff" font-family="Arial, Helvetica, sans-serif" font-weight="bold" text-anchor="end">Assigned to Maya</text>
+    <text x="32" y="242" fill="#f6f6ff" font-family="Arial,Helvetica,sans-serif" font-size="41">“I will send the draft to the reviewers by</text>
+    <text x="32" y="294" fill="#f6f6ff" font-family="Arial,Helvetica,sans-serif" font-size="41">Friday.”</text>
+  </g>
+  <g class="cue cue-6">
+    <text x="33" y="183" font-size="32" fill="#b59aff" font-family="Consolas, Menlo, monospace" font-weight="bold">Nora   /   00:48</text>
+    <text x="1001" y="183" font-size="32" fill="#b59aff" font-family="Arial, Helvetica, sans-serif" font-weight="bold" text-anchor="end">Decision</text>
+    <text x="32" y="242" fill="#f6f6ff" font-family="Arial,Helvetica,sans-serif" font-size="41">“Decision: we will pilot the workflow on</text>
+    <text x="32" y="294" fill="#f6f6ff" font-family="Arial,Helvetica,sans-serif" font-size="41">two meetings.”</text>
+  </g>
+</svg>

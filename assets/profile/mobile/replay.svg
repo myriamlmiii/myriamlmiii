@@ -1,0 +1,534 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="640" height="286" viewBox="0 0 640 286" role="img" aria-labelledby="title desc">
+  <title id="title">SOVA bilingual replay</title>
+  <desc id="desc">Each symbol represents a request, grouped by outcome. 307 worked both times, 84 were fixed and 29 still failed. The same 420 requests used synthetic speech and recorded frames.</desc>
+  <defs>
+    <!-- Group by outcome, ten cases per column. See sova-smart-glasses#performance. -->
+    <linearGradient id="edge">
+      <stop offset="0" stop-color="#32efff" stop-opacity="1"/>
+      <stop offset="1" stop-color="#ff49c9" stop-opacity="1"/>
+    </linearGradient>
+    <path id="cell" d="M0 0h10v10H0Z"/>
+    <path id="fixed" d="M5 -.9 11 5 5 11 -1 5Z"/>
+    <circle id="miss" cx="5" cy="5" r="4.3" stroke="#b6bada" fill="none" stroke-width="1.8"/>
+  </defs>
+  <style>
+    @keyframes repair{
+    0%,9%{opacity:.18}
+    15%,85%{opacity:1}
+    100%{opacity:.18}
+    }
+    @keyframes flash{0%,21%,100%{opacity:.55}34%,76%{opacity:1}}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  </style>
+  <rect width="640" height="286" rx="10" fill="#090d21"/>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle"><text x="107" y="42" font-size="34" font-weight="bold" fill="#32efff">307</text><text x="107" y="77" font-size="26" fill="#e8ebff">Both runs</text>
+<text x="320" y="42" font-size="34" font-weight="bold" fill="#ff69ca">84</text><text x="320" y="77" font-size="26" fill="#e8ebff">Fixed</text>
+<text x="533" y="42" font-size="34" font-weight="bold" fill="#c6caff">29</text><text x="533" y="77" font-size="26" fill="#e8ebff">Still missed</text>
+</g>
+  <g transform="translate(28 102)">
+    <g transform="translate(0 0)">
+      <use xlink:href="#cell" y="0" fill="#32efff"/>
+      <use xlink:href="#cell" y="16" fill="#32efff"/>
+      <use xlink:href="#cell" y="32" fill="#32efff"/>
+      <use xlink:href="#cell" y="48" fill="#32efff"/>
+      <use xlink:href="#cell" y="64" fill="#32efff"/>
+      <use xlink:href="#cell" y="80" fill="#32efff"/>
+      <use xlink:href="#cell" y="96" fill="#32efff"/>
+      <use xlink:href="#cell" y="112" fill="#32efff"/>
+      <use xlink:href="#cell" y="128" fill="#32efff"/>
+      <use xlink:href="#cell" y="144" fill="#32efff"/>
+    </g>
+    <g transform="translate(14 0)">
+      <use xlink:href="#cell" y="0" fill="#32efff"/>
+      <use xlink:href="#cell" y="16" fill="#32efff"/>
+      <use xlink:href="#cell" y="32" fill="#32efff"/>
+      <use xlink:href="#cell" y="48" fill="#32efff"/>
+      <use xlink:href="#cell" y="64" fill="#32efff"/>
+      <use xlink:href="#cell" y="80" fill="#32efff"/>
+      <use xlink:href="#cell" y="96" fill="#32efff"/>
+      <use xlink:href="#cell" y="112" fill="#32efff"/>
+      <use xlink:href="#cell" y="128" fill="#32efff"/>
+      <use xlink:href="#cell" y="144" fill="#32efff"/>
+    </g>
+    <g transform="translate(28 0)">
+      <use xlink:href="#cell" y="0" fill="#32efff"/>
+      <use xlink:href="#cell" y="16" fill="#32efff"/>
+      <use xlink:href="#cell" y="32" fill="#32efff"/>
+      <use xlink:href="#cell" y="48" fill="#32efff"/>
+      <use xlink:href="#cell" y="64" fill="#32efff"/>
+      <use xlink:href="#cell" y="80" fill="#32efff"/>
+      <use xlink:href="#cell" y="96" fill="#32efff"/>
+      <use xlink:href="#cell" y="112" fill="#32efff"/>
+      <use xlink:href="#cell" y="128" fill="#32efff"/>
+      <use xlink:href="#cell" y="144" fill="#32efff"/>
+    </g>
+    <g transform="translate(42 0)">
+      <use xlink:href="#cell" y="0" fill="#32efff"/>
+      <use xlink:href="#cell" y="16" fill="#32efff"/>
+      <use xlink:href="#cell" y="32" fill="#32efff"/>
+      <use xlink:href="#cell" y="48" fill="#32efff"/>
+      <use xlink:href="#cell" y="64" fill="#32efff"/>
+      <use xlink:href="#cell" y="80" fill="#32efff"/>
+      <use xlink:href="#cell" y="96" fill="#32efff"/>
+      <use xlink:href="#cell" y="112" fill="#32efff"/>
+      <use xlink:href="#cell" y="128" fill="#32efff"/>
+      <use xlink:href="#cell" y="144" fill="#32efff"/>
+    </g>
+    <g transform="translate(56 0)">
+      <use xlink:href="#cell" y="0" fill="#32efff"/>
+      <use xlink:href="#cell" y="16" fill="#32efff"/>
+      <use xlink:href="#cell" y="32" fill="#32efff"/>
+      <use xlink:href="#cell" y="48" fill="#32efff"/>
+      <use xlink:href="#cell" y="64" fill="#32efff"/>
+      <use xlink:href="#cell" y="80" fill="#32efff"/>
+      <use xlink:href="#cell" y="96" fill="#32efff"/>
+      <use xlink:href="#cell" y="112" fill="#32efff"/>
+      <use xlink:href="#cell" y="128" fill="#32efff"/>
+      <use xlink:href="#cell" y="144" fill="#32efff"/>
+    </g>
+    <g transform="translate(70 0)">
+      <use xlink:href="#cell" y="0" fill="#32efff"/>
+      <use xlink:href="#cell" y="16" fill="#32efff"/>
+      <use xlink:href="#cell" y="32" fill="#32efff"/>
+      <use xlink:href="#cell" y="48" fill="#32efff"/>
+      <use xlink:href="#cell" y="64" fill="#32efff"/>
+      <use xlink:href="#cell" y="80" fill="#32efff"/>
+      <use xlink:href="#cell" y="96" fill="#32efff"/>
+      <use xlink:href="#cell" y="112" fill="#32efff"/>
+      <use xlink:href="#cell" y="128" fill="#32efff"/>
+      <use xlink:href="#cell" y="144" fill="#32efff"/>
+    </g>
+    <g transform="translate(84 0)">
+      <use xlink:href="#cell" y="0" fill="#32efff"/>
+      <use xlink:href="#cell" y="16" fill="#32efff"/>
+      <use xlink:href="#cell" y="32" fill="#32efff"/>
+      <use xlink:href="#cell" y="48" fill="#32efff"/>
+      <use xlink:href="#cell" y="64" fill="#32efff"/>
+      <use xlink:href="#cell" y="80" fill="#32efff"/>
+      <use xlink:href="#cell" y="96" fill="#32efff"/>
+      <use xlink:href="#cell" y="112" fill="#32efff"/>
+      <use xlink:href="#cell" y="128" fill="#32efff"/>
+      <use xlink:href="#cell" y="144" fill="#32efff"/>
+    </g>
+    <g transform="translate(98 0)">
+      <use xlink:href="#cell" y="0" fill="#32efff"/>
+      <use xlink:href="#cell" y="16" fill="#32efff"/>
+      <use xlink:href="#cell" y="32" fill="#32efff"/>
+      <use xlink:href="#cell" y="48" fill="#32efff"/>
+      <use xlink:href="#cell" y="64" fill="#32efff"/>
+      <use xlink:href="#cell" y="80" fill="#32efff"/>
+      <use xlink:href="#cell" y="96" fill="#32efff"/>
+      <use xlink:href="#cell" y="112" fill="#32efff"/>
+      <use xlink:href="#cell" y="128" fill="#32efff"/>
+      <use xlink:href="#cell" y="144" fill="#32efff"/>
+    </g>
+    <g transform="translate(112 0)">
+      <use xlink:href="#cell" y="0" fill="#32efff"/>
+      <use xlink:href="#cell" y="16" fill="#32efff"/>
+      <use xlink:href="#cell" y="32" fill="#32efff"/>
+      <use xlink:href="#cell" y="48" fill="#32efff"/>
+      <use xlink:href="#cell" y="64" fill="#32efff"/>
+      <use xlink:href="#cell" y="80" fill="#32efff"/>
+      <use xlink:href="#cell" y="96" fill="#32efff"/>
+      <use xlink:href="#cell" y="112" fill="#32efff"/>
+      <use xlink:href="#cell" y="128" fill="#32efff"/>
+      <use xlink:href="#cell" y="144" fill="#32efff"/>
+    </g>
+    <g transform="translate(126 0)">
+      <use xlink:href="#cell" y="0" fill="#32efff"/>
+      <use xlink:href="#cell" y="16" fill="#32efff"/>
+      <use xlink:href="#cell" y="32" fill="#32efff"/>
+      <use xlink:href="#cell" y="48" fill="#32efff"/>
+      <use xlink:href="#cell" y="64" fill="#32efff"/>
+      <use xlink:href="#cell" y="80" fill="#32efff"/>
+      <use xlink:href="#cell" y="96" fill="#32efff"/>
+      <use xlink:href="#cell" y="112" fill="#32efff"/>
+      <use xlink:href="#cell" y="128" fill="#32efff"/>
+      <use xlink:href="#cell" y="144" fill="#32efff"/>
+    </g>
+    <g transform="translate(140 0)">
+      <use xlink:href="#cell" y="0" fill="#32efff"/>
+      <use xlink:href="#cell" y="16" fill="#32efff"/>
+      <use xlink:href="#cell" y="32" fill="#32efff"/>
+      <use xlink:href="#cell" y="48" fill="#32efff"/>
+      <use xlink:href="#cell" y="64" fill="#32efff"/>
+      <use xlink:href="#cell" y="80" fill="#32efff"/>
+      <use xlink:href="#cell" y="96" fill="#32efff"/>
+      <use xlink:href="#cell" y="112" fill="#32efff"/>
+      <use xlink:href="#cell" y="128" fill="#32efff"/>
+      <use xlink:href="#cell" y="144" fill="#32efff"/>
+    </g>
+    <g transform="translate(154 0)">
+      <use xlink:href="#cell" y="0" fill="#32efff"/>
+      <use xlink:href="#cell" y="16" fill="#32efff"/>
+      <use xlink:href="#cell" y="32" fill="#32efff"/>
+      <use xlink:href="#cell" y="48" fill="#32efff"/>
+      <use xlink:href="#cell" y="64" fill="#32efff"/>
+      <use xlink:href="#cell" y="80" fill="#32efff"/>
+      <use xlink:href="#cell" y="96" fill="#32efff"/>
+      <use xlink:href="#cell" y="112" fill="#32efff"/>
+      <use xlink:href="#cell" y="128" fill="#32efff"/>
+      <use xlink:href="#cell" y="144" fill="#32efff"/>
+    </g>
+    <g transform="translate(168 0)">
+      <use xlink:href="#cell" y="0" fill="#32efff"/>
+      <use xlink:href="#cell" y="16" fill="#32efff"/>
+      <use xlink:href="#cell" y="32" fill="#32efff"/>
+      <use xlink:href="#cell" y="48" fill="#32efff"/>
+      <use xlink:href="#cell" y="64" fill="#32efff"/>
+      <use xlink:href="#cell" y="80" fill="#32efff"/>
+      <use xlink:href="#cell" y="96" fill="#32efff"/>
+      <use xlink:href="#cell" y="112" fill="#32efff"/>
+      <use xlink:href="#cell" y="128" fill="#32efff"/>
+      <use xlink:href="#cell" y="144" fill="#32efff"/>
+    </g>
+    <g transform="translate(182 0)">
+      <use xlink:href="#cell" y="0" fill="#32efff"/>
+      <use xlink:href="#cell" y="16" fill="#32efff"/>
+      <use xlink:href="#cell" y="32" fill="#32efff"/>
+      <use xlink:href="#cell" y="48" fill="#32efff"/>
+      <use xlink:href="#cell" y="64" fill="#32efff"/>
+      <use xlink:href="#cell" y="80" fill="#32efff"/>
+      <use xlink:href="#cell" y="96" fill="#32efff"/>
+      <use xlink:href="#cell" y="112" fill="#32efff"/>
+      <use xlink:href="#cell" y="128" fill="#32efff"/>
+      <use xlink:href="#cell" y="144" fill="#32efff"/>
+    </g>
+    <g transform="translate(196 0)">
+      <use xlink:href="#cell" y="0" fill="#32efff"/>
+      <use xlink:href="#cell" y="16" fill="#32efff"/>
+      <use xlink:href="#cell" y="32" fill="#32efff"/>
+      <use xlink:href="#cell" y="48" fill="#32efff"/>
+      <use xlink:href="#cell" y="64" fill="#32efff"/>
+      <use xlink:href="#cell" y="80" fill="#32efff"/>
+      <use xlink:href="#cell" y="96" fill="#32efff"/>
+      <use xlink:href="#cell" y="112" fill="#32efff"/>
+      <use xlink:href="#cell" y="128" fill="#32efff"/>
+      <use xlink:href="#cell" y="144" fill="#32efff"/>
+    </g>
+    <g transform="translate(210 0)">
+      <use xlink:href="#cell" y="0" fill="#32efff"/>
+      <use xlink:href="#cell" y="16" fill="#32efff"/>
+      <use xlink:href="#cell" y="32" fill="#32efff"/>
+      <use xlink:href="#cell" y="48" fill="#32efff"/>
+      <use xlink:href="#cell" y="64" fill="#32efff"/>
+      <use xlink:href="#cell" y="80" fill="#32efff"/>
+      <use xlink:href="#cell" y="96" fill="#32efff"/>
+      <use xlink:href="#cell" y="112" fill="#32efff"/>
+      <use xlink:href="#cell" y="128" fill="#32efff"/>
+      <use xlink:href="#cell" y="144" fill="#32efff"/>
+    </g>
+    <g transform="translate(224 0)">
+      <use xlink:href="#cell" y="0" fill="#32efff"/>
+      <use xlink:href="#cell" y="16" fill="#32efff"/>
+      <use xlink:href="#cell" y="32" fill="#32efff"/>
+      <use xlink:href="#cell" y="48" fill="#32efff"/>
+      <use xlink:href="#cell" y="64" fill="#32efff"/>
+      <use xlink:href="#cell" y="80" fill="#32efff"/>
+      <use xlink:href="#cell" y="96" fill="#32efff"/>
+      <use xlink:href="#cell" y="112" fill="#32efff"/>
+      <use xlink:href="#cell" y="128" fill="#32efff"/>
+      <use xlink:href="#cell" y="144" fill="#32efff"/>
+    </g>
+    <g transform="translate(238 0)">
+      <use xlink:href="#cell" y="0" fill="#32efff"/>
+      <use xlink:href="#cell" y="16" fill="#32efff"/>
+      <use xlink:href="#cell" y="32" fill="#32efff"/>
+      <use xlink:href="#cell" y="48" fill="#32efff"/>
+      <use xlink:href="#cell" y="64" fill="#32efff"/>
+      <use xlink:href="#cell" y="80" fill="#32efff"/>
+      <use xlink:href="#cell" y="96" fill="#32efff"/>
+      <use xlink:href="#cell" y="112" fill="#32efff"/>
+      <use xlink:href="#cell" y="128" fill="#32efff"/>
+      <use xlink:href="#cell" y="144" fill="#32efff"/>
+    </g>
+    <g transform="translate(252 0)">
+      <use xlink:href="#cell" y="0" fill="#32efff"/>
+      <use xlink:href="#cell" y="16" fill="#32efff"/>
+      <use xlink:href="#cell" y="32" fill="#32efff"/>
+      <use xlink:href="#cell" y="48" fill="#32efff"/>
+      <use xlink:href="#cell" y="64" fill="#32efff"/>
+      <use xlink:href="#cell" y="80" fill="#32efff"/>
+      <use xlink:href="#cell" y="96" fill="#32efff"/>
+      <use xlink:href="#cell" y="112" fill="#32efff"/>
+      <use xlink:href="#cell" y="128" fill="#32efff"/>
+      <use xlink:href="#cell" y="144" fill="#32efff"/>
+    </g>
+    <g transform="translate(266 0)">
+      <use xlink:href="#cell" y="0" fill="#32efff"/>
+      <use xlink:href="#cell" y="16" fill="#32efff"/>
+      <use xlink:href="#cell" y="32" fill="#32efff"/>
+      <use xlink:href="#cell" y="48" fill="#32efff"/>
+      <use xlink:href="#cell" y="64" fill="#32efff"/>
+      <use xlink:href="#cell" y="80" fill="#32efff"/>
+      <use xlink:href="#cell" y="96" fill="#32efff"/>
+      <use xlink:href="#cell" y="112" fill="#32efff"/>
+      <use xlink:href="#cell" y="128" fill="#32efff"/>
+      <use xlink:href="#cell" y="144" fill="#32efff"/>
+    </g>
+    <g transform="translate(280 0)">
+      <use xlink:href="#cell" y="0" fill="#32efff"/>
+      <use xlink:href="#cell" y="16" fill="#32efff"/>
+      <use xlink:href="#cell" y="32" fill="#32efff"/>
+      <use xlink:href="#cell" y="48" fill="#32efff"/>
+      <use xlink:href="#cell" y="64" fill="#32efff"/>
+      <use xlink:href="#cell" y="80" fill="#32efff"/>
+      <use xlink:href="#cell" y="96" fill="#32efff"/>
+      <use xlink:href="#cell" y="112" fill="#32efff"/>
+      <use xlink:href="#cell" y="128" fill="#32efff"/>
+      <use xlink:href="#cell" y="144" fill="#32efff"/>
+    </g>
+    <g transform="translate(294 0)">
+      <use xlink:href="#cell" y="0" fill="#32efff"/>
+      <use xlink:href="#cell" y="16" fill="#32efff"/>
+      <use xlink:href="#cell" y="32" fill="#32efff"/>
+      <use xlink:href="#cell" y="48" fill="#32efff"/>
+      <use xlink:href="#cell" y="64" fill="#32efff"/>
+      <use xlink:href="#cell" y="80" fill="#32efff"/>
+      <use xlink:href="#cell" y="96" fill="#32efff"/>
+      <use xlink:href="#cell" y="112" fill="#32efff"/>
+      <use xlink:href="#cell" y="128" fill="#32efff"/>
+      <use xlink:href="#cell" y="144" fill="#32efff"/>
+    </g>
+    <g transform="translate(308 0)">
+      <use xlink:href="#cell" y="0" fill="#32efff"/>
+      <use xlink:href="#cell" y="16" fill="#32efff"/>
+      <use xlink:href="#cell" y="32" fill="#32efff"/>
+      <use xlink:href="#cell" y="48" fill="#32efff"/>
+      <use xlink:href="#cell" y="64" fill="#32efff"/>
+      <use xlink:href="#cell" y="80" fill="#32efff"/>
+      <use xlink:href="#cell" y="96" fill="#32efff"/>
+      <use xlink:href="#cell" y="112" fill="#32efff"/>
+      <use xlink:href="#cell" y="128" fill="#32efff"/>
+      <use xlink:href="#cell" y="144" fill="#32efff"/>
+    </g>
+    <g transform="translate(322 0)">
+      <use xlink:href="#cell" y="0" fill="#32efff"/>
+      <use xlink:href="#cell" y="16" fill="#32efff"/>
+      <use xlink:href="#cell" y="32" fill="#32efff"/>
+      <use xlink:href="#cell" y="48" fill="#32efff"/>
+      <use xlink:href="#cell" y="64" fill="#32efff"/>
+      <use xlink:href="#cell" y="80" fill="#32efff"/>
+      <use xlink:href="#cell" y="96" fill="#32efff"/>
+      <use xlink:href="#cell" y="112" fill="#32efff"/>
+      <use xlink:href="#cell" y="128" fill="#32efff"/>
+      <use xlink:href="#cell" y="144" fill="#32efff"/>
+    </g>
+    <g transform="translate(336 0)">
+      <use xlink:href="#cell" y="0" fill="#32efff"/>
+      <use xlink:href="#cell" y="16" fill="#32efff"/>
+      <use xlink:href="#cell" y="32" fill="#32efff"/>
+      <use xlink:href="#cell" y="48" fill="#32efff"/>
+      <use xlink:href="#cell" y="64" fill="#32efff"/>
+      <use xlink:href="#cell" y="80" fill="#32efff"/>
+      <use xlink:href="#cell" y="96" fill="#32efff"/>
+      <use xlink:href="#cell" y="112" fill="#32efff"/>
+      <use xlink:href="#cell" y="128" fill="#32efff"/>
+      <use xlink:href="#cell" y="144" fill="#32efff"/>
+    </g>
+    <g transform="translate(350 0)">
+      <use xlink:href="#cell" y="0" fill="#32efff"/>
+      <use xlink:href="#cell" y="16" fill="#32efff"/>
+      <use xlink:href="#cell" y="32" fill="#32efff"/>
+      <use xlink:href="#cell" y="48" fill="#32efff"/>
+      <use xlink:href="#cell" y="64" fill="#32efff"/>
+      <use xlink:href="#cell" y="80" fill="#32efff"/>
+      <use xlink:href="#cell" y="96" fill="#32efff"/>
+      <use xlink:href="#cell" y="112" fill="#32efff"/>
+      <use xlink:href="#cell" y="128" fill="#32efff"/>
+      <use xlink:href="#cell" y="144" fill="#32efff"/>
+    </g>
+    <g transform="translate(364 0)">
+      <use xlink:href="#cell" y="0" fill="#32efff"/>
+      <use xlink:href="#cell" y="16" fill="#32efff"/>
+      <use xlink:href="#cell" y="32" fill="#32efff"/>
+      <use xlink:href="#cell" y="48" fill="#32efff"/>
+      <use xlink:href="#cell" y="64" fill="#32efff"/>
+      <use xlink:href="#cell" y="80" fill="#32efff"/>
+      <use xlink:href="#cell" y="96" fill="#32efff"/>
+      <use xlink:href="#cell" y="112" fill="#32efff"/>
+      <use xlink:href="#cell" y="128" fill="#32efff"/>
+      <use xlink:href="#cell" y="144" fill="#32efff"/>
+    </g>
+    <g transform="translate(378 0)">
+      <use xlink:href="#cell" y="0" fill="#32efff"/>
+      <use xlink:href="#cell" y="16" fill="#32efff"/>
+      <use xlink:href="#cell" y="32" fill="#32efff"/>
+      <use xlink:href="#cell" y="48" fill="#32efff"/>
+      <use xlink:href="#cell" y="64" fill="#32efff"/>
+      <use xlink:href="#cell" y="80" fill="#32efff"/>
+      <use xlink:href="#cell" y="96" fill="#32efff"/>
+      <use xlink:href="#cell" y="112" fill="#32efff"/>
+      <use xlink:href="#cell" y="128" fill="#32efff"/>
+      <use xlink:href="#cell" y="144" fill="#32efff"/>
+    </g>
+    <g transform="translate(392 0)">
+      <use xlink:href="#cell" y="0" fill="#32efff"/>
+      <use xlink:href="#cell" y="16" fill="#32efff"/>
+      <use xlink:href="#cell" y="32" fill="#32efff"/>
+      <use xlink:href="#cell" y="48" fill="#32efff"/>
+      <use xlink:href="#cell" y="64" fill="#32efff"/>
+      <use xlink:href="#cell" y="80" fill="#32efff"/>
+      <use xlink:href="#cell" y="96" fill="#32efff"/>
+      <use xlink:href="#cell" y="112" fill="#32efff"/>
+      <use xlink:href="#cell" y="128" fill="#32efff"/>
+      <use xlink:href="#cell" y="144" fill="#32efff"/>
+    </g>
+    <g transform="translate(406 0)">
+      <use xlink:href="#cell" y="0" fill="#32efff"/>
+      <use xlink:href="#cell" y="16" fill="#32efff"/>
+      <use xlink:href="#cell" y="32" fill="#32efff"/>
+      <use xlink:href="#cell" y="48" fill="#32efff"/>
+      <use xlink:href="#cell" y="64" fill="#32efff"/>
+      <use xlink:href="#cell" y="80" fill="#32efff"/>
+      <use xlink:href="#cell" y="96" fill="#32efff"/>
+      <use xlink:href="#cell" y="112" fill="#32efff"/>
+      <use xlink:href="#cell" y="128" fill="#32efff"/>
+      <use xlink:href="#cell" y="144" fill="#32efff"/>
+    </g>
+    <g transform="translate(420 0)">
+      <use xlink:href="#cell" y="0" fill="#32efff"/>
+      <use xlink:href="#cell" y="16" fill="#32efff"/>
+      <use xlink:href="#cell" y="32" fill="#32efff"/>
+      <use xlink:href="#cell" y="48" fill="#32efff"/>
+      <use xlink:href="#cell" y="64" fill="#32efff"/>
+      <use xlink:href="#cell" y="80" fill="#32efff"/>
+      <use xlink:href="#cell" y="96" fill="#32efff"/>
+      <use xlink:href="#fixed" y="112" fill="#ff49c9" style="animation:repair 7s -6.6s ease-out infinite"/>
+      <use xlink:href="#fixed" y="128" fill="#ff49c9" style="animation:repair 7s -6.58s ease-out infinite"/>
+      <use xlink:href="#fixed" y="144" fill="#ff49c9" style="animation:repair 7s -6.56s ease-out infinite"/>
+    </g>
+    <g transform="translate(434 0)">
+      <use xlink:href="#fixed" y="0" fill="#ff49c9" style="animation:repair 7s -6.54s ease-out infinite"/>
+      <use xlink:href="#fixed" y="16" fill="#ff49c9" style="animation:repair 7s -6.52s ease-out infinite"/>
+      <use xlink:href="#fixed" y="32" fill="#ff49c9" style="animation:repair 7s -6.49s ease-out infinite"/>
+      <use xlink:href="#fixed" y="48" fill="#ff49c9" style="animation:repair 7s -6.47s ease-out infinite"/>
+      <use xlink:href="#fixed" y="64" fill="#ff49c9" style="animation:repair 7s -6.45s ease-out infinite"/>
+      <use xlink:href="#fixed" y="80" fill="#ff49c9" style="animation:repair 7s -6.43s ease-out infinite"/>
+      <use xlink:href="#fixed" y="96" fill="#ff49c9" style="animation:repair 7s -6.41s ease-out infinite"/>
+      <use xlink:href="#fixed" y="112" fill="#ff49c9" style="animation:repair 7s -6.39s ease-out infinite"/>
+      <use xlink:href="#fixed" y="128" fill="#ff49c9" style="animation:repair 7s -6.37s ease-out infinite"/>
+      <use xlink:href="#fixed" y="144" fill="#ff49c9" style="animation:repair 7s -6.35s ease-out infinite"/>
+    </g>
+    <g transform="translate(448 0)">
+      <use xlink:href="#fixed" y="0" fill="#ff49c9" style="animation:repair 7s -6.33s ease-out infinite"/>
+      <use xlink:href="#fixed" y="16" fill="#ff49c9" style="animation:repair 7s -6.31s ease-out infinite"/>
+      <use xlink:href="#fixed" y="32" fill="#ff49c9" style="animation:repair 7s -6.28s ease-out infinite"/>
+      <use xlink:href="#fixed" y="48" fill="#ff49c9" style="animation:repair 7s -6.26s ease-out infinite"/>
+      <use xlink:href="#fixed" y="64" fill="#ff49c9" style="animation:repair 7s -6.24s ease-out infinite"/>
+      <use xlink:href="#fixed" y="80" fill="#ff49c9" style="animation:repair 7s -6.22s ease-out infinite"/>
+      <use xlink:href="#fixed" y="96" fill="#ff49c9" style="animation:repair 7s -6.2s ease-out infinite"/>
+      <use xlink:href="#fixed" y="112" fill="#ff49c9" style="animation:repair 7s -6.18s ease-out infinite"/>
+      <use xlink:href="#fixed" y="128" fill="#ff49c9" style="animation:repair 7s -6.16s ease-out infinite"/>
+      <use xlink:href="#fixed" y="144" fill="#ff49c9" style="animation:repair 7s -6.14s ease-out infinite"/>
+    </g>
+    <g transform="translate(462 0)">
+      <use xlink:href="#fixed" y="0" fill="#ff49c9" style="animation:repair 7s -6.12s ease-out infinite"/>
+      <use xlink:href="#fixed" y="16" fill="#ff49c9" style="animation:repair 7s -6.1s ease-out infinite"/>
+      <use xlink:href="#fixed" y="32" fill="#ff49c9" style="animation:repair 7s -6.07s ease-out infinite"/>
+      <use xlink:href="#fixed" y="48" fill="#ff49c9" style="animation:repair 7s -6.05s ease-out infinite"/>
+      <use xlink:href="#fixed" y="64" fill="#ff49c9" style="animation:repair 7s -6.03s ease-out infinite"/>
+      <use xlink:href="#fixed" y="80" fill="#ff49c9" style="animation:repair 7s -6.01s ease-out infinite"/>
+      <use xlink:href="#fixed" y="96" fill="#ff49c9" style="animation:repair 7s -5.99s ease-out infinite"/>
+      <use xlink:href="#fixed" y="112" fill="#ff49c9" style="animation:repair 7s -5.97s ease-out infinite"/>
+      <use xlink:href="#fixed" y="128" fill="#ff49c9" style="animation:repair 7s -5.95s ease-out infinite"/>
+      <use xlink:href="#fixed" y="144" fill="#ff49c9" style="animation:repair 7s -5.93s ease-out infinite"/>
+    </g>
+    <g transform="translate(476 0)">
+      <use xlink:href="#fixed" y="0" fill="#ff49c9" style="animation:repair 7s -5.91s ease-out infinite"/>
+      <use xlink:href="#fixed" y="16" fill="#ff49c9" style="animation:repair 7s -5.89s ease-out infinite"/>
+      <use xlink:href="#fixed" y="32" fill="#ff49c9" style="animation:repair 7s -5.86s ease-out infinite"/>
+      <use xlink:href="#fixed" y="48" fill="#ff49c9" style="animation:repair 7s -5.84s ease-out infinite"/>
+      <use xlink:href="#fixed" y="64" fill="#ff49c9" style="animation:repair 7s -5.82s ease-out infinite"/>
+      <use xlink:href="#fixed" y="80" fill="#ff49c9" style="animation:repair 7s -5.8s ease-out infinite"/>
+      <use xlink:href="#fixed" y="96" fill="#ff49c9" style="animation:repair 7s -5.78s ease-out infinite"/>
+      <use xlink:href="#fixed" y="112" fill="#ff49c9" style="animation:repair 7s -5.76s ease-out infinite"/>
+      <use xlink:href="#fixed" y="128" fill="#ff49c9" style="animation:repair 7s -5.74s ease-out infinite"/>
+      <use xlink:href="#fixed" y="144" fill="#ff49c9" style="animation:repair 7s -5.72s ease-out infinite"/>
+    </g>
+    <g transform="translate(490 0)">
+      <use xlink:href="#fixed" y="0" fill="#ff49c9" style="animation:repair 7s -5.7s ease-out infinite"/>
+      <use xlink:href="#fixed" y="16" fill="#ff49c9" style="animation:repair 7s -5.68s ease-out infinite"/>
+      <use xlink:href="#fixed" y="32" fill="#ff49c9" style="animation:repair 7s -5.65s ease-out infinite"/>
+      <use xlink:href="#fixed" y="48" fill="#ff49c9" style="animation:repair 7s -5.63s ease-out infinite"/>
+      <use xlink:href="#fixed" y="64" fill="#ff49c9" style="animation:repair 7s -5.61s ease-out infinite"/>
+      <use xlink:href="#fixed" y="80" fill="#ff49c9" style="animation:repair 7s -5.59s ease-out infinite"/>
+      <use xlink:href="#fixed" y="96" fill="#ff49c9" style="animation:repair 7s -5.57s ease-out infinite"/>
+      <use xlink:href="#fixed" y="112" fill="#ff49c9" style="animation:repair 7s -5.55s ease-out infinite"/>
+      <use xlink:href="#fixed" y="128" fill="#ff49c9" style="animation:repair 7s -5.53s ease-out infinite"/>
+      <use xlink:href="#fixed" y="144" fill="#ff49c9" style="animation:repair 7s -5.51s ease-out infinite"/>
+    </g>
+    <g transform="translate(504 0)">
+      <use xlink:href="#fixed" y="0" fill="#ff49c9" style="animation:repair 7s -5.49s ease-out infinite"/>
+      <use xlink:href="#fixed" y="16" fill="#ff49c9" style="animation:repair 7s -5.47s ease-out infinite"/>
+      <use xlink:href="#fixed" y="32" fill="#ff49c9" style="animation:repair 7s -5.44s ease-out infinite"/>
+      <use xlink:href="#fixed" y="48" fill="#ff49c9" style="animation:repair 7s -5.42s ease-out infinite"/>
+      <use xlink:href="#fixed" y="64" fill="#ff49c9" style="animation:repair 7s -5.4s ease-out infinite"/>
+      <use xlink:href="#fixed" y="80" fill="#ff49c9" style="animation:repair 7s -5.38s ease-out infinite"/>
+      <use xlink:href="#fixed" y="96" fill="#ff49c9" style="animation:repair 7s -5.36s ease-out infinite"/>
+      <use xlink:href="#fixed" y="112" fill="#ff49c9" style="animation:repair 7s -5.34s ease-out infinite"/>
+      <use xlink:href="#fixed" y="128" fill="#ff49c9" style="animation:repair 7s -5.32s ease-out infinite"/>
+      <use xlink:href="#fixed" y="144" fill="#ff49c9" style="animation:repair 7s -5.3s ease-out infinite"/>
+    </g>
+    <g transform="translate(518 0)">
+      <use xlink:href="#fixed" y="0" fill="#ff49c9" style="animation:repair 7s -5.28s ease-out infinite"/>
+      <use xlink:href="#fixed" y="16" fill="#ff49c9" style="animation:repair 7s -5.26s ease-out infinite"/>
+      <use xlink:href="#fixed" y="32" fill="#ff49c9" style="animation:repair 7s -5.23s ease-out infinite"/>
+      <use xlink:href="#fixed" y="48" fill="#ff49c9" style="animation:repair 7s -5.21s ease-out infinite"/>
+      <use xlink:href="#fixed" y="64" fill="#ff49c9" style="animation:repair 7s -5.19s ease-out infinite"/>
+      <use xlink:href="#fixed" y="80" fill="#ff49c9" style="animation:repair 7s -5.17s ease-out infinite"/>
+      <use xlink:href="#fixed" y="96" fill="#ff49c9" style="animation:repair 7s -5.15s ease-out infinite"/>
+      <use xlink:href="#fixed" y="112" fill="#ff49c9" style="animation:repair 7s -5.13s ease-out infinite"/>
+      <use xlink:href="#fixed" y="128" fill="#ff49c9" style="animation:repair 7s -5.11s ease-out infinite"/>
+      <use xlink:href="#fixed" y="144" fill="#ff49c9" style="animation:repair 7s -5.09s ease-out infinite"/>
+    </g>
+    <g transform="translate(532 0)">
+      <use xlink:href="#fixed" y="0" fill="#ff49c9" style="animation:repair 7s -5.07s ease-out infinite"/>
+      <use xlink:href="#fixed" y="16" fill="#ff49c9" style="animation:repair 7s -5.05s ease-out infinite"/>
+      <use xlink:href="#fixed" y="32" fill="#ff49c9" style="animation:repair 7s -5.02s ease-out infinite"/>
+      <use xlink:href="#fixed" y="48" fill="#ff49c9" style="animation:repair 7s -5s ease-out infinite"/>
+      <use xlink:href="#fixed" y="64" fill="#ff49c9" style="animation:repair 7s -4.98s ease-out infinite"/>
+      <use xlink:href="#fixed" y="80" fill="#ff49c9" style="animation:repair 7s -4.96s ease-out infinite"/>
+      <use xlink:href="#fixed" y="96" fill="#ff49c9" style="animation:repair 7s -4.94s ease-out infinite"/>
+      <use xlink:href="#fixed" y="112" fill="#ff49c9" style="animation:repair 7s -4.92s ease-out infinite"/>
+      <use xlink:href="#fixed" y="128" fill="#ff49c9" style="animation:repair 7s -4.9s ease-out infinite"/>
+      <use xlink:href="#fixed" y="144" fill="#ff49c9" style="animation:repair 7s -4.88s ease-out infinite"/>
+    </g>
+    <g transform="translate(546 0)">
+      <use xlink:href="#fixed" y="0" fill="#ff49c9" style="animation:repair 7s -4.86s ease-out infinite"/>
+      <use xlink:href="#miss" y="16" fill="#bfcaed"/>
+      <use xlink:href="#miss" y="32" fill="#bfcaed"/>
+      <use xlink:href="#miss" y="48" fill="#bfcaed"/>
+      <use xlink:href="#miss" y="64" fill="#bfcaed"/>
+      <use xlink:href="#miss" y="80" fill="#bfcaed"/>
+      <use xlink:href="#miss" y="96" fill="#bfcaed"/>
+      <use xlink:href="#miss" y="112" fill="#bfcaed"/>
+      <use xlink:href="#miss" y="128" fill="#bfcaed"/>
+      <use xlink:href="#miss" y="144" fill="#bfcaed"/>
+    </g>
+    <g transform="translate(560 0)">
+      <use xlink:href="#miss" y="0" fill="#bfcaed"/>
+      <use xlink:href="#miss" y="16" fill="#bfcaed"/>
+      <use xlink:href="#miss" y="32" fill="#bfcaed"/>
+      <use xlink:href="#miss" y="48" fill="#bfcaed"/>
+      <use xlink:href="#miss" y="64" fill="#bfcaed"/>
+      <use xlink:href="#miss" y="80" fill="#bfcaed"/>
+      <use xlink:href="#miss" y="96" fill="#bfcaed"/>
+      <use xlink:href="#miss" y="112" fill="#bfcaed"/>
+      <use xlink:href="#miss" y="128" fill="#bfcaed"/>
+      <use xlink:href="#miss" y="144" fill="#bfcaed"/>
+    </g>
+    <g transform="translate(574 0)">
+      <use xlink:href="#miss" y="0" fill="#bfcaed"/>
+      <use xlink:href="#miss" y="16" fill="#bfcaed"/>
+      <use xlink:href="#miss" y="32" fill="#bfcaed"/>
+      <use xlink:href="#miss" y="48" fill="#bfcaed"/>
+      <use xlink:href="#miss" y="64" fill="#bfcaed"/>
+      <use xlink:href="#miss" y="80" fill="#bfcaed"/>
+      <use xlink:href="#miss" y="96" fill="#bfcaed"/>
+      <use xlink:href="#miss" y="112" fill="#bfcaed"/>
+      <use xlink:href="#miss" y="128" fill="#bfcaed"/>
+      <use xlink:href="#miss" y="144" fill="#bfcaed"/>
+    </g>
+  </g>
+</svg>

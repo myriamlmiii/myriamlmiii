@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="94" height="34" viewBox="0 0 94 34" role="img" aria-labelledby="title desc">
+  <title id="title">PORTFOLIO</title>
+  <desc id="desc">Open PORTFOLIO.</desc>
+  <defs>
+    <linearGradient id="finish">
+      <stop offset="0" stop-color="#5733b4" stop-opacity="1"/>
+      <stop offset="1" stop-color="#5733b4" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+  <style>
+    @keyframes flow{to{stroke-dashoffset:-207}}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  </style>
+  <path fill="url(#finish)" stroke="#c699ff" stroke-width="1.2" d="M.8 9L9 .8H93.2V25L85 33.2H.8Z"/>
+  <g transform="translate(7 9.4)">
+    <g transform="scale(.66)">
+      <path fill="none" stroke="#fff" stroke-width="2.12" stroke-linejoin="round" stroke-linecap="round" d="M22 12A10 10 0 1 1 2 12A10 10 0 1 1 22 12 M2 12H22 M12 2C5 6 5 18 12 22C19 18 19 6 12 2Z"/>
+    </g>
+  </g>
+  <text x="26" y="21.5" font-size="10.2" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-weight="bold" letter-spacing="0.21">PORTFOLIO</text>
+  <path fill="none" stroke="#c699ff" stroke-width="1.5" stroke-dasharray="19 188" style="animation:flow 6.8s -1s ease-in-out infinite" d="M7 33H81"/>
+</svg>

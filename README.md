@@ -1,18 +1,18 @@
 <div align="center">
   <a href="https://www.meriemlmoubariki.pro/"><picture><source media="(max-width: 650px)" srcset="./assets/profile/identity-mobile.svg"><img width="100%" src="./assets/profile/identity.svg" alt="Meriem Lmoubariki · AI Engineer &amp; Researcher · Embedded Systems &amp; Robotics"></picture></a>
   <br>
-  <a href="https://www.meriemlmoubariki.pro/work/sova"><img width="88%" src="./assets/profile/intro.svg" alt="I build AI that speaks Darija. I 3D printed the frame for SOVA. My glasses read signs aloud."></a>
+  <a href="https://www.meriemlmoubariki.pro/work/sova"><picture><source media="(max-width: 710px)" srcset="./assets/profile/mobile/intro.svg"><img width="88%" src="./assets/profile/intro.svg" alt="I build AI that speaks Darija. I 3D printed the frame for SOVA. My glasses read signs aloud."></picture></a>
   <br>
-  <a href="https://github.com/myriamlmiii/sova-smart-glasses"><img src="./assets/profile/vision.svg" alt="Computer vision · SOVA"></a>
-  <a href="https://myriamlmiii.github.io/myriamlmiii/meetings/"><img src="./assets/profile/agents.svg" alt="AI agents · Meeting Intelligence"></a>
-  <a href="https://github.com/myriamlmiii/iot-smart-temperature-humidity-monitor"><img src="./assets/profile/embedded.svg" alt="Embedded systems · Raspberry Pi monitor"></a>
-  <a href="https://myriamlmiii.github.io/myriamlmiii/robotics/"><img src="./assets/profile/robotics.svg" alt="Robotics · Robot simulator"></a>
+  <a href="https://github.com/myriamlmiii/sova-smart-glasses"><picture><source media="(max-width: 710px)" srcset="./assets/profile/mobile/vision.svg"><img src="./assets/profile/vision.svg" alt="Computer vision · SOVA"></picture></a>
+  <a href="https://myriamlmiii.github.io/myriamlmiii/meetings/"><picture><source media="(max-width: 710px)" srcset="./assets/profile/mobile/agents.svg"><img src="./assets/profile/agents.svg" alt="AI agents · Meeting Intelligence"></picture></a>
+  <a href="https://github.com/myriamlmiii/iot-smart-temperature-humidity-monitor"><picture><source media="(max-width: 710px)" srcset="./assets/profile/mobile/embedded.svg"><img src="./assets/profile/embedded.svg" alt="Embedded systems · Raspberry Pi monitor"></picture></a>
+  <a href="https://myriamlmiii.github.io/myriamlmiii/robotics/"><picture><source media="(max-width: 710px)" srcset="./assets/profile/mobile/robotics.svg"><img src="./assets/profile/robotics.svg" alt="Robotics · Robot simulator"></picture></a>
   <h3>Al Akhawayn University · Morocco</h3>
-  <p><a href="./WORKFLOWS.md"><strong>15 project workflows</strong></a> · <a href="https://myriamlmiii.github.io/myriamlmiii/meetings/">Meeting agents</a> · <a href="https://myriamlmiii.github.io/myriamlmiii/robotics/">Robot simulator</a></p>
+  <p><a href="./WORKFLOWS.md"><strong>15 workflows</strong></a> · <a href="./PROJECTS.md">Projects</a> · <a href="https://myriamlmiii.github.io/myriamlmiii/">Live demos</a></p>
   <p>Arabic · French · English<br>Open to full-time AI engineering roles and international relocation</p>
-  <a href="https://www.meriemlmoubariki.pro/"><img src="./assets/profile/portfolio.svg" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/meriem-lmoubariki-591710351/"><img src="./assets/profile/linkedin.svg" alt="LinkedIn"></a>
-  <a href="mailto:m.lmoubariki@aui.ma"><img src="./assets/profile/email.svg" alt="Email"></a>
+  <a href="https://www.meriemlmoubariki.pro/"><picture><source media="(max-width: 710px)" srcset="./assets/profile/mobile/portfolio.svg"><img src="./assets/profile/portfolio.svg" alt="Portfolio"></picture></a>
+  <a href="https://www.linkedin.com/in/meriem-lmoubariki-591710351/"><picture><source media="(max-width: 710px)" srcset="./assets/profile/mobile/linkedin.svg"><img src="./assets/profile/linkedin.svg" alt="LinkedIn"></picture></a>
+  <a href="mailto:m.lmoubariki@aui.ma"><picture><source media="(max-width: 710px)" srcset="./assets/profile/mobile/email.svg"><img src="./assets/profile/email.svg" alt="Email"></picture></a>
 </div>
 
 ## 🏆 [SOVA · AI smart glasses](https://www.meriemlmoubariki.pro/work/sova)
@@ -30,7 +30,7 @@ I built SOVA for blind and low-vision users who want to ask that question in Mor
 
 On a replay of **420 requests** with synthetic speech and recorded frames, I raised the share SOVA handled from **73% to 93%**. I fixed 84 cases and kept all 307 previous successes.
 
-<a href="https://github.com/myriamlmiii/sova-smart-glasses#performance"><img width="100%" src="./assets/profile/replay.svg" alt="420 requests grouped by outcome. 307 succeeded in both runs, 84 were fixed, and 29 still failed."></a>
+<a href="https://github.com/myriamlmiii/sova-smart-glasses#performance"><picture><source media="(max-width: 710px)" srcset="./assets/profile/mobile/replay.svg"><img width="100%" src="./assets/profile/replay.svg" alt="420 requests grouped by outcome. 307 succeeded in both runs, 84 were fixed, and 29 still failed."></picture></a>
 
 [**Watch the 34-second demo**](https://github.com/myriamlmiii/sova-smart-glasses/blob/main/demo.mp4) · [Architecture and results](https://github.com/myriamlmiii/sova-smart-glasses) · [Inspect the 3D frame](https://github.com/myriamlmiii/sova-smart-glasses/blob/main/hardware/sova_glasses.stl) · [Try the audio queue](https://myriamlmiii.github.io/myriamlmiii/#sova) · [Case study](https://www.meriemlmoubariki.pro/work/sova)
 
@@ -51,7 +51,7 @@ On a replay of **420 requests** with synthetic speech and recorded frames, I rai
 
 At the University of the Fraser Valley, I studied who spoke when using **pyannote.audio** and the **AMI Meeting Corpus**. In my follow-up prototype, four rule-based agents turn a timestamped transcript into draft meeting notes.
 
-<a href="https://myriamlmiii.github.io/myriamlmiii/meetings/"><img width="100%" src="./assets/profile/meeting.svg" alt="Sample meeting with three speakers. Leo’s conditional offer goes to review. Maya gets the task she accepted."></a>
+<a href="https://myriamlmiii.github.io/myriamlmiii/meetings/"><picture><source media="(max-width: 710px)" srcset="./assets/profile/mobile/meeting.svg"><img width="100%" src="./assets/profile/meeting.svg" alt="Sample meeting with three speakers. Leo’s conditional offer goes to review. Maya gets the task she accepted."></picture></a>
 
 At **00:33**, Leo says “I can help if my calendar clears.” The agents flag his offer for review. Seven seconds later, Maya promises to send the draft by Friday. Her name and deadline go into the notes.
 
@@ -59,7 +59,7 @@ At **00:33**, Leo says “I can help if my calendar clears.” The agents flag h
 
 ## Embedded systems and robotics
 
-<a href="https://myriamlmiii.github.io/myriamlmiii/robotics/"><img width="100%" src="./assets/profile/drive.svg" alt="Six seconds of a two-wheel robot running straight, turning and spinning in place. Select to change wheel speeds."></a>
+<a href="https://myriamlmiii.github.io/myriamlmiii/robotics/"><picture><source media="(max-width: 710px)" srcset="./assets/profile/mobile/drive.svg"><img width="100%" src="./assets/profile/drive.svg" alt="Six seconds of a two-wheel robot running straight, turning and spinning in place. Select to change wheel speeds."></picture></a>
 
 | Experiment | What to try |
 | --- | --- |
@@ -100,7 +100,7 @@ In my ICEF 2026 study, a **spiking neural network** predicted failures **48 to 7
 <br clear="left">
 <sub><a href="https://commons.wikimedia.org/wiki/File:Ouarzazate_Power_Station_Noor_III_Solar_Tower.jpg">Noor III solar tower</a> by Marc Lacoste, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, resized</sub>
 
-<a href="https://myriamlmiii.github.io/myriamlmiii/#noor"><img width="100%" src="./assets/profile/forecast.svg" alt="Synthetic example. Mirrors A and C have 60 and 72 hours of warning. Mirror B has only 12 hours. Adjust the timings in the lab."></a>
+<a href="https://myriamlmiii.github.io/myriamlmiii/#noor"><picture><source media="(max-width: 710px)" srcset="./assets/profile/mobile/forecast.svg"><img width="100%" src="./assets/profile/forecast.svg" alt="Synthetic example. Mirrors A and C have 60 and 72 hours of warning. Mirror B has only 12 hours. Adjust the timings in the lab."></picture></a>
 
 The [Python example](./research/noor/README.md) uses synthetic alerts. Move a warning in the [simulator](https://myriamlmiii.github.io/myriamlmiii/#noor) to see when it falls outside the 48 to 72 hour window.
 
