@@ -8,7 +8,7 @@
   <a href="https://github.com/myriamlmiii/iot-smart-temperature-humidity-monitor"><picture><source media="(max-width: 710px)" srcset="./assets/profile/mobile/embedded.svg"><img src="./assets/profile/embedded.svg" alt="Embedded systems · Raspberry Pi monitor"></picture></a>
   <a href="https://myriamlmiii.github.io/myriamlmiii/robotics/"><picture><source media="(max-width: 710px)" srcset="./assets/profile/mobile/robotics.svg"><img src="./assets/profile/robotics.svg" alt="Robotics · Robot simulator"></picture></a>
   <h3>Al Akhawayn University · Morocco</h3>
-  <p><a href="./WORKFLOWS.md"><strong>15 workflows</strong></a> · <a href="./PROJECTS.md">Projects</a> · <a href="https://myriamlmiii.github.io/myriamlmiii/">Live demos</a></p>
+  <p><a href="#university-ai-infrastructure"><strong>University AI infrastructure</strong></a> · <a href="./WORKFLOWS.md">15 workflows</a> · <a href="./PROJECTS.md">Projects</a> · <a href="https://myriamlmiii.github.io/myriamlmiii/">Live demos</a></p>
   <p>Arabic · French · English<br>Open to full-time AI engineering roles and international relocation</p>
   <a href="https://www.meriemlmoubariki.pro/"><picture><source media="(max-width: 710px)" srcset="./assets/profile/mobile/portfolio.svg"><img src="./assets/profile/portfolio.svg" alt="Portfolio"></picture></a>
   <a href="https://www.linkedin.com/in/meriem-lmoubariki-591710351/"><picture><source media="(max-width: 710px)" srcset="./assets/profile/mobile/linkedin.svg"><img src="./assets/profile/linkedin.svg" alt="LinkedIn"></picture></a>
@@ -33,6 +33,28 @@ On a replay of **420 requests** with synthetic speech and recorded frames, I rai
 <a href="https://github.com/myriamlmiii/sova-smart-glasses#performance"><picture><source media="(max-width: 710px)" srcset="./assets/profile/mobile/replay.svg"><img width="100%" src="./assets/profile/replay.svg" alt="420 requests grouped by outcome. 307 succeeded in both runs, 84 were fixed, and 29 still failed."></picture></a>
 
 [**Watch the 34-second demo**](https://github.com/myriamlmiii/sova-smart-glasses/blob/main/demo.mp4) · [Architecture and results](https://github.com/myriamlmiii/sova-smart-glasses) · [Inspect the 3D frame](https://github.com/myriamlmiii/sova-smart-glasses/blob/main/hardware/sova_glasses.stl) · [Try the audio queue](https://myriamlmiii.github.io/myriamlmiii/#sova) · [Case study](https://www.meriemlmoubariki.pro/work/sova)
+
+## University AI infrastructure
+
+At Al Akhawayn University, I built a tutor that cites the slide it used and a support system that hands uncertain requests to staff.
+
+### [Calculus II tutor](https://github.com/myriamlmiii/aui-calculus-rag-assistant)
+
+I designed the tutor for **600 students**. It retrieves OneNote passages through Microsoft Graph, combines keyword and vector search, and ranks the results before answering. The university deployment had **325 automated tests**.
+
+Try searching for **“expansion”** in the public demo. The word never appears on the slides. Adding “Taylor” to the search finds slide C03.
+
+<a href="https://github.com/myriamlmiii/aui-calculus-rag-assistant#run-a-citation-check"><picture><source media="(max-width: 710px)" srcset="./assets/profile/mobile/calculus.svg"><img width="100%" src="./assets/profile/calculus.svg" alt="In the synthetic example, expansion retrieves slide C03 through the alias Taylor. The graph compares sine with its cubic Taylor polynomial near zero."></picture></a>
+
+[Run the SQLite search](https://github.com/myriamlmiii/aui-calculus-rag-assistant#run-a-citation-check) · [Compare both retrieval methods](https://github.com/myriamlmiii/aui-calculus-rag-assistant#evaluation) · [See the university architecture](https://github.com/myriamlmiii/aui-calculus-rag-assistant#application-architecture)
+
+### [Student support agents](https://github.com/myriamlmiii/aui-customer-center-agents)
+
+The original system automated **20 email responses** and saved **3 hours a day**. In the public example, an installment question gets a draft with a source. A refund exception goes to staff because the billing note doesn’t cover it.
+
+[Replay a duplicate delivery](https://github.com/myriamlmiii/aui-customer-center-agents#replay-a-duplicate-delivery) · [See what happens when two staff members claim one ticket](https://github.com/myriamlmiii/aui-customer-center-agents/blob/main/test_handoff.py)
+
+Both examples run offline with Python and synthetic data.
 
 ## Open source
 
@@ -71,8 +93,6 @@ At **00:33**, Leo says “I can help if my calendar clears.” The agents flag h
 
 | Project | Engineering work |
 | --- | --- |
-| [Calculus II RAG assistant](https://github.com/myriamlmiii/aui-calculus-rag-assistant) | Designed for **600 students**. Students can check answers against lecture notes. The university deployment had **325 automated tests**. |
-| [AUI customer center agents](https://github.com/myriamlmiii/aui-customer-center-agents) | Automated **20 email responses** and saved **3 hours per day**. The public demo shows when an agent hands a request to staff. |
 | [KMUTT virtual screening](https://github.com/myriamlmiii/kmutt-aromatase-virtual-screening) | Screened **51,837 compounds**. The research summary includes an aggregate notebook and a reported **0.978 ROC AUC**. |
 | [U-Investors deal flow](https://github.com/myriamlmiii/u-investors-deal-flow-architecture) | Ten agents helped cut file review time from **30 to 5 minutes** across a pipeline of **575 internal and 2,000 external startups**. |
 | [LLM and RAG evaluation toolkit](https://github.com/myriamlmiii/llm-and-rag-evaluation-toolkit) | Score retrieval, abstention and handoffs in Python. Includes sample cases and regression tests. |
@@ -103,16 +123,6 @@ In my ICEF 2026 study, a **spiking neural network** predicted failures **48 to 7
 <a href="https://myriamlmiii.github.io/myriamlmiii/#noor"><picture><source media="(max-width: 710px)" srcset="./assets/profile/mobile/forecast.svg"><img width="100%" src="./assets/profile/forecast.svg" alt="Synthetic example. Mirrors A and C have 60 and 72 hours of warning. Mirror B has only 12 hours. Adjust the timings in the lab."></picture></a>
 
 The [Python example](./research/noor/README.md) uses synthetic alerts. Move a warning in the [simulator](https://myriamlmiii.github.io/myriamlmiii/#noor) to see when it falls outside the 48 to 72 hour window.
-
-## GitHub activity
-
-<p align="center">
-  <img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=myriamlmiii&theme=tokyonight" alt="GitHub contributions over time">
-  <img width="47%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=myriamlmiii&theme=tokyonight" alt="Repositories by language">
-  <img width="47%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=myriamlmiii&theme=tokyonight" alt="GitHub statistics">
-  <br>
-  <img src="https://komarev.com/ghpvc/?username=myriamlmiii&label=PROFILE+VIEWS&color=6954db&style=for-the-badge" alt="Profile views">
-</p>
 
 ## Awards and competitions
 
